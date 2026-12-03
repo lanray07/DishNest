@@ -13,6 +13,7 @@ import re
 import subprocess
 from datetime import datetime, timezone
 from build_evidence import verify, digest
+from fire_data_guard import persistent_paths
 
 ROOT = Path(__file__).resolve().parents[1]
 SDK = Path(os.environ['LOCALAPPDATA']) / 'Android/Sdk'
@@ -36,9 +37,10 @@ def main():
     if not model.startswith('KF'):
         raise ValueError('Selected device is not a Fire tablet')
     def ordinary_hashes():
-        paths = adb('exec-out', 'run-as', 'com.dishnest.app', 'find', '.', '-type', 'f').decode().splitlines()
-        return {path: hashlib.sha256(adb('exec-out', 'run-as', 'com.dishnest.app', 'cat', path)).hexdigest()
-                for path in paths if path.startswith(('./databases/', './shared_prefs/', './files/'))}
+        root = adb('shell', 'run-as', 'com.dishnest.app', 'pwd').decode()
+        listing = adb('exec-out', 'run-as', 'com.dishnest.app', 'find', '.', '-type', 'f').decode()
+        paths = persistent_paths(root, listing)
+        return {path: hashlib.sha256(adb('exec-out', 'run-as', 'com.dishnest.app', 'cat', path)).hexdigest() for path in paths}
     before = ordinary_hashes()
     apks = [(ROOT / 'app/build/outputs/apk/qa/app-qa.apk', PACKAGE),
             (ROOT / 'app/build/outputs/apk/androidTest/qa/app-qa-androidTest.apk', PACKAGE + '.test')]
@@ -52,7 +54,7 @@ def main():
     report = dict(testedAt=datetime.now(timezone.utc).isoformat(), model=model,
                   api=adb('shell', 'getprop', 'ro.build.version.sdk').decode().strip(),
                   packageId=PACKAGE, apkSha256=hashes[0], instrumentationApkSha256=hashes[1],
-                  controllerSha256=digest(Path(__file__)), passed=False,
+                  controllerSha256=digest(Path(__file__)), dataGuardSha256=digest(ROOT / 'tools/fire_data_guard.py'), passed=False,
                   uiTested=False, lockBypassed=False, deviceSettingsChanged=False,
                   serialIdentifierStored=False, individualOrdinaryDataHashesStored=False,
                   ordinaryAppModified=False, storeSubmission=False)

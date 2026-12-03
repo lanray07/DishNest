@@ -1,26 +1,26 @@
-{
-  "verifiedAt": "2026-10-30T08:09:12.8733998Z",
-  "debug": {
-    "signatureVerified": true,
-    "zipAlignment16k": true,
-    "sha256": "15f047740cba818ea77c56f4fcf9948dc0ac564c5f507629d9d8f598148775a4"
-  },
-  "qa": {
-    "isolatedPackageVerified": true,
-    "signatureVerified": true,
-    "zipAlignment16k": true,
-    "billingDisabled": true,
-    "sha256": "481a9b8f9edcc690efc7a0d0ae8c78f99110ffb88e05b4ff5df72a3bc3475c62"
-  },
-  "release": {
-    "zipAlignment16k": true,
-    "metadataReadable": true,
-    "sha256": "60e41660f2c08d33fd19b4055ab5681cdac6c05d769b22407b7f712321bababf",
-    "productionReady": false,
-    "signed": false,
-    "billingDisabled": true,
-    "qaFixtureAbsent": true
-  },
-  "deviceInstallation": "Not checked by this static validator; see artifacts/fire-device-qa.json",
-  "published": false
+﻿{
+    "verifiedAt":  "2026-12-03T18:45:02.3718365Z",
+    "debug":  {
+                  "sha256":  "c8bc0838d368b8b05d3fb6a03ea4f20a81141fcc49423307a3d70406c1c19ca7",
+                  "zipAlignment16k":  true,
+                  "signatureVerified":  true
+              },
+    "qa":  {
+               "isolatedPackageVerified":  true,
+               "billingDisabled":  true,
+               "sha256":  "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
+               "zipAlignment16k":  true,
+               "signatureVerified":  true
+           },
+    "release":  {
+                    "zipAlignment16k":  true,
+                    "metadataReadable":  true,
+                    "signed":  false,
+                    "sha256":  "6f69105a7f1ed48ce7bb0021da4684de967ca39947783572464ce6e997dd95f3",
+                    "qaFixtureAbsent":  true,
+                    "billingDisabled":  true,
+                    "productionReady":  false
+                },
+    "deviceInstallation":  "Not checked by this static validator; see artifacts/fire-device-qa.json",
+    "published":  false
 }

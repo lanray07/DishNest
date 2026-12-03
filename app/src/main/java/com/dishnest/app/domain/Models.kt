@@ -138,10 +138,16 @@ object Ingredients {
         )
 
     // Cups are deliberately not converted: a US cup and a metric cup are different.
-    fun name(raw: String) = raw.trim().lowercase(java.util.Locale.ROOT).replace(Regex("\\s+"), " ")
+    fun name(raw: String) = java.text.Normalizer.normalize(raw.trim(), java.text.Normalizer.Form.NFKC)
+        .lowercase(java.util.Locale.ROOT).replace(Regex("\\s+"), " ")
 
     fun unit(raw: String): String =
-        when (val u = raw.trim().lowercase(java.util.Locale.ROOT)) {
+        when (val u = java.text.Normalizer.normalize(raw.trim(), java.text.Normalizer.Form.NFKC).lowercase(java.util.Locale.ROOT)) {
+            "グラム", "그램", "克", "公克" -> "g"
+            "キログラム", "킬로그램", "千克", "公斤" -> "kg"
+            "ミリグラム", "밀리그램", "毫克", "miligram", "milligram", "milligrams" -> "mg"
+            "ミリリットル", "밀리리터", "毫升", "毫公升", "mililitre", "mililiter" -> "ml"
+            "リットル", "리터", "升", "公升" -> "l"
             "gramme", "grammes", "gramm", "grammi", "gramos", "grama", "gramas", "grammen", "gramy", "gramów", "غ", "غرام", "غرامات", "ग्राम" -> "g"
             "kilogramme", "kilogrammes", "kilogramm", "chilogrammi", "kilogramos", "quilogramas", "kilogramy", "kilogramów", "كغ", "كيلوغرام", "किलोग्राम" -> "kg"
             "millilitre", "milliliter", "millilitres", "milliliters", "millilitri", "mililitros", "mililitrów", "مل", "مليلتر", "मिलीलीटर" -> "ml"
@@ -183,6 +189,7 @@ object Ingredients {
         val clean =
             line
                 .trim()
+                .replace(Regex("[\\u3000\\u00a0\\u202f]"), " ")
                 .replace(Regex("(\\p{Nd})([½¼¾])"), "$1 $2")
                 .replace("½", "1/2")
                 .replace("¼", "1/4")
@@ -209,21 +216,15 @@ object Ingredients {
         )
     }
 
-    fun category(n: String): String =
-        when {
-            Regex("chicken|beef|salmon|fish|pork", RegexOption.IGNORE_CASE).containsMatchIn(n) ->
-                "Meat & fish"
-            Regex("milk|cheese|yogurt|butter|egg", RegexOption.IGNORE_CASE).containsMatchIn(n) ->
-                "Dairy & eggs"
-            Regex(
-                    "tomato|lemon|onion|garlic|spinach|pepper|carrot|courgette|parsley|potato|broccoli",
-                    RegexOption.IGNORE_CASE,
-                )
-                .containsMatchIn(n) -> "Fruit & vegetables"
-            Regex("rice|pasta|flour|oil|salt|chickpea|lentil|oat", RegexOption.IGNORE_CASE)
-                .containsMatchIn(n) -> "Cupboard"
-            else -> "Other"
-        }
+    private fun categoryWords(latin: String, cjk: String) = Regex(
+        "(?<![\\p{L}\\p{N}])(?:$latin)(?![\\p{L}\\p{N}])|(?:$cjk)", RegexOption.IGNORE_CASE)
+    private val categoryVocabulary = linkedMapOf(
+        "Meat & fish" to categoryWords("chicken|beef|salmon|fish|pork|tavuk|sığır eti|somon|balık|daging ayam|daging sapi|ikan|daging babi|kyckling|nötkött|lax|fisk|fläsk", "鶏肉|牛肉|豚肉|鮭|닭고기|소고기|돼지고기|생선|연어|鸡肉|雞肉|猪肉|豬肉|鱼肉|魚肉"),
+        "Dairy & eggs" to categoryWords("milk|cheese|yogurt|butter|eggs?|süt|peynir|yoğurt|tereyağı|yumurta|susu|keju|mentega|telur|mjölk|ost|yoghurt|smör|ägg", "牛乳|チーズ|ヨーグルト|バター|卵|우유|치즈|요거트|버터|달걀|계란|牛奶|奶酪|乳酪|黄油|奶油|鸡蛋|雞蛋"),
+        "Fruit & vegetables" to categoryWords("tomatoes|tomato|lemons?|onions?|garlic|spinach|peppers?|carrots?|courgettes?|zucchini|parsley|potatoes|potato|broccoli|eggplants?|aubergines?|domates|limon|soğan|sarımsak|havuç|tomat|bawang|wortel|kentang|tomater|lök|vitlök|morötter|potatis", "トマト|レモン|玉ねぎ|にんにく|にんじん|じゃがいも|なす|토마토|레몬|양파|마늘|당근|감자|番茄|西红柿|西紅柿|柠檬|檸檬|洋葱|洋蔥|大蒜|胡萝卜|胡蘿蔔|土豆|馬鈴薯"),
+        "Cupboard" to categoryWords("rice|pasta|flour|oil|salt|chickpeas?|lentils?|oats?|pirinç|makarna|un|yağ|tuz|beras|nasi|tepung|minyak|garam|ris|mjöl|olja", "米|パスタ|小麦粉|オリーブオイル|塩|쌀|파스타|밀가루|소금|大米|意面|義大利麵|面粉|麵粉|橄榄油|橄欖油|盐|鹽"),
+    )
+    fun category(n: String): String = categoryVocabulary.entries.firstOrNull { it.value.containsMatchIn(n) }?.key ?: "Other"
 
     fun display(q: Double?, u: String = ""): String =
         if (q == null) "Amount not specified"

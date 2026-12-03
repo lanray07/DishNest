@@ -43,7 +43,7 @@ INSTRUMENTATION_STATUS: test=pantrySavesArabicDigitsAndMetricUnitWithoutChanging
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 21.354
+Time: 19.905
 
 OK (3 tests)
 

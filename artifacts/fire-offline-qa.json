@@ -1,10 +1,10 @@
 {
-  "testedAt": "2026-10-30T08:15:51.656234+00:00",
+  "testedAt": "2026-12-03T18:47:59.614193+00:00",
   "model": "KFTRWI",
   "packageId": "com.dishnest.app.qa",
   "controllerSha256": "bb95ba7037db13f27afe1997d521df8abe6f665b3ab3973b9e63c35d7a10f528",
-  "apkSha256": "481a9b8f9edcc690efc7a0d0ae8c78f99110ffb88e05b4ff5df72a3bc3475c62",
-  "instrumentationApkSha256": "d5a7fcf75d339f43ebabbfb611838718e3e52efe966360192ecf9d3076d9910d",
+  "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
+  "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
   "installedApksVerified": true,
   "passed": true,
   "privateIdentifiersStored": false,
@@ -16,14 +16,14 @@
       "tests": 15,
       "disconnectedBeforeAndAfter": true,
       "trace": "artifacts/fire-offline-suite.txt",
-      "traceSha256": "7299ad0729c2095414be040e71a9c8f42e026f2f4fa4177190e3525b4e5689f6"
+      "traceSha256": "5ee5eca2fa87363b67a22e6a570d3ecd140b50697abe9c2e3e75c42e9b61e4a4"
     },
     "selected-plan": {
       "passed": true,
       "tests": 1,
       "disconnectedBeforeAndAfter": true,
       "trace": "artifacts/fire-offline-selected-plan.txt",
-      "traceSha256": "86c07abbc85dbfcfd77588064751aea710a47994f19d7eb24bf212ca475478ee"
+      "traceSha256": "7e50342b64a5092dab87cfedfaff14c02851d5b264b34a5a48817c6dfcafbe3d"
     }
   },
   "processAbsentBeforeRelaunch": true,

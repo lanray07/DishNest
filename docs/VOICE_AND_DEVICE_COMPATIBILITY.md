@@ -4,11 +4,11 @@ DishNest targets Android API 26+ with no mandatory Google Play Services. Intende
 
 ## Voice operation
 
-Open a saved recipe and choose **Start cooking**. Use **Read step** for explicit TTS narration, or enable spoken guidance with the speaker control. Use **Tap to speak** for one recognition session. The microphone permission is requested at that point. The app never automatically restarts listening, records continuously or stores raw microphone audio.
+Open a saved recipe and choose **Start cooking**. Use **Read step** for explicit TTS narration, or enable spoken guidance with the speaker control. Use **Tap to speak** for one recognition session. The microphone permission is requested at that point only when a compatible recognition service exists. Missing services use the localized touch fallback without a permission prompt. The app never automatically restarts listening, records continuously or stores raw microphone audio.
 
 DishNest checks `SpeechRecognizer.isRecognitionAvailable`. A microphone alone does not establish recognition support. Fire tablets may lack a compatible recognition service. All steps, ingredients, serving adjustments and timer controls remain available by touch. The status area explains permission denial, a missing service, silence, no match or a recognition error.
 
-The device's recognition provider may require a network connection and may process audio remotely under its own policy. Recognition locale follows the device locale. TTS language and installed voices also vary by device. Universal offline recognition is not promised.
+The device's recognition provider may require a network connection and may process audio remotely under its own policy. Recognition locale follows the selected app locale. TTS language and installed voices also vary by device. Universal offline recognition is not promised.
 
 English commands implemented in this preview:
 
@@ -22,7 +22,7 @@ English commands implemented in this preview:
 
 Optional spoken responses follow the speaker setting. Repeating an identical command can narrate the same step again. A step-status label does not interrupt narration of the actual instruction.
 
-Partial non-English next-step dictionaries exist for the initial locale set. These are not complete locale-specific voice systems. Full command, response and native-speaker review remain release work. Recipe text is never translated automatically.
+Exact cooking commands and ingredient-quantity questions cover English, French, Spanish, German, Italian, Portuguese, Dutch, Polish, Arabic, Hindi, Japanese, Korean, Chinese, Turkish, Indonesian and Swedish, across 19 locale variants. Japanese, Korean and Chinese timer phrases accept their local order and Unicode decimal digits. Broader natural-language grammar and native-speaker review remain pending; dictionary coverage does not establish installed speech-provider support. Recipe text is never translated automatically. At large font scales on narrow screens, cooking controls scroll and a changed step returns its instructions to the top.
 
 ## Timers and notifications
 

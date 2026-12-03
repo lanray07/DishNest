@@ -165,6 +165,11 @@ add('hi',
      'रोज़ के पसंदीदा व्यंजन', 'आसान', 'सामग्री'])
 
 if __name__ == '__main__':
+    additional=ROOT/'marketing/priority-visual-copy.json'
+    if additional.exists():
+        extra=json.loads(additional.read_text(encoding='utf-8'))
+        assert not set(extra).intersection(data), 'Priority copy must not overwrite existing locales'
+        data.update(extra)
     for locale, copy in data.items():
         assert len(copy['headlines']) == len(copy['subheadlines']) == 8, locale
     (ROOT/'marketing/visual-localization.json').write_text(json.dumps(data, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')

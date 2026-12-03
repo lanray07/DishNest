@@ -128,4 +128,11 @@ class LocalizedScreenshotsTest {
     @Test @Config(qualifiers = "pt-rPT-w1280dp-h800dp-land-mdpi") fun portuguese() = flow("pt-PT")
     @Test @Config(qualifiers = "ar-rEG-ldrtl-w1280dp-h800dp-land-mdpi") fun arabic() = flow("ar")
     @Test @Config(qualifiers = "hi-rIN-w1280dp-h800dp-land-mdpi") fun hindi() = flow("hi")
+    @Test @Config(qualifiers = "ja-rJP-w1280dp-h800dp-land-mdpi") fun japanese() = flow("ja")
+    @Test @Config(qualifiers = "ko-rKR-w1280dp-h800dp-land-mdpi") fun korean() = flow("ko")
+    @Test @Config(qualifiers = "b+zh+Hans-w1280dp-h800dp-land-mdpi") fun simplifiedChinese() = flow("zh-Hans")
+    @Test @Config(qualifiers = "b+zh+Hant-w1280dp-h800dp-land-mdpi") fun traditionalChinese() = flow("zh-Hant")
+    @Test @Config(qualifiers = "tr-rTR-w1280dp-h800dp-land-mdpi") fun turkish() = flow("tr")
+    @Test @Config(qualifiers = "in-rID-w1280dp-h800dp-land-mdpi") fun indonesian() = flow("id")
+    @Test @Config(qualifiers = "sv-rSE-w1280dp-h800dp-land-mdpi") fun swedish() = flow("sv")
 }

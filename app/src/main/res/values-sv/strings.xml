@@ -1,0 +1,389 @@
+<resources>
+    <string name="nav_home">Hem</string>
+    <string name="nav_recipes">Recept</string>
+    <string name="nav_plan">Matplanering</string>
+    <string name="nav_shop">Inköp</string>
+    <string name="nav_pantry">Skafferi</string>
+    <string name="nav_settings">Inställningar</string>
+    <string name="greeting">Lite planering. Mycket mer glädje.</string>
+    <string name="save">Spara</string>
+    <string name="cancel">Avbryt</string>
+    <string name="delete">Ta bort</string>
+    <string name="add_recipe">Lägg till recept</string>
+    <string name="search">Sök i dina recept</string>
+    <string name="cook">Börja laga mat</string>
+    <string name="next">Nästa steg</string>
+    <string name="previous">Föregående steg</string>
+    <string name="empty_recipes">Din nästa favorit börjar här.</string>
+    <string name="empty_hint">Save a recipe and make yourself at home.</string>
+    <string name="premium">DishNest Premium</string>
+    <string name="ui_a_calmer_week_188aa5" formatted="false">En lugnare vecka</string>
+    <string name="ui_a_clean_slate_cc5380" formatted="false">Ett rent blad</string>
+    <string name="ui_a_fresh_page_in_your_recipe_book_91f362" formatted="false">En ny sida i din receptbok</string>
+    <string name="ui_a_good_shop_starts_with_a_plan_dfb246" formatted="false">En bra butik börjar med en plan</string>
+    <string name="ui_a_little_description_e30ea8" formatted="false">En liten beskrivning</string>
+    <string name="ui_a_little_extra_for_your_kitchen_57e0a8" formatted="false">Lite extra för ditt kök.</string>
+    <string name="ui_a_little_extra_room_for_the_way__59991a" formatted="false">Lite extra rum\nför ditt sätt att laga mat.</string>
+    <string name="ui_a_little_inspiration_4c35e1" formatted="false">Lite inspiration</string>
+    <string name="ui_a_little_less_waste_b8146c" formatted="false">Lite mindre avfall</string>
+    <string name="ui_a_little_pantry_check_goes_a_lon_d0a60c" formatted="false">En liten skafferikoll räcker långt.</string>
+    <string name="ui_active_timers_will_continue_you__ab36a2" formatted="false">Aktiva timer kommer att fortsätta. Du kan återgå till tillagningsläget för att hantera dem.</string>
+    <string name="ui_add_a_meal_fe642f" formatted="false">Lägg till en måltid</string>
+    <string name="ui_add_item_d1a0b3" formatted="false">Lägg till objekt</string>
+    <string name="ui_add_recipe_8d014e" formatted="false">Lägg till recept</string>
+    <string name="ui_add_timer_5a6dfa" formatted="false">Lägg till timer</string>
+    <string name="ui_all_done_in_the_kitchen_a5b557" formatted="false">Allt gjort i köket?</string>
+    <string name="ui_always_check_quantities_serving__0d0645" formatted="false">Kontrollera alltid kvantiteter, portionsstorlek, tider och instruktioner mot originalet.</string>
+    <string name="ui_back_to_kitchen_901962" formatted="false">Tillbaka till köket</string>
+    <string name="ui_background_alerts_may_be_delayed_84d690" formatted="false">Bakgrundsvarningar kan försenas av enhetens ströminställningar.</string>
+    <string name="ui_cancel_19766e" formatted="false">Avbryt</string>
+    <string name="ui_check_date_yyyy_mm_dd_optional_ebbc43" formatted="false">Kontrollera datum · ÅÅÅÅ-MM-DD (valfritt)</string>
+    <string name="ui_check_recipe_suitability_and_all_e97821" formatted="false">Kontrollera själv receptets lämplighet och allergener innan du lagar mat.</string>
+    <string name="ui_choose_photo_9c5bb7" formatted="false">Välj foto</string>
+    <string name="ui_clear_this_week_0389b3" formatted="false">Rensa den här veckan?</string>
+    <string name="ui_clear_week_32148a" formatted="false">Klar vecka</string>
+    <string name="ui_collected_with_love_4b0a34" formatted="false">Samlad med kärlek</string>
+    <string name="ui_collection_7b7907" formatted="false">Samling</string>
+    <string name="ui_cook_minutes_8b80a8" formatted="false">Koka minuter</string>
+    <string name="ui_copy_previous_week_d774bf" formatted="false">Kopiera föregående vecka</string>
+    <string name="ui_correct_recognised_text_add_ingr_2bc536" formatted="false">Korrigera igenkänd text · lägg till rubriker för ingredienser och metod</string>
+    <string name="ui_cuisine_6814ff" formatted="false">Mat</string>
+    <string name="ui_cuisine_leave_blank_for_any_1adbae" formatted="false">Mat · lämna tomt för någon</string>
+    <string name="ui_dates_are_reminders_to_check_you_fdb98c" formatted="false">Datum är påminnelser om att kontrollera din mat och dess förpackning; de är inte en garanti för säkerhet.</string>
+    <string name="ui_delete_all_kitchen_data_013193" formatted="false">Radera all köksdata</string>
+    <string name="ui_delete_all_kitchen_data_3aa3db" formatted="false">Ta bort all köksdata?</string>
+    <string name="ui_delete_e2d0a5" formatted="false">Ta bort</string>
+    <string name="ui_delete_this_recipe_4a5731" formatted="false">Ta bort det här receptet?</string>
+    <string name="ui_demo_kitchen_e41a43" formatted="false">Demo kök</string>
+    <string name="ui_demo_recipes_are_original_exampl_069377" formatted="false">Demo-recept är originalexempel. Demodata läggs bara till när du väljer det i ett tomt kök.</string>
+    <string name="ui_dietary_tags_comma_separated_7222ad" formatted="false">Diettags · kommaseparerade</string>
+    <string name="ui_difficulty_be4413" formatted="false">Svårighet</string>
+    <string name="ui_dishnest_0_1_0_development_previ_c14494" formatted="false">DishNest 0.1.0 · Utvecklingsförhandsvisning\\\\\\\\nSpara recept. Planera måltider. Laga handsfree.</string>
+    <string name="ui_dishnest_80ec64" formatted="false">DishNest</string>
+    <string name="ui_explore_a_demo_kitchen_6bdc4e" formatted="false">Utforska ett demokök</string>
+    <string name="ui_explore_dishnest_b5a56c" formatted="false">Utforska DishNest</string>
+    <string name="ui_explore_dishnest_premium_5a187f" formatted="false">Utforska DishNest Premium</string>
+    <string name="ui_explore_premium_7a1440" formatted="false">Utforska Premium →</string>
+    <string name="ui_export_json_backup_0db468" formatted="false">Exportera JSON-säkerhetskopia</string>
+    <string name="ui_export_recipe_book_as_text_f6ad1f" formatted="false">Exportera receptbok som text</string>
+    <string name="ui_export_text_e4c312" formatted="false">Exportera text</string>
+    <string name="ui_finish_cooking_073c7a" formatted="false">Avsluta tillagningen</string>
+    <string name="ui_from_this_week_s_plan_d1be4f" formatted="false">Från veckans plan</string>
+    <string name="ui_generated_quantities_reflect_pla_61a80d" formatted="false">Genererade kvantiteter återspeglar planerade serveringar och dra av kompatibla skafferikvantiteter. Ombyggnad behåller manuella föremål.</string>
+    <string name="ui_give_it_a_little_time_adfe27" formatted="false">Ge det lite tid</string>
+    <string name="ui_good_food_less_waste_4eb429" formatted="false">Bra mat, mindre svinn</string>
+    <string name="ui_good_recipes_deserve_a_place_to__f1bd5e" formatted="false">Bra recept förtjänar en plats att bo på.</string>
+    <string name="ui_import_2cff9b" formatted="false">Importera</string>
+    <string name="ui_import_json_backup_fe0cd1" formatted="false">Importera JSON-säkerhetskopia</string>
+    <string name="ui_import_this_backup_ecd47c" formatted="false">Importera denna säkerhetskopia?</string>
+    <string name="ui_import_validates_the_entire_back_86e01c" formatted="false">Import validerar hela säkerhetskopian innan du skriver och kräver ett tomt kök.</string>
+    <string name="ui_ingredients_87675d" formatted="false">Ingredienser</string>
+    <string name="ui_ingredients_one_per_line_e_g_200_d4d092" formatted="false">Ingredienser · en per rad (t.ex. 200 g mjöl)</string>
+    <string name="ui_item_name_70d5f4" formatted="false">Objektets namn</string>
+    <string name="ui_keep_a_copy_e53d3b" formatted="false">Behåll en kopia</string>
+    <string name="ui_keep_aggregate_usage_counts_on_t_a9093e" formatted="false">Behåll sammanlagda användningsräkningar på den här enheten</string>
+    <string name="ui_keep_cooking_d9de3b" formatted="false">Fortsätt laga mat</string>
+    <string name="ui_keep_my_kitchen_79ce76" formatted="false">Behåll mitt kök</string>
+    <string name="ui_keep_track_of_what_you_already_h_9f24a1" formatted="false">Håll reda på vad du redan har.</string>
+    <string name="ui_language_accessibility_24f044" formatted="false">Språk och tillgänglighet</string>
+    <string name="ui_let_s_make_something_good_8f500e" formatted="false">Låt oss göra något bra</string>
+    <string name="ui_load_demo_kitchen_df8474" formatted="false">Ladda demo kök</string>
+    <string name="ui_made_again_loved_again_f1ebfd" formatted="false">Gjort igen. Älskad igen.</string>
+    <string name="ui_made_for_the_joy_of_cooking_c83bee" formatted="false">Tillverkad för glädjen att laga mat.</string>
+    <string name="ui_make_it_yours_34ca8a" formatted="false">Gör det till ditt</string>
+    <string name="ui_make_room_for_good_food_e392e4" formatted="false">Gör plats för god mat</string>
+    <string name="ui_make_shopping_list_ad0a17" formatted="false">Gör en inköpslista</string>
+    <string name="ui_make_yourself_at_home_a0548a" formatted="false">Känn dig som hemma</string>
+    <string name="ui_maximum_total_minutes_4e76ea" formatted="false">Maximalt antal minuter</string>
+    <string name="ui_method_one_step_per_line_322349" formatted="false">Gör så här · ett steg per rad</string>
+    <string name="ui_minutes_1_1440_5357e2" formatted="false">minuter (1–1440)</string>
+    <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">Ingen registrering, reklam eller analysöverföring. Recept och köksdata finns kvar på den här enheten. Engelsk fotoigenkänning körs på enheten. Webbplatsimport kontaktar den begärda webbplatsen och omdirigerar. Rösten är push-to-talk; din talleverantör kan bearbeta ljud online. DishNest lagrar inget råljud. När den är konfigurerad skickar fakturering Amazon användar- och kvittoidentifierare till verifieringstjänsten och Amazon; signerade kvitton lagras privat för återställning och offlineåtkomst. Cloud backup är inte ansluten.</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">Prenumerationer förnyas via Amazon tills de avslutas i dina Amazon-prenumerationsinställningar. Amazon visar gällande pris, faktureringsperiod och eventuella erbjudanden innan du bekräftar. Ett livstidsköp är en engångsbetalning. Ingen rättegång utlovas av DishNest.</string>
+    <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">Anteckningar från ditt kök</string>
+    <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">Av som standard. Antalet innehåller inget receptinnehåll, ljud, namn eller identifierare. Ingenting överförs. Att stänga av raderar dessa räknare. Antalet köp och provomvandlingar är inaktiva medan fakturering är inaktiverat.</string>
+    <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">En lista, en lättare butik</string>
+    <string name="ui_optional_usage_counts_ea8511" formatted="false">Valfri användning räknas</string>
+    <string name="ui_permanently_delete_9003e1" formatted="false">Ta bort permanent</string>
+    <string name="ui_permanently_remove_all_local_rec_62eb3a" formatted="false">Ta bort alla lokala recept, planer, skafferiartiklar, shoppingartiklar, mallar, timers och bifogade foton permanent. Exportera allt du vill behålla först.</string>
+    <string name="ui_personal_notes_210f34" formatted="false">Personliga anteckningar</string>
+    <string name="ui_plan_for_me_c13f33" formatted="false">Planera för mig</string>
+    <string name="ui_plan_seven_dinners_a453e5" formatted="false">Planera sju middagar</string>
+    <string name="ui_planned_premium_features_821e28" formatted="false">Premiumfunktioner</string>
+    <string name="ui_premium_is_being_prepared_this_d_c133a3" formatted="false">Obegränsade recept, receptimport och återanvändbara mallar för måltidsplaner.</string>
+    <string name="ui_prep_minutes_87773e" formatted="false">Förberedande minuter</string>
+    <string name="ui_privacy_permissions_77c242" formatted="false">Sekretess och behörigheter</string>
+    <string name="ui_quantity_blank_if_unknown_1d8e1a" formatted="false">Antal · tom om okänd</string>
+    <string name="ui_read_a_recipe_photo_on_your_devi_ea83af" formatted="false">Läs ett receptfoto på din enhet. Den medföljande engelska OCR-modellen fungerar offline; noggrannheten beror på fotot. Din bild laddas inte upp.</string>
+    <string name="ui_read_step_e03fc7" formatted="false">Läs steg</string>
+    <string name="ui_recipe_name_c343c4" formatted="false">Receptnamn</string>
+    <string name="ui_required_dietary_tag_exact_saved_84dad6" formatted="false">Obligatorisk kosttagg · exakt sparad tagg</string>
+    <string name="ui_restore_amazon_purchases_3b7842" formatted="false">Återställ Amazon-köp</string>
+    <string name="ui_review_every_ingredient_and_step_5bcc99" formatted="false">Granska varje ingrediens och steg innan du sparar. Saknade serveringsstorlekar och tider måste anges; använd endast 0 minuter när det är lämpligt.</string>
+    <string name="ui_review_structured_recipe_4cf14b" formatted="false">Granska strukturerat recept</string>
+    <string name="ui_room_for_more_627976" formatted="false">Plats för fler</string>
+    <string name="ui_save_1509f5" formatted="false">Spara</string>
+    <string name="ui_save_recipe_5622a7" formatted="false">Spara recept</string>
+    <string name="ui_save_template_47f72a" formatted="false">Spara mall</string>
+    <string name="ui_save_this_week_s_rhythm_229a2e" formatted="false">Spara veckans rytm</string>
+    <string name="ui_servings_32939b" formatted="false">Portioner</string>
+    <string name="ui_seven_dinners_from_your_saved_re_db57ba" formatted="false">Sju middagar från dina sparade recept, med skafferi tändstickor först. Detta körs helt på din enhet.</string>
+    <string name="ui_share_list_33f118" formatted="false">Dela lista</string>
+    <string name="ui_source_url_1adf66" formatted="false">Källwebbadress</string>
+    <string name="ui_speech_recognition_and_language__01e307" formatted="false">Taligenkänning och språkstöd varierar beroende på enhet. Alla tillagningssteg och timers fungerar genom beröring.</string>
+    <string name="ui_start_timer_4fcf31" formatted="false">Starta timer</string>
+    <string name="ui_tap_to_speak_8e8fa9" formatted="false">Tryck för att tala</string>
+    <string name="ui_template_name_7b905e" formatted="false">Mallnamn</string>
+    <string name="ui_the_app_follows_your_device_s_la_2ed1cc" formatted="false">Appen följer din enhets språk, textstorlek och layoutriktning. Gränssnittsöversättningar är utkast som väntar på granskning som modersmål. Matlagningsläget använder stor text och håller skärmen vaken.</string>
+    <string name="ui_the_backup_will_be_validated_and_1a7df3" formatted="false">Säkerhetskopieringen kommer att valideras och läggas till i ett tomt kök. Befintlig data kommer inte att skrivas över.</string>
+    <string name="ui_this_also_removes_it_from_planne_c25d45" formatted="false">Detta tar också bort det från planerade måltider. Exportera först en kopia om du vill behålla den.</string>
+    <string name="ui_this_cannot_be_undone_export_a_b_dfe37b" formatted="false">Detta kan inte ångras. Exportera en säkerhetskopia innan du fortsätter.</string>
+    <string name="ui_timer_label_6a43fd" formatted="false">Timeretikett</string>
+    <string name="ui_today_2b065c" formatted="false">Idag</string>
+    <string name="ui_under_30_min_c9922c" formatted="false">Under 30 min</string>
+    <string name="ui_unit_g_kg_ml_l_tsp_tbsp_6e0535" formatted="false">Enhet · g, kg, ml, l, tsk, msk...</string>
+    <string name="ui_unlimited_recipes_meal_plan_temp_05c133" formatted="false">Verifierad åtkomst cachelagras i upp till 24 timmar, begränsat av alla kända prenumerationer som löper ut. Återanslut och återställ om verifieringen löper ut. Sparade recept finns kvar.</string>
+    <string name="ui_use_camera_25987b" formatted="false">Använd kamera</string>
+    <string name="ui_use_what_you_have_37fd8b" formatted="false">Använd det du har</string>
+    <string name="ui_validate_and_import_c02c3a" formatted="false">Validera och importera</string>
+    <string name="ui_view_original_source_4dd847" formatted="false">Visa originalkällan</string>
+    <string name="ui_what_s_in_your_kitchen_577097" formatted="false">Vad finns i ditt kök?</string>
+    <string name="ui_your_everyday_kitchen_f3db1b" formatted="false">DITT VARDAGS KÖK</string>
+    <string name="ui_your_kitchen_beautifully_togethe_45a076" formatted="false">Ditt kök, vackert tillsammans.</string>
+    <string name="ui_your_recipe_book_e5e04f" formatted="false">Din receptbok</string>
+    <string name="ui_your_recipes_and_saved_templates_56c9f9" formatted="false">Dina recept och sparade mallar kommer att förbli tillgängliga.</string>
+    <string name="ui_your_recipes_plans_pantry_and_sh_135c7c" formatted="false">Dina recept, planer, skafferi och inköpslista finns på den här enheten. JSON-säkerhetskopior utesluter bifogade foton och timers. Lagra export någonstans privat.</string>
+    <string name="billing_not_configured">För att köpa måste Amazons katalog och verifieringstjänst konfigureras. Ingen avgift kan tas ut i denna konstruktion.</string>
+    <string name="billing_ready">Amazon-kontot är klart. Priserna tillhandahålls av Amazon.</string>
+    <string name="billing_retry">Kunde inte nå butiken. Försök igen.</string>
+    <string name="billing_account_unavailable">Amazon-köp är inte tillgängligt. Logga in på Amazon på en Fire-enhet som stöds och försök igen.</string>
+    <string name="billing_already_owned">Redan köpt. Kontrollerar dina inköp.</string>
+    <string name="billing_pending">Väntar på Amazons köpgodkännande. Premium kommer att låsas upp efter godkännande och verifiering.</string>
+    <string name="billing_unavailable_product">Den här produkten är inte tillgänglig på din Amazon-marknad.</string>
+    <string name="billing_purchase_failed">Köpet slutfördes inte. Du kan försöka igen eller återställa köp.</string>
+    <string name="billing_verification_retry">Verifieringen kunde inte avslutas. All befintlig verifierad åtkomst kvarstår tills dess verifiering löper ut. Återställ för att försöka igen.</string>
+    <string name="billing_active">DishNest Premium är aktivt.</string>
+    <string name="billing_no_purchases">Inget aktivt Premium-köp hittades för detta Amazon-konto.</string>
+    <string name="premium_required">Denna funktion kräver DishNest Premium. Öppna Inställningar för att se tillgängliga planer.</string>
+    <string name="premium_features">Obegränsade recept, receptimport och återanvändbara mallar för måltidsplaner.</string>
+    <string name="premium_terms">Prenumerationer förnyas via Amazon tills de avslutas i dina Amazon-prenumerationsinställningar. Amazon visar gällande pris, faktureringsperiod och eventuella erbjudanden innan du bekräftar. Ett livstidsköp är en engångsbetalning. Ingen rättegång utlovas av DishNest.</string>
+    <string name="premium_cache">Verifierad åtkomst cachelagras i upp till 24 timmar, begränsat av alla kända prenumerationer som löper ut. Återanslut och återställ om verifieringen löper ut. Sparade recept finns kvar.</string>
+    <string name="edition_free">Gratis upplaga · 25 receptgräns</string>
+    <string name="edition_premium">Premium</string>
+    <string name="copy_0070948938" formatted="false">Prova nästa steg, upprepa det, visa ingredienser eller ställ in en timer på tio minuter.</string>
+    <string name="copy_024950cf2c" formatted="false">Importera recept</string>
+    <string name="copy_02a9db66ee" formatted="false">Duplicera recept</string>
+    <string name="copy_03ba74aae3" formatted="false">Granska receptet</string>
+    <string name="copy_04bf79e202" formatted="false">Ta bort recept</string>
+    <string name="copy_073c7a8f10" formatted="false">Avsluta tillagningen</string>
+    <string name="copy_206e1064b7" formatted="false">Lägg till instruktioner till detta recept.</string>
+    <string name="copy_2198638b49" formatted="false">Planera några måltider och ta sedan ihop ingredienserna.</string>
+    <string name="copy_21fbde19cf" formatted="false">Nästa vecka</string>
+    <string name="copy_241171761e" formatted="false">God mat är värt att behålla.</string>
+    <string name="copy_24486a0cb6" formatted="false">Inga instruktioner</string>
+    <string name="copy_27809578e7" formatted="false">Klistra in recepttext</string>
+    <string name="copy_298a9207a7" formatted="false">Nästa steg</string>
+    <string name="copy_2db80e2a1d" formatted="false">Ange en icke-negativ kvantitet.</string>
+    <string name="copy_2f4ddffe07" formatted="false">Timern pausad</string>
+    <string name="copy_318c1da8d9" formatted="false">Föregående steg</string>
+    <string name="copy_357d388fdf" formatted="false">Avbryt timer</string>
+    <string name="copy_3621a99bef" formatted="false">Växla favorit</string>
+    <string name="copy_3927421bab" formatted="false">Ändra måltid eller portioner</string>
+    <string name="copy_4304f7be23" formatted="false">Sparade recept</string>
+    <string name="copy_477ef9ae15" formatted="false">Din vecka, genomtänkt planerad</string>
+    <string name="copy_47b0904ec9" formatted="false">Webbplatslänk</string>
+    <string name="copy_481682c207" formatted="false">Redigera recept</string>
+    <string name="copy_48432b3843" formatted="false">Lägg till skafferi</string>
+    <string name="copy_49b8bc2c67" formatted="false">Lägg till receptfoto</string>
+    <string name="copy_4d68fe9e8f" formatted="false">Ingen kameraapp är tillgänglig. Välj en bild istället.</string>
+    <string name="copy_553628331c" formatted="false">Ditt kök, på ditt sätt</string>
+    <string name="copy_55e1a0c898" formatted="false">Pausa eller återuppta timern</string>
+    <string name="copy_579e329ab4" formatted="false">Bekräfta en serveringsstorlek från 1 till 100.</string>
+    <string name="copy_591303470a" formatted="false">Lägg till det du har för att göra din nästa butik lite smartare.</string>
+    <string name="copy_5ce282fca6" formatted="false">Familjens favoriter</string>
+    <string name="copy_5d4570598c" formatted="false">Dela recept</string>
+    <string name="copy_5ecc81d67a" formatted="false">Kan inte skriva export</string>
+    <string name="copy_640c34133b" formatted="false">Middagar på vardagskvällar</string>
+    <string name="copy_66bf733db7" formatted="false">Mikrofonbehörighet avvisades. Alla pekkontroller förblir tillgängliga.</string>
+    <string name="copy_672e21cbc1" formatted="false">Kan inte skriva säkerhetskopia</string>
+    <string name="copy_68669895ac" formatted="false">Ange ett objektnamn.</string>
+    <string name="copy_6a38c0b66f" formatted="false">Inköpslista exporterad</string>
+    <string name="copy_6be2cd1944" formatted="false">Ingredienser visas</string>
+    <string name="copy_74a883a037" formatted="false">Inställningar</string>
+    <string name="copy_76c65b7344" formatted="false">Det går inte att importera recept</string>
+    <string name="copy_793b69cce2" formatted="false">Måltider denna vecka</string>
+    <string name="copy_7d9eb7acb1" formatted="false">Stäng</string>
+    <string name="copy_7ec446a336" formatted="false">Vet vad du har. Gör något vackert.</string>
+    <string name="copy_86b1fdfa00" formatted="false">Ta bort skafferi</string>
+    <string name="copy_89ca7aafe1" formatted="false">Alla ingrediensnamn hittades. Kontrollera mängderna före tillagning.</string>
+    <string name="copy_89ea751a62" formatted="false">Receptbok exporterad</string>
+    <string name="copy_8b566d5081" formatted="false">Välkommen till ditt kök</string>
+    <string name="copy_8d014e1c45" formatted="false">Lägg till recept</string>
+    <string name="copy_9328724b4c" formatted="false">Klistra in text</string>
+    <string name="copy_93aa52c0ba" formatted="false">Ta bort måltid</string>
+    <string name="copy_97a804fd48" formatted="false">Shoppingvara</string>
+    <string name="copy_9be45213e6" formatted="false">Inga aktiva timers</string>
+    <string name="copy_9d3b335d3c" formatted="false">Läser recept...</string>
+    <string name="copy_9ee92f81e3" formatted="false">Att hämta</string>
+    <string name="copy_9f375d0d3d" formatted="false">DishNest inköpslista</string>
+    <string name="copy_9f472a48e0" formatted="false">Inkludera en titel, en rubrik för ingredienser och en rubrik för metod eller instruktioner. Inget som saknas kommer att uppfinnas.</string>
+    <string name="copy_9f6ac50566" formatted="false">En vecka som fungerar för dig</string>
+    <string name="copy_a0910e26a9" formatted="false">Importera recept JSON-LD från en offentlig HTTPS-sida som du har behörighet att spara. Begränsade sidor förbigås inte.</string>
+    <string name="copy_a25d1bda32" formatted="false">DishNest Premium</string>
+    <string name="copy_a6ebea75ab" formatted="false">OCR kunde inte initieras.</string>
+    <string name="copy_a985a43f15" formatted="false">Säkerhetskopiering exporterad (foton är exkluderade)</string>
+    <string name="copy_ab00db4db2" formatted="false">Lägg till ett receptnamn, ingredienser och metod.</string>
+    <string name="copy_ab524fd1c2" formatted="false">Ta med ett recept hem</string>
+    <string name="copy_adda900c1c" formatted="false">Spara ditt första recept</string>
+    <string name="copy_b0059bc190" formatted="false">Lägg till ett recept eller försök med en annan sökning.</string>
+    <string name="copy_b5b34f89ff" formatted="false">Skafferiobjekt</string>
+    <string name="copy_c0f8bbcd41" formatted="false">Föregående vecka</string>
+    <string name="copy_c7bb32b3d5" formatted="false">Alla recept</string>
+    <string name="copy_ca07f55dcb" formatted="false">Ange berednings- och tillagningsminuter mellan 0 och 10080.</string>
+    <string name="copy_ca2fa599a0" formatted="false">Bra saker i ditt skafferi</string>
+    <string name="copy_cdc99bac2c" formatted="false">Ingen läsbar text hittades. Prova ett ljusare, skarpare foto.</string>
+    <string name="copy_cf31825cce" formatted="false">Det gick inte att öppna säkerhetskopian</string>
+    <string name="copy_d11fcfd774" formatted="false">Ingrediens hittades inte. Tryck på Ingredienser för att granska listan.</string>
+    <string name="copy_d84eebada9" formatted="false">Foto</string>
+    <string name="copy_d944203610" formatted="false">Lägg till ett objekt</string>
+    <string name="copy_d97d51d370" formatted="false">Favoriter</string>
+    <string name="copy_e2a2406740" formatted="false">Allt du behöver</string>
+    <string name="copy_e39b24993c" formatted="false">Favorit</string>
+    <string name="copy_e400521d2f" formatted="false">Växla talad vägledning</string>
+    <string name="copy_e5e04f3aa7" formatted="false">Din receptbok</string>
+    <string name="copy_e5fc1da796" formatted="false">Redigera skafferi</string>
+    <string name="copy_eacb35734f" formatted="false">Privat genom design. Din att behålla.</string>
+    <string name="copy_f03f0e4ef3" formatted="false">Lite mindre \"vad blir det till middag?\"</string>
+    <string name="copy_f15ef2ba77" formatted="false">Aviseringar är avstängda. Håll tillagningsläget öppet för att se timers.</string>
+    <string name="copy_f46668cb02" formatted="false">Ändra receptfoto</string>
+    <string name="copy_f60047d5c0" formatted="false">Det går inte att läsa bilden</string>
+    <string name="copy_ff59fa9de2" formatted="false">DishNest-logotypen</string>
+    <string name="third_party_notices">Meddelanden från tredje part</string>
+    <string name="billing_monthly">Månadsabonnemang</string>
+    <string name="billing_annual">Årlig prenumeration</string>
+    <string name="billing_one_time">Engångsköp</string>
+    <string name="meals_swapped">Måltider byttes</string>
+    <string name="swap_meals">Byt två måltider</string>
+    <string name="swap_pick">Välj två planerade måltider</string>
+    <string name="source_https_required">Källwebbadressen måste börja med https://.</string>
+    <string name="backup_imported">Säkerhetskopiering importerad</string>
+    <string name="export_photo_backup">Exportera säkerhetskopia med foton (ZIP)</string>
+    <string name="import_photo_backup">Importera säkerhetskopia med foton (ZIP)</string>
+    <string name="photo_backup_limits">ZIP innehåller receptfoton, upp till 64 MB. Import kräver ett tomt kök. Timers och inköpsrekord är exkluderade.</string>
+    <string name="duration_minutes">%1$d min</string>
+    <string name="servings_value">Portioner: %1$d</string>
+    <string name="prep_value">Förberedelser: %1$s</string>
+    <string name="cook_value">Cook: %1$s</string>
+    <string name="step_position">Steg %1$d av %2$d</string>
+    <string name="use_template">Använd %1$s</string>
+    <string name="check_date_value">Kontrolldatum: %1$s</string>
+    <string name="past_date_value">Datum passerat: %1$s</string>
+    <string name="pantry_match">Ingrediensnamn i skafferiet: %1$d / %2$d</string>
+    <string name="hero_planned">På menyn idag</string>
+    <string name="hero_saved">Från din receptbok</string>
+    <string name="hero_inspiration">En god måltid börjar med lite inspiration.</string>
+    <string name="slot_breakfast">Frukost</string>
+    <string name="slot_lunch">Lunch</string>
+    <string name="slot_dinner">Middag</string>
+    <string name="slot_snacks">Snacks</string>
+    <string name="decrease_value">Minska %1$s</string>
+    <string name="increase_value">Öka %1$s</string>
+    <string name="people_label">Människor</string>
+    <string name="paused_label">Pausad</string>
+    <string name="timer_ready">Din tillagningstimer är klar.</string>
+    <string name="timer_channel">Matlagningstimer</string>
+    <string name="timer_set">Timer inställd: %1$s</string>
+    <string name="voice_listening">Lyssnar...</string>
+    <string name="voice_processing">Bearbetar...</string>
+    <string name="voice_output_unavailable">Talutgång är inte tillgänglig. Följ steget på skärmen.</string>
+    <string name="voice_unavailable">Taligenkänning är inte tillgänglig. Använd pekkontroller.</string>
+    <string name="voice_no_match">Inget kommando hört. Tryck på mikrofonen för att försöka igen.</string>
+    <string name="recipe_filters">Receptfilter</string>
+    <string name="any_filter">Alla</string>
+    <string name="clear_filters">Rensa filter</string>
+    <string name="sort_title">Sortera efter titel</string>
+    <string name="sort_recent">Nyligen uppdaterad</string>
+    <string name="plan_meals">Planera måltider</string>
+    <string name="open_pantry">Öppet skafferi</string>
+    <string name="meal_inspiration">Något gott?</string>
+    <string name="voice_examples">Nästa steg · föregående steg · upprepa · ingredienser · avsluta matlagningen · timer 5 minuter</string>
+    <string name="default_plan">Min måltidsplan</string>
+    <string name="manage_plans">Hantera planer</string>
+    <string name="plan_name">Planens namn</string>
+    <string name="rename_plan">Byt namn på plan</string>
+    <string name="delete_plan">Ta bort plan</string>
+    <string name="new_plan_name">Nytt plannamn</string>
+    <string name="create_plan">Skapa plan</string>
+    <string name="more_plans_premium">Fler planer kräver Premium. Befintliga planer finns kvar.</string>
+    <string name="delete_plan_warning">Ta bort %1$s och dess planerade måltider? Recept och andra planer hålls.</string>
+    <string name="pantry_reminders">Påminnelser om skafferikontroll</string>
+    <string name="pantry_reminder_hint">Valfri påminnelse runt 09:00 för kontrolldatum inom tre dagar. Leveransen kan försenas av enheten. Kolla maten själv.</string>
+    <string name="pantry_reminder_message">Vissa datum för skafferikontroll kommer snart. Se över ditt skafferi.</string>
+    <string name="crop_photo">Beskär receptfoto</string>
+    <string name="crop_left">Vänster kant</string>
+    <string name="crop_top">Överkant</string>
+    <string name="crop_right">Höger kant</string>
+    <string name="crop_bottom">Nederkant</string>
+    <string name="crop_reset">Använd hela bilden</string>
+    <string name="crop_read">Läs valt område</string>
+    <string name="crop_hint">Justera kanterna för att inkludera receptet. Det skuggade området är exkluderat. OCR läser för närvarande engelsk text.</string>
+    <string name="crop_preview">Förhandsvisning av receptbeskärning</string>
+    <string name="voice_focus_unavailable">Ljudet är upptaget. Använd steget på skärmen.</string>
+    <string name="combine_plan_shopping">Shopping från utvalda planer</string>
+    <string name="error_action_retry">Det gick inte att slutföra den här åtgärden. Försök igen.</string>
+    <string name="recipe_saved">Receptet har sparats</string>
+    <string name="recipe_deleted">Recept raderat</string>
+    <string name="dinners_planned">Sju middagar planerade</string>
+    <string name="template_saved">Mallen sparad</string>
+    <string name="shopping_updated">Inköpslistan uppdaterad; skafferi kvantiteter avdragna</string>
+    <string name="demo_loaded">Demo-kök laddat</string>
+    <string name="kitchen_deleted">All köksdata raderad</string>
+    <string name="error_recipe_fields">Lägg till en titel, 1–100 portioner, ingredienser och instruktioner.</string>
+    <string name="error_quantity">Granska ingrediensnamn och kvantiteter.</string>
+    <string name="error_no_match">Inga sparade recept matchar dessa inställningar.</string>
+    <string name="error_previous_week">Det finns inga måltider under föregående vecka.</string>
+    <string name="error_empty_week">Planera först en måltid för den här veckan.</string>
+    <string name="error_missing_record">Denna artikel finns inte längre. Välj det igen.</string>
+    <string name="error_plan_name">Ange ett plannamn på upp till 200 tecken.</string>
+    <string name="error_plan_limit">Plangränsen är 100.</string>
+    <string name="error_keep_plan">Håll minst en måltidsplan.</string>
+    <string name="error_same_plan">Välj två måltider i samma plan.</string>
+    <string name="error_recipe_limit">Den kostnadsfria receptboken innehåller 25 recept. Premium ger mer utrymme.</string>
+    <string name="error_empty_kitchen">Import kräver ett tomt kök. Exportera befintlig data innan du raderar den.</string>
+    <string name="error_invalid_backup">Det gick inte att importera denna säkerhetskopia. Kontrollera filformat, storlek och innehåll.</string>
+    <string name="error_import_text">Kontrollera recepttexten och avsnittsrubriker. Använd inte mer än 100 000 tecken.</string>
+    <string name="error_import_website">Det gick inte att importera den här sidan. Kontrollera den offentliga HTTPS-länken och anslutningen, eller använd textimport med behörighet.</string>
+    <string name="error_invalid_date">Ange ett giltigt datum i formatet ÅÅÅÅ-MM-DD.</string>
+    <string name="category_meat">Kött &amp; fisk</string>
+    <string name="category_dairy">Mejeri &amp; ägg</string>
+    <string name="category_produce">Frukt och grönsaker</string>
+    <string name="category_cupboard">Skåp</string>
+    <string name="category_other">Annat</string>
+    <string name="amount_unspecified">Belopp ej angivet</string>
+    <string name="difficulty_easy">Lätt</string>
+    <string name="difficulty_medium">Medium</string>
+    <string name="difficulty_hard">Svårt</string>
+    <string name="method_heading">Gör så här</string>
+    <string name="unit_g">g</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_mg">mg</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_l">l</string>
+    <string name="unit_tsp">tsk</string>
+    <string name="unit_tbsp">msk</string>
+    <string name="unit_oz">oz</string>
+    <string name="unit_lb">lb</string>
+    <string name="premium_available">Mer utrymme för din receptbok. Välj ett erbjudande nedan; Amazon visar det slutliga priset innan du bekräftar.</string>
+    <string name="premium_features_heading">Premiumfunktioner</string>
+    <string name="premium_purchase_terms">Livstid är ett köp utan prenumeration. Månatliga och årliga prenumerationer förnyas automatiskt om de inte avbryts via Amazon. Återställ inköp med samma Amazon-konto.</string>
+    <string name="recipe_copy_title">%1$s (kopia)</string>
+    <string name="language_title">Appens språk</string>
+    <string name="language_system">Använd enhetsspråk</string>
+    <string name="language_help">Välj ett appspråk eller följ din enhet. Textstorleken följer dina enhetsinställningar. Dina sparade recept är oförändrade.</string>
+<plurals name="recipe_count">
+        <item quantity="one">%d recept</item>
+        <item quantity="other">%d recept</item>
+    </plurals>
+
+
+
+</resources>

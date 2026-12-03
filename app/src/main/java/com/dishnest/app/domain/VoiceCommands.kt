@@ -34,6 +34,12 @@ object VoiceParser {
         "pl" to "ile (.+?) potrzebuję",
         "ar" to "كم أحتاج من (.+?)",
         "hi" to "मुझे (.+?) कितन[ाीे] चाहिए",
+        "ja" to "(.+?)は(?:どのくらい|どれくらい)必要",
+        "ko" to "(.+?) 얼마나 필요(?:해요|한가요)",
+        "zh" to "需要多少(.+?)",
+        "tr" to "ne kadar (.+?) (?:gerekiyor|gerekli)",
+        "id" to "berapa banyak (.+?) yang (?:dibutuhkan|diperlukan)",
+        "sv" to "hur mycket (.+?) (?:behöver jag|behövs)",
     ).mapValues { (_, pattern) -> Regex("^$pattern$") }
     private data class Phrases(
         val next: List<String>, val previous: List<String>, val repeat: List<String>,
@@ -66,13 +72,27 @@ object VoiceParser {
             "المكونات|اعرض المكونات", "إنهاء|إنهاء الطهي", "كم تبقى من الوقت", "أوقف المؤقت مؤقتا", "مؤقت", "دقيقة|دقائق", "ثانية|ثواني|ثوان"),
         "hi" to phrases("अगला|अगला चरण", "पिछला|पिछला चरण", "दोहराएँ|खाना पकाना शुरू करें",
             "सामग्री|सामग्री दिखाएँ", "समाप्त|खाना पकाना समाप्त करें", "कितना समय बचा है", "टाइमर रोकें", "टाइमर", "मिनट", "सेकंड"),
+        "ja" to phrases("次へ|次の手順", "戻る|前の手順", "繰り返し|調理を始める", "材料|材料を表示",
+            "調理を終了", "残り時間", "タイマーを一時停止", "タイマー", "分", "秒"),
+        "ko" to phrases("다음|다음 단계", "이전|이전 단계", "다시 읽기|요리 시작", "재료|재료 보기",
+            "요리 종료", "남은 시간", "타이머 일시 정지", "타이머", "분", "초"),
+        "zh" to phrases("下一步", "上一步", "重复|重複|开始烹饪|開始烹飪", "食材|显示食材|顯示食材",
+            "结束烹饪|結束烹飪", "剩余时间|剩餘時間", "暂停计时器|暫停計時器", "计时器|計時器", "分钟|分鐘", "秒"),
+        "tr" to phrases("sonraki|sonraki adım", "önceki|önceki adım", "tekrarla|pişirmeye başla", "malzemeler|malzemeleri göster",
+            "pişirmeyi bitir", "kalan süre", "zamanlayıcıyı duraklat", "zamanlayıcı", "dakika", "saniye"),
+        "id" to phrases("berikutnya|langkah berikutnya", "sebelumnya|langkah sebelumnya", "ulangi|mulai memasak", "bahan|tampilkan bahan",
+            "selesai memasak", "sisa waktu", "jeda timer", "timer|pengatur waktu", "menit", "detik"),
+        "sv" to phrases("nästa|nästa steg", "föregående|föregående steg", "upprepa|börja laga mat", "ingredienser|visa ingredienser",
+            "avsluta matlagningen", "återstående tid", "pausa timern", "timer", "minut|minuter", "sekund|sekunder"),
     )
 
     fun parse(text: String, language: String = "en"): VoiceCommand {
         // Match complete commands rather than fragments inside unrelated words or compound requests.
         val family = language.lowercase(java.util.Locale.ROOT).substringBefore('-').substringBefore('_')
         val dictionary = dictionaries[family] ?: dictionaries.getValue("en")
-        val t = text.lowercase(java.util.Locale.ROOT).trim().trimEnd('.', '!', '?', '؟', '।').trim()
+        val caseLocale = if (family == "tr") java.util.Locale.forLanguageTag("tr") else java.util.Locale.ROOT
+        val t = java.text.Normalizer.normalize(text.lowercase(caseLocale), java.text.Normalizer.Form.NFC)
+            .trim().trimEnd('.', '!', '?', '؟', '।', '。', '！', '？').trim()
         when (t) {
             in dictionary.next -> return VoiceCommand.Next
             in dictionary.previous -> return VoiceCommand.Previous
@@ -87,9 +107,13 @@ object VoiceParser {
         }
         if (family != "en" && family in dictionaries) {
             val localized = t.map { character ->
-                Character.digit(character, 10).takeIf { it >= 0 }?.let { ('0'.code + it).toChar() } ?: character
+                Character.digit(character, 10).takeIf { it >= 0 }?.let { ('0'.code + it).toChar() }
+                    ?: if (character.isWhitespace()) ' ' else character
             }.joinToString("")
-            val duration = Regex("^${Regex.escape(dictionary.timer)} ([0-9]+) (${dictionary.minutes}|${dictionary.seconds})$").matchEntire(localized)
+            val timerWords = dictionary.timer.split('|').joinToString("|") { Regex.escape(it) }
+            val units = "${dictionary.minutes}|${dictionary.seconds}"
+            val duration = Regex("^(?:$timerWords)\\s*([0-9]+)\\s*($units)$").matchEntire(localized)
+                ?: (if (family in setOf("ja", "ko", "zh")) Regex("^([0-9]+)\\s*($units)\\s*(?:$timerWords)$").matchEntire(localized) else null)
                 ?: return VoiceCommand.Unknown
             val amount = duration.groupValues[1].toLongOrNull() ?: return VoiceCommand.Unknown
             val multiplier = if (Regex(dictionary.seconds).matches(duration.groupValues[2])) 1L else 60L

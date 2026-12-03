@@ -12,6 +12,7 @@ object RecipeImport {
     private val ingredientHeadings = setOf(
         "ingredients", "zutaten", "ingredientes", "ingrédients", "ingredienti",
         "ingrediënten", "składniki", "المكونات", "مكونات", "المقادير", "सामग्री",
+        "材料", "食材", "재료", "malzemeler", "bahan", "bahan-bahan", "ingredienser",
     )
     private val methodHeadings = setOf(
         "instructions", "method", "directions", "steps", "zubereitung", "anleitung",
@@ -19,6 +20,8 @@ object RecipeImport {
         "méthode", "procedimento", "preparazione", "modo de preparo", "modo de preparação",
         "preparo", "preparação", "bereiding", "bereidingswijze", "przygotowanie",
         "sposób przygotowania", "طريقة التحضير", "الطريقة", "विधि", "बनाने की विधि",
+        "作り方", "手順", "조리법", "만드는 법", "做法", "步骤", "步驟", "製作方法",
+        "hazırlanışı", "hazırlık", "yapılışı", "cara membuat", "langkah-langkah", "gör så här", "tillagning",
     )
 
     private fun heading(line: String): String = java.text.Normalizer

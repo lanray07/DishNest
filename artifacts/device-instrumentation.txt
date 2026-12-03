@@ -1,4 +1,4 @@
-INSTRUMENTATION_STATUS: class=com.dishnest.app.ArabicFireUiTest
+﻿INSTRUMENTATION_STATUS: class=com.dishnest.app.ArabicFireUiTest
 INSTRUMENTATION_STATUS: current=1
 INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
 INSTRUMENTATION_STATUS: numtests=15
@@ -215,7 +215,7 @@ INSTRUMENTATION_STATUS: test=recipeSurvivesCloseAndReopen
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 44.606
+Time: 29.492
 
 OK (15 tests)
 

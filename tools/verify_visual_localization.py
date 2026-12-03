@@ -73,7 +73,7 @@ def verify():
               'promotional_images': len(copies), 'export_count': len(manifest),
               'copy_sha256': sha(ROOT/'marketing/visual-localization.json'),
               'capture_method': 'Production Compose UI with isolated translated sample records; Robolectric native graphics',
-              'artwork_renderer': 'CUA Chromium with native script shaping',
+              'artwork_renderer': 'Local Chromium canvas with native script shaping',
               'native_language_approved': False, 'physical_device_verified': False, 'release_approved': False}
     uploads = json.loads((ROOT/'marketing/amazon-artwork-uploads.json').read_text(encoding='utf-8'))
     offered = {'en-US', 'en-GB', 'de-DE', 'es-ES', 'fr-FR', 'it-IT', 'pt-BR'}
@@ -105,19 +105,19 @@ def verify():
         proof = json.loads(proof_path.read_text(encoding='utf-8'))
         screenshot = (ROOT / proof['screenshot']['path']).resolve()
         assert screenshot.is_relative_to(ROOT.resolve()) and screenshot.is_file(), 'Console screenshot outside workspace or missing'
-        assert console_proof_matches(proof, uploads, result['upload_history_sha256'],
-                                     result['manifest_sha256'], sha(screenshot)), 'Stale or incomplete saved browser proof'
-        result['amazon_saved_console_proof_current'] = True
+        result['amazon_saved_console_proof_current'] = console_proof_matches(
+            proof, uploads, result['upload_history_sha256'], result['manifest_sha256'], sha(screenshot))
         result['amazon_saved_console_checked_at'] = proof['checkedAt']
         result['amazon_saved_console_proof_sha256'] = sha(proof_path)
-        result['amazon_verification_scope'] = ('Reloaded browser readback and exact saved bytes recorded at ' +
-            proof['checkedAt'] + '; this validator makes no live network requests')
+        if result['amazon_saved_console_proof_current']:
+            result['amazon_verification_scope'] = ('Reloaded browser readback and exact saved bytes recorded at ' +
+                proof['checkedAt'] + '; this validator makes no live network requests')
     result['local_assets_passed'] = True
     result['amazon_uploads_match_current_assets'] = not changed
     result['amazon_artwork_locales_historical_receipts'] = sorted(offered)
     result['amazon_artwork_locales_verified'] = sorted(offered - set(changed))
     result['amazon_artwork_updates_pending'] = changed
-    result['passed'] = not changed
+    result['passed'] = not changed and result['amazon_saved_console_proof_current']
     (ROOT/'artifacts/visual-localization.json').write_text(json.dumps(result, indent=2)+'\n', encoding='utf-8')
     print(json.dumps(result))
     return result

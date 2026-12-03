@@ -1,0 +1,51 @@
+{
+  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "locale": "sv-SE",
+  "title": "DishNest - Receptbok och Matplanering",
+  "short_description": "Spara recept, planera veckans mat och skapa inköpslistor. Håll ordning i skafferiet och läs sparade recept utan internet.",
+  "full_description": "Dina recept, bilder och anteckningar på samma plats. DishNest hjälper dig med matplanering, inköpslistor och skafferiet. Köksuppgifterna sparas på din enhet.\n\nDin personliga receptbok\nRecept, bilder och anteckningar på samma plats.\n\nPlanera veckans måltider\nAnpassa portionerna och planera veckan.\n\nInköpslistan börjar med matplanen\nSlå ihop ingredienser och dra av det som finns hemma.\n\nLaga mat steg för steg\nPekkontroller, uppläsning och flera timerfunktioner.\n\nGranska innan du importerar\nImport kräver Premium. Textigenkänning i bilder stöder endast engelska.\n\nHåll koll på skafferiet\nSpara mängder och kontrolldatum. Påminnelser är valfria.\n\nLäs sparade recept utan internet\nLäs redan sparade recept utan internetanslutning.\n\nGör vardagsmaten enklare\nMallar och extra matplaner kräver Premium.\n\nIngen registrering, reklam eller analysöverföring. Recept och köksdata finns kvar på den här enheten. Engelsk fotoigenkänning körs på enheten. Webbplatsimport kontaktar den begärda webbplatsen och omdirigerar. Rösten är push-to-talk; din talleverantör kan bearbeta ljud online. DishNest lagrar inget råljud. När den är konfigurerad skickar fakturering Amazon användar- och kvittoidentifierare till verifieringstjänsten och Amazon; signerade kvitton lagras privat för återställning och offlineåtkomst. Cloud backup är inte ansluten.\n\nGratisversionen innehåller upp till 25 recept och en matplan. Premium ger fler recept, import, mallar, extra planer och gemensamma inköpslistor. Välj ett engångsköp med livslång åtkomst eller en månads- eller årsprenumeration. Kontrollera pris och villkor hos Amazon innan du bekräftar.\n\nPrenumerationer förnyas via Amazon tills de avslutas i dina Amazon-prenumerationsinställningar. Amazon visar gällande pris, faktureringsperiod och eventuella erbjudanden innan du bekräftar. Ett livstidsköp är en engångsbetalning. Ingen rättegång utlovas av DishNest.",
+  "feature_bullets": [
+    "Din personliga receptbok: Recept, bilder och anteckningar på samma plats.",
+    "Planera veckans måltider: Anpassa portionerna och planera veckan.",
+    "Inköpslistan börjar med matplanen: Slå ihop ingredienser och dra av det som finns hemma.",
+    "Håll koll på skafferiet: Spara mängder och kontrolldatum. Påminnelser är valfria.",
+    "Laga mat steg för steg: Pekkontroller, uppläsning och flera timerfunktioner."
+  ],
+  "keywords": [
+    "receptbok",
+    "matplanering",
+    "veckomeny",
+    "inköpslista",
+    "skafferi",
+    "matlagning",
+    "kökstimer",
+    "recept offline"
+  ],
+  "release_notes": "Systemets mörka läge, fler språk och bättre matlagningskontroller med stor text. Tydligare pekkontroller när taligenkänning saknas.",
+  "support_contact": "https://github.com/lanray07/DishNest/issues",
+  "support_email": "banksmi@mail.com",
+  "privacy_policy_url": "https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt",
+  "website_url": "https://github.com/lanray07/DishNest",
+  "amazon_listing_url": null,
+  "updated_at": "2026-12-03",
+  "draft_notes": {
+    "publication_permitted": false,
+    "console_entered": false,
+    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "required_publisher_inputs": [
+      "Native language and legal/privacy approval",
+      "Verified data-preserving exact production APK hardware tests and signing-key recovery",
+      "Remaining real Amazon purchase lifecycle evidence",
+      "Final live store forms, terms and publisher export certification"
+    ],
+    "native_language_approved": false,
+    "localized_artwork_approved": false,
+    "console_verified_after_reload": false,
+    "localized_artwork_prepared": true,
+    "localized_artwork_console_entered": false,
+    "previous_console_entry_retained": false,
+    "store_locale_availability_verified": false,
+    "keyword_basis": "Intent-based copy; search volume and ranking are not verified",
+    "previous_artwork_console_entry_retained": false
+  }
+}

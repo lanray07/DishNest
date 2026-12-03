@@ -1,0 +1,51 @@
+{
+  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "locale": "tr-TR",
+  "title": "DishNest - Tarif Defteri ve Yemek Planı",
+  "short_description": "Tariflerinizi kaydedin, haftalık yemeklerinizi ve alışverişinizi planlayın. Kiler stoklarını yönetin, kayıtlı tarifleri çevrimdışı okuyun.",
+  "full_description": "Tarifleriniz, fotoğraflarınız ve notlarınız bir arada. DishNest yemek planınızı, alışveriş listenizi ve kiler stoklarınızı düzenlemenize yardımcı olur. Mutfak verileri cihazınızda saklanır.\n\nKendi tarif defteriniz\nTarifler, fotoğraflar ve notlar bir arada.\n\nHaftalık yemeklerinizi planlayın\nPorsiyonları ayarlayın, haftanızı düzenleyin.\n\nPlanınızdan alışveriş listesine\nMalzemeleri birleştirin, kilerdeki miktarları düşün.\n\nAdım adım yemek pişirin\nDokunmatik kontroller, sesli okuma ve birden fazla zamanlayıcı.\n\nİçe aktarmadan önce inceleyin\nİçe aktarma Premium özelliğidir. Fotoğraftan metin tanıma yalnızca İngilizceyi destekler.\n\nKiler stoklarınızı takip edin\nMiktarları ve kontrol tarihlerini kaydedin; hatırlatıcılar isteğe bağlıdır.\n\nKayıtlı tariflerinize çevrimdışı erişin\nKaydedilmiş tarifleri internet bağlantısı olmadan okuyun.\n\nGünlük yemekleri kolaylaştırın\nYemek planı şablonları ve ek planlar Premium gerektirir.\n\nKayıt, reklam veya analiz aktarımı yok. Tarifler ve mutfak verileri bu cihazda kalır. İngilizce fotoğraf tanıma cihazda çalışır. Web sitesini içe aktarma, istenen siteyle bağlantı kurar ve yönlendirir. Ses bas-konuş şeklindedir; konuşma sağlayıcınız sesi çevrimiçi olarak işleyebilir. DishNest ham ses saklamaz. Faturalandırma, yapılandırıldığında Amazon kullanıcı ve makbuz tanımlayıcılarını doğrulama hizmetine ve Amazon\\\\\\\\\\\\\\\\\\\\\\\\\\\\'a gönderir; imzalı makbuzlar, geri yükleme ve çevrimdışı erişim için özel olarak saklanır. Bulut yedekleme bağlı değil.\n\nÜcretsiz sürümde en fazla 25 tarif ve bir yemek planı bulunur. Premium daha fazla tarif, içe aktarma, şablonlar, ek planlar ve birleştirilmiş alışveriş listeleri sunar. Tek seferlik ömür boyu erişim satın alımını veya aylık ya da yıllık aboneliği seçin. Onaylamadan önce Amazon’daki fiyatı ve koşulları kontrol edin.\n\nAbonelikler, Amazon abonelik ayarlarınızda iptal edilene kadar Amazon aracılığıyla yenilenir. Amazon, siz onaylamadan önce geçerli fiyatı, fatura dönemini ve tüm teklifleri gösterir. Ömür boyu satın alma tek bir ödemedir. DishNest tarafından herhangi bir duruşma sözü verilmemektedir.",
+  "feature_bullets": [
+    "Kendi tarif defteriniz: Tarifler, fotoğraflar ve notlar bir arada.",
+    "Haftalık yemeklerinizi planlayın: Porsiyonları ayarlayın, haftanızı düzenleyin.",
+    "Planınızdan alışveriş listesine: Malzemeleri birleştirin, kilerdeki miktarları düşün.",
+    "Kiler stoklarınızı takip edin: Miktarları ve kontrol tarihlerini kaydedin; hatırlatıcılar isteğe bağlıdır.",
+    "Adım adım yemek pişirin: Dokunmatik kontroller, sesli okuma ve birden fazla zamanlayıcı."
+  ],
+  "keywords": [
+    "tarif defteri",
+    "yemek planı",
+    "haftalık menü",
+    "alışveriş listesi",
+    "kiler",
+    "yemek pişirme",
+    "mutfak zamanlayıcısı",
+    "çevrimdışı tarif"
+  ],
+  "release_notes": "Sistem koyu modu, daha fazla dil ve büyük metinle daha iyi pişirme kontrolleri. Konuşma tanıma yoksa dokunmatik alternatif açıkça gösterilir.",
+  "support_contact": "https://github.com/lanray07/DishNest/issues",
+  "support_email": "banksmi@mail.com",
+  "privacy_policy_url": "https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt",
+  "website_url": "https://github.com/lanray07/DishNest",
+  "amazon_listing_url": null,
+  "updated_at": "2026-12-03",
+  "draft_notes": {
+    "publication_permitted": false,
+    "console_entered": false,
+    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "required_publisher_inputs": [
+      "Native language and legal/privacy approval",
+      "Verified data-preserving exact production APK hardware tests and signing-key recovery",
+      "Remaining real Amazon purchase lifecycle evidence",
+      "Final live store forms, terms and publisher export certification"
+    ],
+    "native_language_approved": false,
+    "localized_artwork_approved": false,
+    "console_verified_after_reload": false,
+    "localized_artwork_prepared": true,
+    "localized_artwork_console_entered": false,
+    "previous_console_entry_retained": false,
+    "store_locale_availability_verified": false,
+    "keyword_basis": "Intent-based copy; search volume and ranking are not verified",
+    "previous_artwork_console_entry_retained": false
+  }
+}

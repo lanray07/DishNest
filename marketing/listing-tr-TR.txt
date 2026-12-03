@@ -1,0 +1,70 @@
+DISHNEST - LOCAL STORE LISTING DRAFT
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
+
+Display title
+DishNest - Tarif Defteri ve Yemek Planı
+
+Short description
+Tariflerinizi kaydedin, haftalık yemeklerinizi ve alışverişinizi planlayın. Kiler stoklarını yönetin, kayıtlı tarifleri çevrimdışı okuyun.
+
+Long description
+Tarifleriniz, fotoğraflarınız ve notlarınız bir arada. DishNest yemek planınızı, alışveriş listenizi ve kiler stoklarınızı düzenlemenize yardımcı olur. Mutfak verileri cihazınızda saklanır.
+
+Kendi tarif defteriniz
+Tarifler, fotoğraflar ve notlar bir arada.
+
+Haftalık yemeklerinizi planlayın
+Porsiyonları ayarlayın, haftanızı düzenleyin.
+
+Planınızdan alışveriş listesine
+Malzemeleri birleştirin, kilerdeki miktarları düşün.
+
+Adım adım yemek pişirin
+Dokunmatik kontroller, sesli okuma ve birden fazla zamanlayıcı.
+
+İçe aktarmadan önce inceleyin
+İçe aktarma Premium özelliğidir. Fotoğraftan metin tanıma yalnızca İngilizceyi destekler.
+
+Kiler stoklarınızı takip edin
+Miktarları ve kontrol tarihlerini kaydedin; hatırlatıcılar isteğe bağlıdır.
+
+Kayıtlı tariflerinize çevrimdışı erişin
+Kaydedilmiş tarifleri internet bağlantısı olmadan okuyun.
+
+Günlük yemekleri kolaylaştırın
+Yemek planı şablonları ve ek planlar Premium gerektirir.
+
+Kayıt, reklam veya analiz aktarımı yok. Tarifler ve mutfak verileri bu cihazda kalır. İngilizce fotoğraf tanıma cihazda çalışır. Web sitesini içe aktarma, istenen siteyle bağlantı kurar ve yönlendirir. Ses bas-konuş şeklindedir; konuşma sağlayıcınız sesi çevrimiçi olarak işleyebilir. DishNest ham ses saklamaz. Faturalandırma, yapılandırıldığında Amazon kullanıcı ve makbuz tanımlayıcılarını doğrulama hizmetine ve Amazon\\\\\\\\\\\\\\'a gönderir; imzalı makbuzlar, geri yükleme ve çevrimdışı erişim için özel olarak saklanır. Bulut yedekleme bağlı değil.
+
+Ücretsiz sürümde en fazla 25 tarif ve bir yemek planı bulunur. Premium daha fazla tarif, içe aktarma, şablonlar, ek planlar ve birleştirilmiş alışveriş listeleri sunar. Tek seferlik ömür boyu erişim satın alımını veya aylık ya da yıllık aboneliği seçin. Onaylamadan önce Amazon’daki fiyatı ve koşulları kontrol edin.
+
+Abonelikler, Amazon abonelik ayarlarınızda iptal edilene kadar Amazon aracılığıyla yenilenir. Amazon, siz onaylamadan önce geçerli fiyatı, fatura dönemini ve tüm teklifleri gösterir. Ömür boyu satın alma tek bir ödemedir. DishNest tarafından herhangi bir duruşma sözü verilmemektedir.
+
+Product feature bullets
+Kendi tarif defteriniz: Tarifler, fotoğraflar ve notlar bir arada.
+Haftalık yemeklerinizi planlayın: Porsiyonları ayarlayın, haftanızı düzenleyin.
+Planınızdan alışveriş listesine: Malzemeleri birleştirin, kilerdeki miktarları düşün.
+Kiler stoklarınızı takip edin: Miktarları ve kontrol tarihlerini kaydedin; hatırlatıcılar isteğe bağlıdır.
+Adım adım yemek pişirin: Dokunmatik kontroller, sesli okuma ve birden fazla zamanlayıcı.
+
+Keywords
+tarif defteri, yemek planı, haftalık menü, alışveriş listesi, kiler, yemek pişirme, mutfak zamanlayıcısı, çevrimdışı tarif
+
+Release notes
+Sistem koyu modu, daha fazla dil ve büyük metinle daha iyi pişirme kontrolleri. Konuşma tanıma yoksa dokunmatik alternatif açıkça gösterilir.
+
+Website URL
+https://github.com/lanray07/DishNest
+
+Support URL
+https://github.com/lanray07/DishNest/issues
+
+Privacy policy URL (draft policy)
+https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
+
+Publisher fields still required
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

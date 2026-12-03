@@ -1,0 +1,107 @@
+{
+  "recordedAt": "2026-12-03T19:40:55.066052+00:00",
+  "executedChecksPassed": true,
+  "hostTests": 123,
+  "toolTests": 54,
+  "receiptServiceTests": 16,
+  "compiledProductionLifecycleFixtures": 13,
+  "appLocaleVariants": 19,
+  "localizedListingDrafts": 19,
+  "localizedArtworkFiles": 171,
+  "deviceProbes": {
+    "artifacts/fire-native-qa.json": true,
+    "artifacts/fire-device-qa.json": true,
+    "artifacts/fire-settings-qa.json": true,
+    "artifacts/fire-layout-qa.json": true,
+    "artifacts/fire-offline-qa.json": true,
+    "artifacts/fire-document-qa.json": true,
+    "artifacts/fire-doze-qa.json": true,
+    "artifacts/fire-background-alarm.json": true,
+    "artifacts/fire-blocked-notifications.json": true
+  },
+  "productionApkPrepared": true,
+  "productionApkInstalled": false,
+  "productionReady": false,
+  "ownerFilesMatchVerifiedBackup": true,
+  "otherProfileModified": false,
+  "qaRecoveryCopiesRemoved": 23,
+  "paidServicesEnabled": false,
+  "cloudDeploymentPerformed": false,
+  "publicSubmissionPerformed": false,
+  "readinessPassed": 33,
+  "pendingReleaseGates": [
+    {
+      "check": "Saved localized Amazon artwork matches selected exports",
+      "status": "pending",
+      "evidence": "artifacts/visual-localization.json; artifacts/amazon-artwork-sync-20261030.json",
+      "remaining": "Verify local assets, upload intended draft artwork and bind reloaded saved bytes/order to the exact manifest and screenshot proof; this does not approve final artwork"
+    },
+    {
+      "check": "Native language and full UI approval",
+      "status": "pending",
+      "evidence": "localisation/REVIEW.md",
+      "remaining": "Native review, remaining interpolations, voice/marketing copy and the seven missing priority locales listed in localisation/validation.json"
+    },
+    {
+      "check": "Amazon catalog and live verification",
+      "status": "pending",
+      "evidence": "docs/AMAZON_LAT.md; artifacts/fire-test3-qa.json; artifacts/amazon-support-request.json; marketing/amazon-premium-console.json",
+      "remaining": "Test 3 annual purchase, zero-cost billing, restart, full-history restore and offline recovery passed. Annual access was still active after more than 24 hours; natural expiry and lifetime purchase remain unverified. The redacted launch and restore log was posted to Amazon on 12 November. Engineering findings on the annual receipt are pending. Complete real renewal/expiry/lifetime/refund/fulfilment and quota recovery before release."
+    },
+    {
+      "check": "Physical device QA",
+      "status": "pending",
+      "evidence": "docs/DEVICE_QA.md",
+      "remaining": "Other hardware, TalkBack, natural idle/quotas/reboot/clock changes, permissions, speech and actual OCR checks"
+    },
+    {
+      "check": "Licensing/privacy approval",
+      "status": "pending",
+      "evidence": "THIRD_PARTY_NOTICES.md",
+      "remaining": "Publisher O. Bankole confirmed; approval of distribution obligations, production service-operation details and privacy disclosures remains pending"
+    },
+    {
+      "check": "Publisher-signed release device test",
+      "status": "pending",
+      "evidence": "artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json",
+      "remaining": "Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Secure portable signing-key recovery and exact production hardware coverage remain pending."
+    },
+    {
+      "check": "Final store and website metadata",
+      "status": "pending",
+      "evidence": "marketing/amazon-console-draft.json",
+      "remaining": "Refreshed 19-language local listings and artwork require console synchronization; October upload receipts are historical. Native/legal/commercial approval, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending"
+    }
+  ],
+  "evidenceSha256": {
+    "artifacts/build-provenance.json": "6e601597c829941d26064a1e92af13ab3604a7798ab370296015b14ea2f2cb55",
+    "artifacts/core-product-qa.json": "9b96839c99025e01661eaf022f4e2abd01c599742fdc4166a6ef61cf7060bbb7",
+    "artifacts/asset-validation.json": "6d4f1a2eb36cb95a9f076cfc29ba85466dcab5a4cdff9b564c381b731b142de4",
+    "artifacts/visual-localization.json": "07fb8f71d598519dca9757abe8cc436e6e4ddfdfdcc43c8b3f741fda08187607",
+    "artifacts/local-tool-tests.xml": "10077c4c58f1e675ea2c47076b42e5ec6c32c55e998357042eedc711f073a208",
+    "artifacts/billing-server-tests.xml": "fb18085f89323704ed97537a03999414e56cb3eec65b15131d803870177cdd0f",
+    "artifacts/production-candidate.json": "bb0693a4a16b26da815b727090506080e7fbf7ab0da01a8f66949414059b61a0",
+    "artifacts/production-device-preflight.json": "be4bb5de3ea0eb1daf589af64ac821ba33256058a3ac23b20f96fb2d839a2c2b",
+    "artifacts/production-preparation-qa.json": "3f45caa6e217699785c954c05a6701a40fd767e200d6392e73510ae2995b0739",
+    "artifacts/submission-readiness.json": "29b33df8d80c398b2bd2b0006f2f5b99b6c2a2d95c87d8a04e32daccfb574cd7",
+    "artifacts/fire-native-qa.json": "917380f99d89479929db3c57858d5625852a841889f624d16d0ac37d1553f672",
+    "artifacts/fire-device-qa.json": "392d658b1bbb37866d02ec03cb5fd2f2752b918d32c8ca2458ceb1eed2513d5a",
+    "artifacts/fire-settings-qa.json": "5491c9b0167a7d00e48ad74f831dadd6ad8e8aa5e05ceacb76c7384f09e832c3",
+    "artifacts/fire-layout-qa.json": "6939edb2c3437519f237d55f2b97f0f4267bdad4973b68790e2a8548e687d32a",
+    "artifacts/fire-offline-qa.json": "84259a2e26625aaa324ad8f1e9c6b20232464adecb330a58dd4fde2e2a6a3ae3",
+    "artifacts/fire-document-qa.json": "c5d7961b037e18de436e9aa4e1debb0b362b7259f337aa7d2dba095e898ff395",
+    "artifacts/fire-doze-qa.json": "7d5e002f7a9b43fab6bbc070226b8e6e6b94e1b64985989308898777120316a4",
+    "artifacts/fire-background-alarm.json": "eeb367b2a10aa1b55caf76465757313f3518dbf65adc4568067c13546f85fd01",
+    "artifacts/fire-blocked-notifications.json": "3e05ee11aec4eb85781d63ff6be2a8bca37af24bc0682f137168cf96039c9480",
+    "artifacts/fire-owner-recovery-20261203.json": "4b5cfdf6b9a2cc88f63c3cdf057c49cad47a744559de9c0c82530837d6c63cb5",
+    "artifacts/fire-recovery-verification-20261203.json": "b1425f0a054aaf35c6d92e8f6d755f8bb4f014052f931ca910968b742a448443",
+    "artifacts/fire-current-timer-qa.json": "99674c727322fe0b5e1001f25c1d6b7309081bb61977c6c7feef2b99f1109425",
+    "localisation/validation.json": "2eda9cdf26a0e4b1b730e8e6a2fbfcbd44d2dd37f4d290dd410fe822221ecd2d"
+  },
+  "documentAutomation": {
+    "firstAttemptsIncompleteDueToNullUiHierarchy": true,
+    "finalChecksPassed": 11,
+    "finalNullRootRetries": 106,
+    "roundTripMethod": "All exported SQLite tables and fields, insertion-order independent"
+  }
+}

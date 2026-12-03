@@ -1,0 +1,70 @@
+DISHNEST - LOCAL STORE LISTING DRAFT
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
+
+Display title
+DishNest - 食譜收藏與每週餐食計畫
+
+Short description
+收藏食譜、安排每週餐食、整理購物清單。管理家中食材庫存，逐步烹飪，離線閱讀已儲存的食譜。
+
+Long description
+集中儲存食譜、照片和筆記。DishNest將餐食計畫、購物清單和食材庫存放在一起，協助你安排日常下廚。廚房資料儲存在你的裝置上。
+
+專屬食譜收藏
+集中儲存食譜、照片和筆記。
+
+輕鬆安排一週餐食
+依人數調整份量，安排一週餐食。
+
+依餐食計畫產生購物清單
+合併所需食材，並扣除家中已有的數量。
+
+逐步跟著烹飪
+支援觸控操作、語音朗讀和多個計時器。
+
+匯入前先檢查
+匯入屬於Premium功能；照片文字辨識僅支援英語。
+
+掌握家中食材庫存
+記錄數量和檢查日期，可自行開啟提醒。
+
+離線查看已儲存食譜
+已儲存的食譜不需連網即可閱讀。
+
+讓日常下廚更從容
+餐食範本和額外餐食計畫需要Premium。
+
+沒有註冊、廣告或分析傳輸。食譜和廚房數據保留在此設備上。設備上運行英文照片識別。網站匯入聯繫所請求的網站並重新導向。語音為一鍵通；您的語音提供者可能會在線上處理音訊。 DishNest 不儲存原始音訊。配置後，帳單會將亞馬遜用戶和收據識別碼發送到驗證服務和亞馬遜；簽署的收據將私下儲存以供恢復和離線存取。雲端備份未連線。
+
+免費版包含最多25份食譜和一個餐食計畫。Premium支援更多食譜、匯入、範本、額外計畫，以及合併多個計畫的購物清單。可選擇一次購買終身使用權，或月訂閱、年訂閱。確認購買前請查看Amazon顯示的價格與條款。
+
+訂閱可透過亞馬遜續訂，直至在您的亞馬遜訂閱設定中取消。在您確認之前，亞馬遜會顯示適用的價格、計費週期和任何報價。終身購買是一次付款。 DishNest 不承諾試用。
+
+Product feature bullets
+專屬食譜收藏: 集中儲存食譜、照片和筆記。
+輕鬆安排一週餐食: 依人數調整份量，安排一週餐食。
+依餐食計畫產生購物清單: 合併所需食材，並扣除家中已有的數量。
+掌握家中食材庫存: 記錄數量和檢查日期，可自行開啟提醒。
+逐步跟著烹飪: 支援觸控操作、語音朗讀和多個計時器。
+
+Keywords
+食譜收藏, 食譜管理, 每週菜單, 購物清單, 食材庫存, 下廚, 廚房計時器, 離線食譜
+
+Release notes
+新增系統深色模式與更多語言選擇，改善大字體下的烹飪操作，並在語音辨識無法使用時清楚提示觸控替代操作。
+
+Website URL
+https://github.com/lanray07/DishNest
+
+Support URL
+https://github.com/lanray07/DishNest/issues
+
+Privacy policy URL (draft policy)
+https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
+
+Publisher fields still required
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

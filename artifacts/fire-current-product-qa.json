@@ -1,0 +1,40 @@
+{
+  "testedAt": "2026-12-03T18:39:17.411964+00:00",
+  "passed": false,
+  "ordinarySnapshotVerified": true,
+  "ordinaryDataUnchanged": true,
+  "deviceSettingRestored": true,
+  "productionApkTested": false,
+  "publicSubmissionPerformed": false,
+  "paidServicesEnabled": false,
+  "stages": [
+    {
+      "name": "native",
+      "passed": true
+    },
+    {
+      "name": "smoke",
+      "passed": true
+    },
+    {
+      "name": "settings",
+      "passed": true
+    },
+    {
+      "name": "layout",
+      "passed": true
+    },
+    {
+      "name": "offline",
+      "passed": true
+    },
+    {
+      "name": "documents",
+      "passed": false
+    }
+  ],
+  "dataGuardSha256": "f3ca8ffcc90304f4423ff49e6c6159aad7d482e8c76f64c496e1196a97641ba9",
+  "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
+  "historicalAttempt": true,
+  "supersededBy": "artifacts/product-localization-qa-20261203.json"
+}

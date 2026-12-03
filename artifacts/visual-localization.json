@@ -1,5 +1,5 @@
 {
-  "passed": true,
+  "passed": false,
   "locales": [
     "en-GB",
     "en-US",
@@ -12,27 +12,34 @@
     "pt-BR",
     "pt-PT",
     "ar",
-    "hi"
+    "hi",
+    "ja",
+    "ko",
+    "zh-Hans",
+    "zh-Hant",
+    "tr",
+    "id",
+    "sv"
   ],
-  "screenshots": 96,
-  "promotional_images": 12,
-  "export_count": 108,
-  "copy_sha256": "170681c64795c83d4ef35e161ed8abaefc616240b662ad53adfc7ee1058d2ce1",
+  "screenshots": 152,
+  "promotional_images": 19,
+  "export_count": 171,
+  "copy_sha256": "c63968191c75d08847dc444bd4cab1994345ec003e714d32ed3ae1beba7eade3",
   "capture_method": "Production Compose UI with isolated translated sample records; Robolectric native graphics",
-  "artwork_renderer": "CUA Chromium with native script shaping",
+  "artwork_renderer": "Local Chromium canvas with native script shaping",
   "native_language_approved": false,
   "physical_device_verified": false,
   "release_approved": false,
-  "validator_sha256": "99fae29f7ce71ca68560e239d7f5683cf66b3808fb330aa5def2cf12a723b6e9",
-  "manifest_sha256": "311058c3820e6dbce4043c330231fcaa004c2106d18452722a4188ca0a3b6052",
+  "validator_sha256": "b8bdf96064effe2aab4e6d150aab0b1063a95c7d0c80dd2d7fe4ff0a57c26210",
+  "manifest_sha256": "4a0f04d6805716d684dec7f945dab1954265d2ec32f1671b7672000016d810df",
   "upload_history_sha256": "fcfbdc29cb08de57d8020d5c53f2e8317fd234031648ac60ff566a7c575625e3",
   "amazon_live_console_rechecked": false,
-  "amazon_verification_scope": "Reloaded browser readback and exact saved bytes recorded at 2026-10-30T07:34:54.869609+00:00; this validator makes no live network requests",
-  "amazon_saved_console_proof_current": true,
+  "amazon_verification_scope": "Historical saved upload receipts compared with current local artwork; no live console access",
+  "amazon_saved_console_proof_current": false,
   "amazon_saved_console_checked_at": "2026-10-30T07:34:54.869609+00:00",
   "amazon_saved_console_proof_sha256": "7ab98db3d1c5e685524d0c8986e157dc1dd0c58061f3b02c360d3fd06d2394d6",
   "local_assets_passed": true,
-  "amazon_uploads_match_current_assets": true,
+  "amazon_uploads_match_current_assets": false,
   "amazon_artwork_locales_historical_receipts": [
     "de-DE",
     "en-GB",
@@ -42,14 +49,77 @@
     "it-IT",
     "pt-BR"
   ],
-  "amazon_artwork_locales_verified": [
-    "de-DE",
-    "en-GB",
-    "en-US",
-    "es-ES",
-    "fr-FR",
-    "it-IT",
-    "pt-BR"
-  ],
-  "amazon_artwork_updates_pending": {}
+  "amazon_artwork_locales_verified": [],
+  "amazon_artwork_updates_pending": {
+    "de-DE": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "en-GB": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "it-IT": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "pt-BR": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "en-US": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "fr-FR": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "es-ES": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ]
+  }
 }

@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 from datetime import datetime, timezone
 from run_fire_offline_checks import ROOT, ADB, QA, digest, passed_trace
+from document_backup_state import TABLES, backup_fingerprint
 
 PICKER = 'com.android.documentsui'
 
@@ -164,7 +165,8 @@ def probe():
                     try:
                         if db.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
                             raise ValueError('QA database integrity failure')
-                        return digest('\n'.join(db.iterdump()).encode()), db.execute('SELECT COUNT(*) FROM recipes').fetchone()[0]
+                        return (digest('\n'.join(db.iterdump()).encode()),
+                                db.execute('SELECT COUNT(*) FROM recipes').fetchone()[0], backup_fingerprint(db))
                     finally:
                         db.close()
             time.sleep(0.3)
@@ -199,6 +201,9 @@ def probe():
                   helperSha256=digest((ROOT / 'tools/run_fire_offline_checks.py').read_bytes()),
                   ordinaryAppModified=False, paidServicesEnabled=False, privateIdentifiersStored=False,
                   checks={}, nullRootRetries=0, refusalFramesSha256={},
+                  roundTripVerification='All exported SQLite tables and fields, insertion-order independent',
+                  roundTripTables=list(TABLES),
+                  backupStateHelperSha256=digest((ROOT/'tools/document_backup_state.py').read_bytes()),
                   ocrHelperSha256=digest((ROOT/'tools/ocr_local_image.ps1').read_bytes()))
     output = ROOT / 'artifacts/fire-document-qa.json'
 
@@ -305,6 +310,18 @@ def probe():
         raise ValueError('Expected populated-kitchen refusal was not visible in local captured frames')
 
     def clear_qa():
+        # Provider round trips can leave Fire's accessibility connection stale.
+        # Start a fresh QA process before finding the destructive QA-only controls.
+        if QA != 'com.dishnest.app.qa' or not foreground(QA):
+            raise ValueError('Refusing to restart an unexpected app for QA deletion')
+        saved = kitchen()
+        adb('shell', 'am', 'force-stop', QA)
+        adb('shell', 'am', 'start', '-W', '-n', QA + '/com.dishnest.app.MainActivity')
+        wait(lambda: foreground(QA), 'QA did not resume before deletion')
+        click('Settings')
+        if kitchen() != saved:
+            raise ValueError('QA kitchen changed during provider-process recovery')
+        record['qaColdRestartsBeforeDeletion'] = record.get('qaColdRestartsBeforeDeletion', 0) + 1
         # The destructive controls are matched only in the QA package hierarchy.
         scroll_to('Delete all kitchen data')
         click('Permanently delete')
@@ -380,8 +397,10 @@ def probe():
             clear_qa()
             import_file(label, name, confirm)
             wait(lambda: kitchen()[1] == 4, 'QA restore did not recover recipes')
-            _, restored = export('Export JSON backup', '.json')
-            record['checks'][key] = json.loads(restored) == backup
+            # Both actual exports were already decoded and cross-checked above.
+            # Verify imports against every original persisted field directly;
+            # another picker export adds no independent data-fidelity coverage.
+            record['checks'][key] = kitchen()[2] == baseline[2]
             if not record['checks'][key]:
                 raise ValueError('QA provider round trip changed backup records')
             print(json.dumps({'documentCheck': key, 'passed': True}), flush=True)

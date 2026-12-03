@@ -1,0 +1,18 @@
+{
+  "encryptedBackupReadable": true,
+  "persistentFiles": 5,
+  "encryptedArchiveSha256": "22563acf4c67a289ebc151b268c00e21d0f298edd04b2d60d2922678431441fb",
+  "qaByteExactRestore": true,
+  "nativeSqliteIntegrity": true,
+  "ordinaryDataUnchanged": true,
+  "ordinaryAppModified": false,
+  "amazonApkInstalled": false,
+  "amazonRestoreProven": false,
+  "androidManagedStateRestored": false,
+  "privateRecoveryCopyRetainedInQaCache": false,
+  "checkedAt": "2026-12-03T19:39:37.516519+00:00",
+  "ownerFilesMatchEncryptedArchive": true,
+  "qaRecoveryCacheCopiesRemoved": 23,
+  "protectedEncryptedBackupRetained": true,
+  "otherProfileModified": false
+}

@@ -1,4 +1,4 @@
-INSTRUMENTATION_STATUS: class=com.dishnest.app.FireBackgroundAlarmTest
+﻿INSTRUMENTATION_STATUS: class=com.dishnest.app.FireBackgroundAlarmTest
 INSTRUMENTATION_STATUS: current=1
 INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
 INSTRUMENTATION_STATUS: numtests=1
@@ -15,7 +15,7 @@ INSTRUMENTATION_STATUS: test=backgroundAlarmProbe
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 0.305
+Time: 0.413
 
 OK (1 test)
 

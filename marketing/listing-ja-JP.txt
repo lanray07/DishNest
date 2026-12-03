@@ -1,0 +1,70 @@
+DISHNEST - LOCAL STORE LISTING DRAFT
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
+
+Display title
+DishNest - レシピ帳・献立・買い物
+
+Short description
+レシピを保存し、1週間の献立と買い物リストをまとめて管理。食材の在庫を把握して、保存したレシピをオフラインでも読めます。
+
+Long description
+お気に入りのレシピ、写真、メモをひとつに。DishNestは献立、買い物リスト、食材の在庫をまとめるキッチンアプリです。キッチンのデータは端末内に保存されます。
+
+自分だけのレシピ帳
+レシピ、写真、メモをひとつに。
+
+1週間の献立をまとめて
+人数に合わせて分量を調整し、献立を整理。
+
+買い物リストを自動作成
+食材をまとめ、在庫の分量を差し引きます。
+
+手順を見ながら料理
+タッチ操作、読み上げ、複数のタイマーに対応。
+
+取り込み前に確認
+取り込みはPremium機能。写真の文字認識は英語のみ対応。
+
+食材の在庫を把握
+分量と確認日を記録。リマインダーは任意で設定。
+
+保存したレシピはオフラインでも
+保存したレシピはインターネットなしで読めます。
+
+毎日の食事をもっと気軽に
+献立テンプレートと追加の献立表にはPremiumが必要です。
+
+登録、広告、分析の送信はありません。レシピとキッチンデータはこのデバイスに残ります。英語の写真認識がデバイス上で実行されます。 Web サイトのインポートは、要求されたサイトに接続してリダイレクトします。音声はプッシュトゥトークです。音声プロバイダーは音声をオンラインで処理する場合があります。 DishNest には生の音声は保存されません。構成すると、請求では Amazon ユーザーとレシート ID が検証サービスと Amazon に送信されます。署名された領収書は、復元とオフライン アクセスのために非公開で保存されます。クラウドバックアップが接続されていません。
+
+無料版では25件までのレシピと1つの献立表を利用できます。Premiumではレシピ件数の上限解除、取り込み、テンプレート、追加の献立表、複数の献立をまとめた買い物リストを利用できます。買い切りのライフタイムアクセス、月額、年額から選択。確定前にAmazonの価格と条件を確認してください。
+
+定期購入は、Amazon の定期購入設定でキャンセルされるまで、Amazon を通じて更新されます。 Amazon は、お客様が確認する前に、該当する価格、請求期間、オファーを表示します。生涯にわたる購入は 1 回の支払いで済みます。 DishNest ではトライアルは約束されていません。
+
+Product feature bullets
+自分だけのレシピ帳: レシピ、写真、メモをひとつに。
+1週間の献立をまとめて: 人数に合わせて分量を調整し、献立を整理。
+買い物リストを自動作成: 食材をまとめ、在庫の分量を差し引きます。
+食材の在庫を把握: 分量と確認日を記録。リマインダーは任意で設定。
+手順を見ながら料理: タッチ操作、読み上げ、複数のタイマーに対応。
+
+Keywords
+レシピ帳, 献立, 買い物リスト, 食材管理, 料理, クッキングタイマー, レシピ保存, オフラインレシピ
+
+Release notes
+システムのダークモード、言語の追加、大きな文字での調理操作を改善。音声認識が使えない場合のタッチ操作をわかりやすくしました。
+
+Website URL
+https://github.com/lanray07/DishNest
+
+Support URL
+https://github.com/lanray07/DishNest/issues
+
+Privacy policy URL (draft policy)
+https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
+
+Publisher fields still required
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

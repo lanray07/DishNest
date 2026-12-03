@@ -29,9 +29,13 @@ for file in listing_files:
     assert file.stem == 'listing-'+listing['locale'], f'{file.name}: locale mismatch'
     assert file.with_suffix('.txt').read_text(encoding='utf-8') == render_listing(listing), f'{file.name}: run tools/export_store_listing.py'
     assert 0<len(listing['title'])<=200, file.name
-    assert 0<len(listing['short_description'].encode('utf-8'))<=1200, file.name
-    assert 0<len(listing['full_description'].encode('utf-8'))<=4000, file.name
+    # Amazon appstore-details: short description is byte-limited; long description is character-limited.
+    assert 0<len(listing['short_description'].encode('utf-8'))<=2000, file.name
+    assert 0<len(listing['full_description'])<=4000, file.name
     assert 3<=len(listing['feature_bullets'])<=5, file.name
+    if listing.get('draft_notes', {}).get('copy_scope', '').startswith('Local production-copy draft'):
+        assert listing['draft_notes'].get('console_entered') is False, file.name
+        assert listing['draft_notes'].get('localized_artwork_console_entered') is False, file.name
     assert all(bullet.strip() and '\n' not in bullet for bullet in listing['feature_bullets']), file.name
     assert len(listing['keywords'])==len(set(word.casefold() for word in listing['keywords'])), file.name
 checks.append(f'{len(listing_files)} locale listings: title, UTF-8 description limits, feature bullets and matching text exports checked; native approval pending')
@@ -44,11 +48,15 @@ for item in manifest:
     image=Image.open(ROOT/'marketing/screenshots'/item['output']);assert list(image.size)==item['size'];assert image.mode=='RGB'
 checks.append(f'{len(manifest)} screenshot drafts: dimensions and RGB output checked')
 try:
-    verify_visual_localization()
+    visual = verify_visual_localization()
+    if not visual['local_assets_passed']:
+        errors.append('Localized visual assets failed local validation')
 except (AssertionError, KeyError, OSError, ValueError) as error:
     errors.append(f'Localized visual exports are missing or stale: {error}')
 else:
-    checks.append('108 localized visual exports: dimensions, source/copy hashes and overflow checks pass; native and hardware approval pending')
+    checks.append(f"{visual['export_count']} localized visual exports: dimensions, source/copy hashes and overflow checks pass; native and hardware approval pending")
+    if not visual['passed']:
+        checks.append('Amazon saved artwork differs from current local exports; console synchronization remains pending')
 for file in (ROOT/'app/src/main/res').glob('values*/strings.xml'):ET.parse(file)
 checks.append('All Android string XML parses')
 result={'checks':checks,'errors':errors,'passed':not errors,'release_approved':False}

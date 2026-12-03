@@ -1,0 +1,51 @@
+{
+  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "locale": "id-ID",
+  "title": "DishNest - Buku Resep dan Rencana Menu",
+  "short_description": "Simpan resep, rencanakan menu mingguan, dan buat daftar belanja. Kelola persediaan dapur dan baca resep tersimpan tanpa internet.",
+  "full_description": "Resep, foto, dan catatan Anda dalam satu tempat. DishNest membantu mengatur rencana menu, daftar belanja, dan persediaan dapur. Data dapur disimpan di perangkat Anda.\n\nBuku resep pribadi Anda\nResep, foto, dan catatan dalam satu tempat.\n\nRencanakan menu seminggu\nSesuaikan porsi dan atur menu mingguan.\n\nDaftar belanja dari rencana menu\nGabungkan bahan dan kurangi dengan stok yang tersedia.\n\nMasak langkah demi langkah\nKontrol sentuh, pembacaan suara, dan beberapa timer.\n\nTinjau sebelum mengimpor\nImpor memerlukan Premium. Pengenalan teks foto hanya mendukung bahasa Inggris.\n\nPantau persediaan dapur\nCatat jumlah dan tanggal pemeriksaan; pengingat bersifat opsional.\n\nBuka resep tersimpan saat offline\nBaca resep yang telah disimpan tanpa koneksi internet.\n\nMemasak sehari-hari jadi mudah\nTemplat menu dan rencana menu tambahan memerlukan Premium.\n\nTidak ada registrasi, iklan, atau transmisi analitik. Resep dan data dapur tetap ada di perangkat ini. Pengenalan foto bahasa Inggris berjalan di perangkat. Impor situs web menghubungi situs yang diminta dan mengalihkan. Suara bersifat push-to-talk; penyedia ucapan Anda mungkin memproses audio secara online. DishNest tidak menyimpan audio mentah. Saat dikonfigurasi, penagihan mengirimkan pengidentifikasi pengguna dan tanda terima Amazon ke layanan verifikasi dan Amazon; tanda terima yang ditandatangani disimpan secara pribadi untuk pemulihan dan akses offline. Cadangan cloud tidak terhubung.\n\nVersi gratis mencakup hingga 25 resep dan satu rencana menu. Premium menyediakan lebih banyak resep, impor, templat, rencana tambahan, dan daftar belanja gabungan. Pilih pembelian akses seumur hidup satu kali atau langganan bulanan atau tahunan. Periksa harga dan ketentuan Amazon sebelum mengonfirmasi.\n\nLangganan diperpanjang melalui Amazon hingga dibatalkan di pengaturan langganan Amazon Anda. Amazon menunjukkan harga yang berlaku, periode penagihan, dan penawaran apa pun sebelum Anda mengonfirmasi. Pembelian seumur hidup adalah pembayaran tunggal. Tidak ada uji coba yang dijanjikan oleh DishNest.",
+  "feature_bullets": [
+    "Buku resep pribadi Anda: Resep, foto, dan catatan dalam satu tempat.",
+    "Rencanakan menu seminggu: Sesuaikan porsi dan atur menu mingguan.",
+    "Daftar belanja dari rencana menu: Gabungkan bahan dan kurangi dengan stok yang tersedia.",
+    "Pantau persediaan dapur: Catat jumlah dan tanggal pemeriksaan; pengingat bersifat opsional.",
+    "Masak langkah demi langkah: Kontrol sentuh, pembacaan suara, dan beberapa timer."
+  ],
+  "keywords": [
+    "buku resep",
+    "rencana menu",
+    "menu mingguan",
+    "daftar belanja",
+    "persediaan dapur",
+    "memasak",
+    "timer dapur",
+    "resep offline"
+  ],
+  "release_notes": "Mode gelap sistem, pilihan bahasa tambahan, serta kontrol memasak yang lebih baik untuk teks besar. Alternatif sentuh diperjelas jika pengenalan suara tidak tersedia.",
+  "support_contact": "https://github.com/lanray07/DishNest/issues",
+  "support_email": "banksmi@mail.com",
+  "privacy_policy_url": "https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt",
+  "website_url": "https://github.com/lanray07/DishNest",
+  "amazon_listing_url": null,
+  "updated_at": "2026-12-03",
+  "draft_notes": {
+    "publication_permitted": false,
+    "console_entered": false,
+    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "required_publisher_inputs": [
+      "Native language and legal/privacy approval",
+      "Verified data-preserving exact production APK hardware tests and signing-key recovery",
+      "Remaining real Amazon purchase lifecycle evidence",
+      "Final live store forms, terms and publisher export certification"
+    ],
+    "native_language_approved": false,
+    "localized_artwork_approved": false,
+    "console_verified_after_reload": false,
+    "localized_artwork_prepared": true,
+    "localized_artwork_console_entered": false,
+    "previous_console_entry_retained": false,
+    "store_locale_availability_verified": false,
+    "keyword_basis": "Intent-based copy; search volume and ranking are not verified",
+    "previous_artwork_console_entry_retained": false
+  }
+}

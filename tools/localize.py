@@ -9,7 +9,7 @@ import argparse, hashlib, json, os, re, sys, urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-LOCALES = ['en-GB','en-US','es','fr','de','it','pt-BR','pt-PT','nl','pl','ar','hi']
+LOCALES = ['en-GB','en-US','es','fr','de','it','pt-BR','pt-PT','nl','pl','ar','hi','ja','ko','zh-Hans','zh-Hant','tr','id','sv']
 PRIORITY_LOCALES = ['en-GB','fr','es','de','it','pt-BR','nl','pl','ar','hi','ja','ko','zh-Hans','zh-Hant','tr','id','sv']
 OUT = ROOT / 'localisation'
 OUT.mkdir(exist_ok=True)
@@ -51,14 +51,17 @@ def translate(locale, source):
 
 def validate(source,hardcoded):
     results=[]
-    mapping={'en-GB':'en-rGB','en-US':'en-rUS','pt-BR':'pt-rBR','pt-PT':'pt-rPT'}
+    mapping={'en-GB':'en-rGB','en-US':'en-rUS','pt-BR':'pt-rBR','pt-PT':'pt-rPT','zh-Hans':'b+zh+Hans','zh-Hant':'b+zh+Hant','id':'in'}
     for locale in LOCALES:
         file=ROOT/f'app/src/main/res/values-{mapping.get(locale,locale)}/strings.xml'
         values={n.attrib['name']:n.text or '' for n in ET.parse(file).getroot().findall('string')} if file.exists() else {}
         missing=sorted(set(source)-set(values));invalid=[k for k in values if k in source and placeholders(values[k])!=placeholders(source[k])]
+        invalid_text=[k for k,v in values.items() if not v.strip() or re.search(r'PLACEHOLDER\d+TOKEN|DISHNESTPREMIUM|DISHNEST',v)]
+        def brands(value):return sorted(' '.join(v.lower().split()) for v in re.findall(r'DishNest(?:\s+Premium)?',value,re.I))
+        brand_errors=[k for k,v in values.items() if k in source and brands(source[k])!=brands(v)]
         plural_errors=[]
         if file.exists():
-            categories={'ar':{'zero','one','two','few','many','other'},'pl':{'one','few','many','other'},'es':{'one','many','other'},'fr':{'one','many','other'},'it':{'one','many','other'},'pt-BR':{'one','many','other'},'pt-PT':{'one','many','other'}}.get(locale,{'one','other'})
+            categories={'ja':{'other'},'ko':{'other'},'zh-Hans':{'other'},'zh-Hant':{'other'},'id':{'other'},'ar':{'zero','one','two','few','many','other'},'pl':{'one','few','many','other'},'es':{'one','many','other'},'fr':{'one','many','other'},'it':{'one','many','other'},'pt-BR':{'one','many','other'},'pt-PT':{'one','many','other'}}.get(locale,{'one','other'})
             for node in ET.parse(file).getroot().findall('plurals'):
                 present={item.attrib.get('quantity') for item in node}
                 if not categories.issubset(present):plural_errors.append({'name':node.attrib['name'],'missing_categories':sorted(categories-present)})
@@ -67,10 +70,16 @@ def validate(source,hardcoded):
             base_plurals={n.attrib['name'] for n in ET.parse(ROOT/'app/src/main/res/values/strings.xml').getroot().findall('plurals')}
             present_plurals={n.attrib['name'] for n in ET.parse(file).getroot().findall('plurals')}
             for name in base_plurals-present_plurals:plural_errors.append({'name':name,'error':'missing plural resource'})
-        results.append({'locale':locale,'missing':missing,'invalid_placeholders':invalid,'plural_errors':plural_errors,'human_review':'pending','status':'partial' if missing or invalid or plural_errors else 'resource-complete'})
+        results.append({'locale':locale,'missing':missing,'invalid_placeholders':invalid,'invalid_text':invalid_text,'brand_errors':brand_errors,'plural_errors':plural_errors,'human_review':'pending','status':'partial' if missing or invalid or invalid_text or brand_errors or plural_errors else 'resource-complete'})
     plural_nodes=list(ET.parse(ROOT/'app/src/main/res/values/strings.xml').getroot().iter('plurals'))
-    technical=all(r['status']=='resource-complete' for r in results)
-    report={'required_initial_locales':PRIORITY_LOCALES,'unimplemented_priority_locales':sorted(set(PRIORITY_LOCALES)-set(LOCALES)),'locales':results,'hardcoded_text_count':len(hardcoded),'plural_resources':len(plural_nodes),'plural_review':'recipe count localised; other inline counts need extraction','rtl':'manifest supportsRtl=true; device visual review pending','resource_complete':technical,'release_approved':False,'complete':False}
+    advertised={n.get('{http://schemas.android.com/apk/res/android}name') for n in ET.parse(ROOT/'app/src/main/res/xml/app_locales.xml').getroot()}
+    config_errors=sorted(set(LOCALES).symmetric_difference(advertised))
+    technical=not config_errors and all(r['status']=='resource-complete' for r in results)
+    shipped={r['locale'] for r in results if r['status']=='resource-complete'}
+    report={'required_initial_locales':PRIORITY_LOCALES,'unimplemented_priority_locales':sorted(set(PRIORITY_LOCALES)-shipped),'locale_configuration_errors':config_errors,'locales':results,'hardcoded_text_count':len(hardcoded),'plural_resources':len(plural_nodes),'plural_review':'recipe count localised; other inline counts need extraction','rtl':'manifest supportsRtl=true; device visual review pending','resource_complete':technical,'release_approved':False,'complete':False}
+    inputs=[ROOT/'app/src/main/res/values/strings.xml',ROOT/'app/src/main/res/xml/app_locales.xml',ROOT/'app/src/main/java/com/dishnest/app/platform/AppLanguages.kt',Path(__file__)]
+    inputs += [ROOT/f'app/src/main/res/values-{mapping.get(locale,locale)}/strings.xml' for locale in LOCALES]
+    report['source_sha256']={p.relative_to(ROOT).as_posix():hashlib.sha256(p.read_bytes()).hexdigest() for p in inputs if p.is_file()}
     (OUT/'validation.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps({'resource_locales':len(results),'hardcoded_text_count':len(hardcoded),'resource_complete':technical,'release_approved':False}))
     return report

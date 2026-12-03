@@ -1,0 +1,70 @@
+DISHNEST - LOCAL STORE LISTING DRAFT
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
+
+Display title
+DishNest - Receptbok och Matplanering
+
+Short description
+Spara recept, planera veckans mat och skapa inköpslistor. Håll ordning i skafferiet och läs sparade recept utan internet.
+
+Long description
+Dina recept, bilder och anteckningar på samma plats. DishNest hjälper dig med matplanering, inköpslistor och skafferiet. Köksuppgifterna sparas på din enhet.
+
+Din personliga receptbok
+Recept, bilder och anteckningar på samma plats.
+
+Planera veckans måltider
+Anpassa portionerna och planera veckan.
+
+Inköpslistan börjar med matplanen
+Slå ihop ingredienser och dra av det som finns hemma.
+
+Laga mat steg för steg
+Pekkontroller, uppläsning och flera timerfunktioner.
+
+Granska innan du importerar
+Import kräver Premium. Textigenkänning i bilder stöder endast engelska.
+
+Håll koll på skafferiet
+Spara mängder och kontrolldatum. Påminnelser är valfria.
+
+Läs sparade recept utan internet
+Läs redan sparade recept utan internetanslutning.
+
+Gör vardagsmaten enklare
+Mallar och extra matplaner kräver Premium.
+
+Ingen registrering, reklam eller analysöverföring. Recept och köksdata finns kvar på den här enheten. Engelsk fotoigenkänning körs på enheten. Webbplatsimport kontaktar den begärda webbplatsen och omdirigerar. Rösten är push-to-talk; din talleverantör kan bearbeta ljud online. DishNest lagrar inget råljud. När den är konfigurerad skickar fakturering Amazon användar- och kvittoidentifierare till verifieringstjänsten och Amazon; signerade kvitton lagras privat för återställning och offlineåtkomst. Cloud backup är inte ansluten.
+
+Gratisversionen innehåller upp till 25 recept och en matplan. Premium ger fler recept, import, mallar, extra planer och gemensamma inköpslistor. Välj ett engångsköp med livslång åtkomst eller en månads- eller årsprenumeration. Kontrollera pris och villkor hos Amazon innan du bekräftar.
+
+Prenumerationer förnyas via Amazon tills de avslutas i dina Amazon-prenumerationsinställningar. Amazon visar gällande pris, faktureringsperiod och eventuella erbjudanden innan du bekräftar. Ett livstidsköp är en engångsbetalning. Ingen rättegång utlovas av DishNest.
+
+Product feature bullets
+Din personliga receptbok: Recept, bilder och anteckningar på samma plats.
+Planera veckans måltider: Anpassa portionerna och planera veckan.
+Inköpslistan börjar med matplanen: Slå ihop ingredienser och dra av det som finns hemma.
+Håll koll på skafferiet: Spara mängder och kontrolldatum. Påminnelser är valfria.
+Laga mat steg för steg: Pekkontroller, uppläsning och flera timerfunktioner.
+
+Keywords
+receptbok, matplanering, veckomeny, inköpslista, skafferi, matlagning, kökstimer, recept offline
+
+Release notes
+Systemets mörka läge, fler språk och bättre matlagningskontroller med stor text. Tydligare pekkontroller när taligenkänning saknas.
+
+Website URL
+https://github.com/lanray07/DishNest
+
+Support URL
+https://github.com/lanray07/DishNest/issues
+
+Privacy policy URL (draft policy)
+https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
+
+Publisher fields still required
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

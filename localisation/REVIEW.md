@@ -1,3 +1,15 @@
+# Current localization review — 3 December 2026
+
+All 19 locale variants have 380 string resources and validated plural categories: en-US, en-GB, de-DE, es-ES, fr-FR, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, ar, hi, ja, ko, zh-Hans, zh-Hant, tr, id and sv. Android API 28 requires the legacy `values-in` Indonesian qualifier; the user-facing language tag remains `id`. Runtime resource tests caught and corrected that fallback. Brand names, placeholders and canonical units are validated; user recipes remain unchanged.
+
+The seven added bundles combine public-copy machine drafts with authored navigation, supported voice examples, ingredient-entry hints and multilingual demo data. `DRAFT_PROVENANCE.json` records generation. No private recipes, account information, backups or audio were translated. Technical completion is not native-language approval; all locales remain unapproved for publication.
+
+System light/dark, CJK timer parsing, fullwidth numeric quantities, Turkish casing, inaccessible speech-provider fallback and large-font cooking navigation have automated regression tests. Real provider pronunciation, microphone behavior, screen-reader announcements and native terminology review remain separate checks.
+
+Nineteen local store listing drafts and genuine localized Compose frames are available. Current screenshot compositions require a fresh Amazon draft synchronization. Saved October upload receipts apply only to their original bytes. Local art exports do not establish native or physical-device approval. Amazon may offer fewer description or artwork slots than the app supports.
+
+## Historical implementation notes
+
 # Translation review
 
 The 21 October follow-up adds an authored duplicate-title format in all app locales, including separate resource sets for both English and Portuguese markets. Only the generated suffix is translated; the user's recipe title stays intact and remains editable. Meal-swap choices and pantry reminder labels now display valid ISO dates using locale month names/order/numerals; date entry and database values remain ISO, and unparseable legacy/user values are displayed verbatim. `authored/runtime-ui.tsv` retains the new format for offline resource assembly. Native-speaker and final UI approval remain pending.
@@ -26,7 +38,7 @@ Visual localization now includes eight tablet screenshot compositions and one pr
 
 Amazon's image dialog offers en-US, en-GB, de-DE, es-ES, fr-FR, it-IT and pt-BR for these target languages. It does not offer nl-NL, pl-PL, pt-PT, Arabic or Hindi artwork slots, even though the first three have description slots. Those visual sets remain available locally. Actual saved upload receipts are in `marketing/amazon-artwork-uploads.json`; do not infer upload coverage from the description locale list.
 
-On 30 October all seven offered artwork locales were refreshed and reloaded. The 56 screenshot files, 14 icons and seven promotional images match the current local bytes and screenshot order. Saved browser evidence is `artifacts/amazon-artwork-sync-20261030.json`; the preceding receipts are retained separately under `marketing/history/`. These are localized host compositions saved to a draft, not native-language approval or final physical-device store captures. The historical notes below describe earlier revisions.
+On 30 October all seven offered artwork locales were refreshed and reloaded. The 56 screenshot files, 14 icons and seven promotional images matched the then-current local bytes and screenshot order. Saved browser evidence is `artifacts/amazon-artwork-sync-20261030.json`; the preceding receipts are retained separately under `marketing/history/`. These are localized host compositions saved to a draft, not native-language approval or final physical-device store captures. The historical notes below describe earlier revisions.
 
 The readiness continuation adds locally authored `authored/readiness.json`, merged by `tools/compile_readiness_resources.py`. It covers dynamic summaries, meal slots, step progress, planner swaps, photo-backup guidance, filters, timer notifications and speech-service states. Exact cooking commands cover all target language families; non-English timer commands currently require digits, and ingredient quantity questions now have anchored patterns in every supported language family. The heuristic inline report includes non-copy (dates, numbers, user text and the HTTP Location header); a human full-surface audit remains necessary. No native language approval is inferred from these technical checks.
 

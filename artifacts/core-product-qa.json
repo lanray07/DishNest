@@ -1,0 +1,83 @@
+{
+  "coreImplementationVerified": true,
+  "executedHostCases": {
+    "ReadinessDataTest": [
+      "abandonedDraftCleanupPreservesRecentAndReferencedPhotosAndOutsideFiles",
+      "maliciousAndIncompleteArchivesCannotWriteOutsidePhotosOrCommit",
+      "photoArchiveRoundTripRetainsSharedPhotosAndKitchenData",
+      "sharedPhotosSurviveUntilTheLastReferenceIsReplacedOrDeleted",
+      "simultaneousRestoresCannotOverwriteAnExistingKitchen",
+      "failedDatabaseRestoreRemovesOnlyItsNewlyStagedPhotos",
+      "templateValidationRejectsOverlappingSlotsAndMultipleWeeks",
+      "swapUsesPersistedMealsPreservesServingsAndRejectsStaleSelections"
+    ],
+    "FeatureScopeTest": [
+      "pantryRemindersRespectCheckDatesAndLocalTimeAcrossDaylightSavingChanges",
+      "migrationPreservesRecipesMealsTemplatesAndSelectsDefaultPlan",
+      "versionOneBackupsMigrateAndVersionTwoRetainsPlanSelection",
+      "timerActionsUseCurrentStateAndNeverResurrectDeletedOrAlreadyHandledTimers",
+      "demoUsesTheSelectedPlanWhenTheDefaultPlanHasBeenDeleted",
+      "plansOwnTheirSlotsAndDeletionCannotAffectOtherPlansOrRecipes"
+    ],
+    "RecipeQueryTest": [
+      "titleAndRecentSortsAreDeterministicAndSearchIncludesIngredients",
+      "allFiltersComposeWithoutConfusingUserCollectionNamesWithSpecialFilters"
+    ],
+    "VoiceLocalesTest": [
+      "allTargetLanguageFamiliesSupportCompleteCookingCommands",
+      "unrelatedWordsCompoundCommandsAndAmbiguousDurationsDoNotTriggerActions",
+      "ingredientQuantityQuestionsWorkInAllTargetLocales"
+    ],
+    "PriorityLocaleTest": [
+      "completeCookingCommandsAndCjkTimerOrderWorkInEveryNewLocale",
+      "pastedHeadingsAndMetricAliasesPreserveAuthoredContent",
+      "categoriesRecognizeCommonNewLocaleWordsWithoutEnglishSubstrings",
+      "quantityQuestionsPreserveTheIngredientAndDoNotRunOnFragments"
+    ],
+    "ThemeUiTest": [
+      "followsDarkSystemTheme",
+      "textAndActionPairsMeetContrastInBothPalettes",
+      "followsLightSystemTheme"
+    ],
+    "VoiceFallbackUiTest": [
+      "largeTextKeepsCookingControlsReachableWithoutARecognitionProvider",
+      "unavailableRecognitionShowsTouchFallbackWithoutRequestingTheMicrophone"
+    ],
+    "AppLanguagesTest": [
+      "priorityLocalesResolveTheirOwnLabelsAndChineseScriptsStayDistinct",
+      "choicePersistsAcrossDelegateResetAndLocalizesColdBackgroundContext",
+      "everyChoiceHasPackagedLabelsAndUnknownTagsAreRejected"
+    ]
+  },
+  "appLocaleVariants": 19,
+  "sourceSha256": {
+    "artifacts/build-provenance.json": "6e601597c829941d26064a1e92af13ab3604a7798ab370296015b14ea2f2cb55",
+    "docs/PRODUCT_ACCEPTANCE.md": "09f0667515abc39b1be18cd354e0f2d1e2faae089412d0066018ea2b9041197e",
+    "tools/product_scope_evidence.py": "08076e374d348c1808ed94b51f911070c11293f8b1258b3b9ff3ed9902a698c3",
+    "tools/fire_data_guard.py": "f3ca8ffcc90304f4423ff49e6c6159aad7d482e8c76f64c496e1196a97641ba9",
+    "tools/run_fire_native_checks.py": "ebb4d3f51fa6e181bbdb2d437d0e0d53db835c59cb716b81acf4a77c02f90cc2",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.ReadinessDataTest.xml": "58f91a7fd62a221de72f9f3ea13e76803898fc3181e4a5f783553fc6091cd895",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.FeatureScopeTest.xml": "6eaff83a751992838ebaef1d8a386a65ed44906cbda6823fb27fe430e21c7d21",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.RecipeQueryTest.xml": "488471b7b0c33df95c1c8ca2770e7d4c260613f14fb83e6454e63fa265dae44b",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.VoiceLocalesTest.xml": "4ac07f267505b0ab0e26cd7983e33563a37f2eb86eeeab909d17058173b5aadc",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.PriorityLocaleTest.xml": "821128603005b2ddc6468e82895713e13a3466a3402b8f96e45811e4a5dcceab",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.ThemeUiTest.xml": "4e524b94f4a70a7291f6352f4ab00a938818a233fcb187d3398620f807047867",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.VoiceFallbackUiTest.xml": "1915aa115f000badc068859e8eb2f78289278ca2715573b4641f86516b8d53c4",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "3c41b90611c6e07454b963c663dcb74e93cb54207a33e3029427afcbe132dd76",
+    "localisation/validation.json": "2eda9cdf26a0e4b1b730e8e6a2fbfcbd44d2dd37f4d290dd410fe822221ecd2d",
+    "artifacts/fire-native-qa.json": "917380f99d89479929db3c57858d5625852a841889f624d16d0ac37d1553f672",
+    "artifacts/fire-device-qa.json": "392d658b1bbb37866d02ec03cb5fd2f2752b918d32c8ca2458ceb1eed2513d5a"
+  },
+  "evidenceScope": "Core implementation and isolated Fire flows; not complete hardware, native-language or commercial acceptance",
+  "releaseApproved": false,
+  "actualProductionPurchasesApproved": false,
+  "publicSubmissionPerformed": false,
+  "remaining": [
+    "Native-language review",
+    "Actual speech providers/OCR/accessibility and full device matrix",
+    "Amazon annual expiry/lifetime and production purchase lifecycle",
+    "Exact production-signed hardware testing",
+    "Publisher key recovery and legal/privacy/licensing approval",
+    "Final store/website localization and upload approval"
+  ]
+}

@@ -1,7 +1,7 @@
 """Stage a loopback-only browser renderer for shaped multilingual store artwork.
 
 Chromium renders Arabic bidi and Devanagari shaping with system fonts. Native app
-pixels are placed unchanged. Read the visible Export PNG link through CUA to save
+pixels are placed unchanged. Use export_localized_artwork.cjs or the Export PNG link to save
 1920x1200 screenshots or 1024x500 promotional artwork, independent of browser
 viewport scaling; this tool never uploads or publishes.
 """
@@ -56,8 +56,11 @@ fetch('copy.json').then(r=>r.json()).then(async copy=>{
  const x=rtl?w-margin:margin;let overflow=false;
  function text(value,size,y,color,maxWidth){
    ctx.font='600 '+size+'px "Segoe UI", "Nirmala UI", sans-serif';ctx.fillStyle=color;
-   const words=value.split(' ');let line='',lines=[];
-   for(const word of words){let next=line?line+' '+word:word;if(ctx.measureText(next).width>maxWidth&&line){lines.push(line);line=word;}else line=next;}
+   const pieces=Array.from(new Intl.Segmenter(locale,{granularity:'word'}).segment(value),part=>part.segment);let line='',lines=[];
+   for(const piece of pieces){
+     const units=ctx.measureText(piece).width>maxWidth?Array.from(new Intl.Segmenter(locale,{granularity:'grapheme'}).segment(piece),part=>part.segment):[piece];
+     for(const unit of units){const next=line+unit;if(ctx.measureText(next.trimEnd()).width>maxWidth&&line.trim()){lines.push(line.trimEnd());line=unit.trimStart();}else line=next;}
+   }
    if(line)lines.push(line);
    for(const line of lines){if(ctx.measureText(line).width>maxWidth)overflow=true;ctx.fillText(line,x,y);y+=size*1.35;}
    return y;

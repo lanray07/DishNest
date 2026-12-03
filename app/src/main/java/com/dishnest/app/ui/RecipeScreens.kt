@@ -254,7 +254,7 @@ fun Stepper(value: Int, onChange: (Int) -> Unit, label: String = "") {
         IconButton(onClick = { onChange((value - 1).coerceAtLeast(1)) }, enabled = value > 1) {
             Icon(Icons.Outlined.Remove, stringResource(R.string.decrease_value, label))
         }
-        Text("${uiResources.number(value)} $label", style = MaterialTheme.typography.labelLarge)
+        Text("${uiResources.number(value)} $label", Modifier.widthIn(max = 200.dp), style = MaterialTheme.typography.labelLarge)
         IconButton(onClick = { onChange((value + 1).coerceAtMost(100)) }, enabled = value < 100) {
             Icon(Icons.Outlined.Add, stringResource(R.string.increase_value, label))
         }
@@ -632,6 +632,10 @@ fun CookingScreen(
     var finish by remember { mutableStateOf(false) }
     var now by remember { mutableLongStateOf(System.currentTimeMillis()) }
     val context = LocalContext.current
+    val accessibleCookingLayout = androidx.compose.ui.platform.LocalDensity.current.fontScale >= 1.5f &&
+        androidx.compose.ui.platform.LocalConfiguration.current.screenWidthDp < 600
+    val cookingScroll = rememberScrollState()
+    LaunchedEffect(r.id, step) { cookingScroll.scrollTo(0) }
     val latestCommand =
         rememberUpdatedState<(String) -> Unit> { text ->
             commandRevision++
@@ -748,8 +752,9 @@ fun CookingScreen(
             voice.speak(status)
     }
     Column(
-        Modifier.fillMaxSize().padding(28.dp),
-        verticalArrangement = Arrangement.spacedBy(18.dp),
+        Modifier.fillMaxSize().padding(if (accessibleCookingLayout) 16.dp else 28.dp)
+            .then(if (accessibleCookingLayout) Modifier.verticalScroll(cookingScroll) else Modifier),
+        verticalArrangement = Arrangement.spacedBy(if (accessibleCookingLayout) 12.dp else 18.dp),
     ) {
         Row(
             Modifier.fillMaxWidth(),
@@ -764,6 +769,8 @@ fun CookingScreen(
                 r.title,
                 style = MaterialTheme.typography.titleMedium,
                 modifier = Modifier.weight(1f),
+                maxLines = 2,
+                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
             )
             IconButton(onClick = { speak = !speak }) {
                 Icon(
@@ -779,20 +786,22 @@ fun CookingScreen(
             color = Sage,
             trackColor = Cream,
         )
-        Row(
+        FlowRow(
             Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.SpaceBetween,
-            verticalAlignment = Alignment.CenterVertically,
+            verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             Text(
                 stringResource(R.string.step_position, step + 1, r.steps.size),
+                modifier = Modifier.padding(vertical = 12.dp),
                 color = Sage,
                 style = MaterialTheme.typography.labelLarge,
             )
             Stepper(servings, { servings = it }, stringResource(R.string.ui_servings_32939b))
         }
         Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()),
+            if (accessibleCookingLayout) Modifier.fillMaxWidth().heightIn(min = 160.dp)
+            else Modifier.weight(1f).verticalScroll(cookingScroll),
             verticalArrangement = Arrangement.spacedBy(20.dp),
         ) {
             Text(
@@ -816,7 +825,7 @@ fun CookingScreen(
             timers.forEach { t ->
                 Surface(
                     shape = RoundedCornerShape(14.dp),
-                    color = if (t.remaining(now) == 0L) Cream else Color.White,
+                    color = if (t.remaining(now) == 0L) Cream else MaterialTheme.colorScheme.surface,
                     border = BorderStroke(1.dp, Line),
                 ) {
                     Row(
@@ -890,7 +899,9 @@ fun CookingScreen(
             }
             Button(
                 onClick = {
-                    if (
+                    if (!voice.available) {
+                        status = uiResources.getString(R.string.voice_unavailable)
+                    } else if (
                         context.checkSelfPermission(Manifest.permission.RECORD_AUDIO) ==
                             PackageManager.PERMISSION_GRANTED
                     )
@@ -907,14 +918,14 @@ fun CookingScreen(
             OutlinedButton(
                 onClick = { step-- },
                 enabled = step > 0,
-                modifier = Modifier.weight(1f).height(56.dp),
+                modifier = Modifier.weight(1f).heightIn(min = 56.dp),
             ) {
                 Icon(Icons.AutoMirrored.Outlined.ArrowBack, null)
                 Text(stringResource(R.string.previous))
             }
             Button(
                 onClick = { if (step < r.steps.lastIndex) step++ else finish = true },
-                modifier = Modifier.weight(1f).height(56.dp),
+                modifier = Modifier.weight(1f).heightIn(min = 56.dp),
             ) {
                 Text(
                     if (step < r.steps.lastIndex) stringResource(R.string.next)

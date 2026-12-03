@@ -1,0 +1,70 @@
+DISHNEST - LOCAL STORE LISTING DRAFT
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
+
+Display title
+DishNest - 食谱收藏与每周餐食计划
+
+Short description
+收藏食谱、安排每周餐食、整理购物清单。管理家中食材库存，逐步烹饪，离线阅读已保存的食谱。
+
+Long description
+将食谱、照片和笔记集中保存。DishNest把餐食计划、购物清单和食材库存放在一起，帮助你安排日常做饭。厨房数据保存在你的设备上。
+
+专属食谱收藏
+食谱、照片和笔记，集中保存。
+
+轻松安排一周餐食
+按人数调整份量，安排一周餐食。
+
+按餐食计划生成购物清单
+合并所需食材，并扣除家中已有数量。
+
+逐步跟随烹饪
+支持触屏操作、语音朗读和多个计时器。
+
+导入前先检查
+导入属于Premium功能；照片文字识别仅支持英语。
+
+掌握家中食材库存
+记录数量和检查日期，可自行开启提醒。
+
+离线查看已保存食谱
+已保存的食谱无需联网即可阅读。
+
+让日常做饭更从容
+餐食模板和额外餐食计划需要Premium。
+
+没有注册、广告或分析传输。食谱和厨房数据保留在此设备上。设备上运行英文照片识别。网站导入联系所请求的网站并重定向。语音为一键通；您的语音提供商可能会在线处理音频。 DishNest 不存储原始音频。配置后，账单会将亚马逊用户和收据标识符发送到验证服务和亚马逊；签名的收据将被私下存储以供恢复和离线访问。云备份未连接。
+
+免费版包含最多25份食谱和一个餐食计划。Premium支持更多食谱、导入、模板、额外计划及合并多个计划的购物清单。可选择一次性购买终身使用权，或月度、年度订阅。确认购买前请查看Amazon显示的价格和条款。
+
+订阅可通过亚马逊续订，直至在您的亚马逊订阅设置中取消。在您确认之前，亚马逊会显示适用的价格、计费周期和任何报价。终身购买是一次付款。 DishNest 不承诺试用。
+
+Product feature bullets
+专属食谱收藏: 食谱、照片和笔记，集中保存。
+轻松安排一周餐食: 按人数调整份量，安排一周餐食。
+按餐食计划生成购物清单: 合并所需食材，并扣除家中已有数量。
+掌握家中食材库存: 记录数量和检查日期，可自行开启提醒。
+逐步跟随烹饪: 支持触屏操作、语音朗读和多个计时器。
+
+Keywords
+食谱收藏, 菜谱管理, 每周菜单, 购物清单, 食材库存, 做饭, 厨房计时器, 离线食谱
+
+Release notes
+新增系统深色模式及更多语言选择，改善大字号下的烹饪操作，并在语音识别不可用时清楚提示触屏替代操作。
+
+Website URL
+https://github.com/lanray07/DishNest
+
+Support URL
+https://github.com/lanray07/DishNest/issues
+
+Privacy policy URL (draft policy)
+https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
+
+Publisher fields still required
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

@@ -1,6 +1,6 @@
 DISHNEST - LOCAL STORE LISTING DRAFT
-Saved in Amazon console as a draft; not approved for submission.
-Updated 2026-10-18.
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
 
 Display title
 DishNest - Recepten, weekmenu en boodschappenlijst
@@ -27,7 +27,7 @@ Controleer geïmporteerde recepttekst, gegevens van ondersteunde receptwebsites 
 LOKAAL ZONDER ACCOUNT
 Bewaar recepten, plannen en lijsten lokaal, zonder registratie of advertenties. Exporteer een JSON-back-up of ZIP-back-up met receptfoto’s. Herstel in een lege keuken; geëxporteerde bestanden beheer je zelf.
 
-Amazon-aankopen zijn uitgeschakeld in deze ontwikkelversie. Meer dan 25 recepten, imports, sjablonen, extra plannen en gecombineerde boodschappen vereisen Premium. Premium-aanbiedingen en prijzen zijn nog niet beschikbaar in deze versie.
+De gratis versie bevat maximaal 25 recepten en één maaltijdplan. Premium biedt meer recepten, importeren, sjablonen, extra plannen en gecombineerde boodschappenlijsten. Kies een eenmalige aankoop voor levenslange toegang of een maand- of jaarabonnement. Abonnementen worden verlengd tot je ze via Amazon opzegt. Amazon toont de lokale prijs en betaalperiode vóór bevestiging. Er wordt geen gratis proefperiode beloofd.
 
 Product feature bullets
 Bewaar recepten, foto’s, favorieten en notities in een doorzoekbaar receptenboek
@@ -40,7 +40,7 @@ Keywords
 recepten, receptenboek, weekmenu, maaltijden, boodschappen, lijst, voorraad, koken, keuken, timer, offline
 
 Release notes
-Development preview. See testing instructions and readiness checklist before release.
+Donkere systeemmodus, meer talen en verbeterde kookbediening bij grote tekst. Duidelijker aanraakalternatief zonder spraakherkenning.
 
 Website URL
 https://github.com/lanray07/DishNest
@@ -52,8 +52,7 @@ Privacy policy URL (draft policy)
 https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
 
 Publisher fields still required
-Publisher legal identity and final service operator disclosures
-Approved production billing setup, prices and terms
-Publisher-signed release APK and exact device verification
-Export-compliance certification by the publisher
-Native-approved translations and final hardware screenshots
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

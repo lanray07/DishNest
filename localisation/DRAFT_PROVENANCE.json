@@ -1,0 +1,16 @@
+{
+  "provider": "Google public translation endpoint",
+  "content": "App UI copy only; no recipe databases",
+  "generated_qualifiers": [
+    "ja",
+    "ko",
+    "b+zh+Hans",
+    "b+zh+Hant",
+    "tr",
+    "b+id",
+    "sv"
+  ],
+  "method": "Automatic drafts plus existing authored navigation and plural resources",
+  "human_review": "pending",
+  "release_approved": false
+}

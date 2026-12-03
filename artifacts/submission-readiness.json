@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:11:45.134123+00:00",
+  "generatedAt": "2026-12-03T19:39:59.809757+00:00",
   "submission_ready": false,
   "publishing_permitted": false,
   "git_push_permitted": true,
@@ -48,6 +48,24 @@
       "remaining": ""
     },
     {
+      "check": "System light and dark mode",
+      "status": "passed",
+      "evidence": "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.ThemeUiTest.xml",
+      "remaining": ""
+    },
+    {
+      "check": "Priority-language cooking and quantity grammar",
+      "status": "passed",
+      "evidence": "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.PriorityLocaleTest.xml",
+      "remaining": ""
+    },
+    {
+      "check": "Missing voice provider and large-text cooking",
+      "status": "passed",
+      "evidence": "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.VoiceFallbackUiTest.xml",
+      "remaining": ""
+    },
+    {
       "check": "Local language picker and privacy controls",
       "status": "passed",
       "evidence": "artifacts/local-settings-qa.json",
@@ -61,9 +79,9 @@
     },
     {
       "check": "Saved localized Amazon artwork matches selected exports",
-      "status": "passed",
+      "status": "pending",
       "evidence": "artifacts/visual-localization.json; artifacts/amazon-artwork-sync-20261030.json",
-      "remaining": ""
+      "remaining": "Verify local assets, upload intended draft artwork and bind reloaded saved bytes/order to the exact manifest and screenshot proof; this does not approve final artwork"
     },
     {
       "check": "Evidence matches current build",
@@ -219,13 +237,13 @@
       "check": "Final store and website metadata",
       "status": "pending",
       "evidence": "marketing/amazon-console-draft.json",
-      "remaining": "Current artwork in all seven offered locales was reloaded and byte-matched to the local files; prior receipts remain versioned. Native/legal/commercial approval, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending"
+      "remaining": "Refreshed 19-language local listings and artwork require console synchronization; October upload receipts are historical. Native/legal/commercial approval, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending"
     },
     {
-      "check": "Remaining product scope",
-      "status": "pending",
-      "evidence": "docs/RELEASE_READINESS.md",
-      "remaining": "Complete the explicitly listed outstanding app features and integration checks"
+      "check": "Core product implementation",
+      "status": "passed",
+      "evidence": "artifacts/core-product-qa.json; docs/PRODUCT_ACCEPTANCE.md",
+      "remaining": ""
     }
   ]
 }

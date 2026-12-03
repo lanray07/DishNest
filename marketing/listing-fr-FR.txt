@@ -1,6 +1,6 @@
 DISHNEST - LOCAL STORE LISTING DRAFT
-Saved in Amazon console as a draft; not approved for submission.
-Updated 2026-10-18.
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
 
 Display title
 DishNest - Recettes, menus et liste de courses
@@ -27,7 +27,7 @@ Relisez le texte importé, les données de sites de recettes compatibles ou le t
 STOCKAGE LOCAL SANS COMPTE
 Conservez recettes, plans et listes localement, sans inscription ni publicité. Exportez une sauvegarde JSON ou ZIP avec les photos des recettes. Restaurez dans une cuisine vide ; vous gardez le contrôle des fichiers exportés.
 
-Les achats Amazon sont désactivés dans cet aperçu de développement. Plus de 25 recettes, les imports, modèles, plans supplémentaires et courses combinées nécessitent Premium. Les offres et tarifs Premium ne sont pas encore disponibles dans cette version.
+La version gratuite comprend jusqu’à 25 recettes et un planning de repas. Premium débloque davantage de recettes, les imports, les modèles, des plannings supplémentaires et leurs listes de courses combinées. Choisissez un achat à vie ou un abonnement mensuel ou annuel. Les abonnements se renouvellent jusqu’à leur résiliation via Amazon. Le prix local et la période sont affichés avant confirmation. Aucun essai gratuit n’est promis.
 
 Product feature bullets
 Enregistrez recettes, photos, favoris et notes dans un carnet consultable
@@ -40,7 +40,7 @@ Keywords
 recettes, carnet, cuisine, menus, repas, courses, liste, provisions, planning, minuteur, familial
 
 Release notes
-Development preview. See testing instructions and readiness checklist before release.
+Mode sombre du système, davantage de langues et commandes de cuisine améliorées en grands caractères. Alternative tactile plus claire sans reconnaissance vocale.
 
 Website URL
 https://github.com/lanray07/DishNest
@@ -52,8 +52,7 @@ Privacy policy URL (draft policy)
 https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
 
 Publisher fields still required
-Publisher legal identity and final service operator disclosures
-Approved production billing setup, prices and terms
-Publisher-signed release APK and exact device verification
-Export-compliance certification by the publisher
-Native-approved translations and final hardware screenshots
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

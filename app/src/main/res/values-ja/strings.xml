@@ -1,0 +1,391 @@
+<resources>
+    <string name="nav_home">ホーム</string>
+    <string name="nav_recipes">レシピ</string>
+    <string name="nav_plan">献立</string>
+    <string name="nav_shop">買い物</string>
+    <string name="nav_pantry">食材庫</string>
+    <string name="nav_settings">の設定</string>
+    <string name="greeting">ちょっとした計画。さらなる喜び。</string>
+    <string name="save">保存</string>
+    <string name="cancel">キャンセル</string>
+    <string name="delete">削除</string>
+    <string name="add_recipe">レシピを追加</string>
+    <string name="search">レシピを検索する</string>
+    <string name="cook">調理を開始します</string>
+    <string name="next">次のステップ</string>
+    <string name="previous">前のステップ</string>
+    <string name="empty_recipes">次のお気に入りはここから始まります。</string>
+    <string name="empty_hint">レシピを保存して、ご自宅でゆっくりお楽しみください。</string>
+    <string name="premium">DishNest Premium</string>
+    <string name="ui_a_calmer_week_188aa5" formatted="false">穏やかな一週間</string>
+    <string name="ui_a_clean_slate_cc5380" formatted="false">白紙の状態</string>
+    <string name="ui_a_fresh_page_in_your_recipe_book_91f362" formatted="false">レシピブックに新しいページが加わりました</string>
+    <string name="ui_a_good_shop_starts_with_a_plan_dfb246" formatted="false">良い店は計画から始まる</string>
+    <string name="ui_a_little_description_e30ea8" formatted="false">ちょっとした説明</string>
+    <string name="ui_a_little_extra_for_your_kitchen_57e0a8" formatted="false">キッチンにちょっとした贅沢を。</string>
+    <string name="ui_a_little_extra_room_for_the_way__59991a" formatted="false">もう少し余裕があります\n料理の仕方のために。</string>
+    <string name="ui_a_little_inspiration_4c35e1" formatted="false">ちょっとしたインスピレーション</string>
+    <string name="ui_a_little_less_waste_b8146c" formatted="false">無駄が少し減りました</string>
+    <string name="ui_a_little_pantry_check_goes_a_lon_d0a60c" formatted="false">食料庫のちょっとしたチェックが大いに役立ちます。</string>
+    <string name="ui_active_timers_will_continue_you__ab36a2" formatted="false">アクティブなタイマーは継続されます。調理モードに戻って管理することができます。</string>
+    <string name="ui_add_a_meal_fe642f" formatted="false">食事を追加する</string>
+    <string name="ui_add_item_d1a0b3" formatted="false">アイテムを追加</string>
+    <string name="ui_add_recipe_8d014e" formatted="false">レシピを追加</string>
+    <string name="ui_add_timer_5a6dfa" formatted="false">タイマーを追加</string>
+    <string name="ui_all_done_in_the_kitchen_a5b557" formatted="false">キッチンですべてが終わりましたか?</string>
+    <string name="ui_always_check_quantities_serving__0d0645" formatted="false">分量、分量、タイミング、指示を必ず原本と照らし合わせて確認してください。</string>
+    <string name="ui_back_to_kitchen_901962" formatted="false">キッチンに戻る</string>
+    <string name="ui_background_alerts_may_be_delayed_84d690" formatted="false">バックグラウンド アラートは、デバイスの電源設定によって遅延する可能性があります。</string>
+    <string name="ui_cancel_19766e" formatted="false">キャンセル</string>
+    <string name="ui_check_date_yyyy_mm_dd_optional_ebbc43" formatted="false">日付を確認 · YYYY-MM-DD (オプション)</string>
+    <string name="ui_check_recipe_suitability_and_all_e97821" formatted="false">調理する前に、レシピの適合性とアレルゲンをご自身で確認してください。</string>
+    <string name="ui_choose_photo_9c5bb7" formatted="false">写真を選択してください</string>
+    <string name="ui_clear_this_week_0389b3" formatted="false">今週は晴れますか?</string>
+    <string name="ui_clear_week_32148a" formatted="false">晴れた週</string>
+    <string name="ui_collected_with_love_4b0a34" formatted="false">愛情を込めて集めました</string>
+    <string name="ui_collection_7b7907" formatted="false">コレクション</string>
+    <string name="ui_cook_minutes_8b80a8" formatted="false">調理時間</string>
+    <string name="ui_copy_previous_week_d774bf" formatted="false">前週のコピー</string>
+    <string name="ui_correct_recognised_text_add_ingr_2bc536" formatted="false">認識されたテキストを修正します。成分と方法の見出しを追加します。</string>
+    <string name="ui_cuisine_6814ff" formatted="false">料理</string>
+    <string name="ui_cuisine_leave_blank_for_any_1adbae" formatted="false">料理 · 任意の場合は空白のままにしてください</string>
+    <string name="ui_dates_are_reminders_to_check_you_fdb98c" formatted="false">日付は食品とそのパッケージを確認するためのリマインダーです。安全を保証するものではありません。</string>
+    <string name="ui_delete_all_kitchen_data_013193" formatted="false">キッチンデータをすべて削除します</string>
+    <string name="ui_delete_all_kitchen_data_3aa3db" formatted="false">キッチンのデータをすべて削除しますか?</string>
+    <string name="ui_delete_e2d0a5" formatted="false">削除</string>
+    <string name="ui_delete_this_recipe_4a5731" formatted="false">このレシピを削除しますか?</string>
+    <string name="ui_demo_kitchen_e41a43" formatted="false">デモキッチン</string>
+    <string name="ui_demo_recipes_are_original_exampl_069377" formatted="false">デモレシピはオリジナルの例です。デモデータは空のキッチンで選択した場合にのみ追加されます。</string>
+    <string name="ui_dietary_tags_comma_separated_7222ad" formatted="false">食事タグ · カンマ区切り</string>
+    <string name="ui_difficulty_be4413" formatted="false">難易度</string>
+    <string name="ui_dishnest_0_1_0_development_previ_c14494" formatted="false">DishNest 0.1.0 ・開発プレビュー\\\\\\\\nレシピを保存します。食事を計画します。ハンズフリーで調理。</string>
+    <string name="ui_dishnest_80ec64" formatted="false">DishNest</string>
+    <string name="ui_explore_a_demo_kitchen_6bdc4e" formatted="false">デモキッチンを探索する</string>
+    <string name="ui_explore_dishnest_b5a56c" formatted="false">DishNest を探索する</string>
+    <string name="ui_explore_dishnest_premium_5a187f" formatted="false">DishNest Premium を探索する</string>
+    <string name="ui_explore_premium_7a1440" formatted="false">プレミアムを詳しく見る →</string>
+    <string name="ui_export_json_backup_0db468" formatted="false">JSON バックアップのエクスポート</string>
+    <string name="ui_export_recipe_book_as_text_f6ad1f" formatted="false">レシピブックをテキストとしてエクスポート</string>
+    <string name="ui_export_text_e4c312" formatted="false">テキストのエクスポート</string>
+    <string name="ui_finish_cooking_073c7a" formatted="false">調理を終了する</string>
+    <string name="ui_from_this_week_s_plan_d1be4f" formatted="false">今週の予定より</string>
+    <string name="ui_generated_quantities_reflect_pla_61a80d" formatted="false">生成される数量には、計画されたサービングが反映され、互換性のあるパントリー数量が差し引かれます。再構築では手動アイテムが保持されます。</string>
+    <string name="ui_give_it_a_little_time_adfe27" formatted="false">少し時間をください</string>
+    <string name="ui_good_food_less_waste_4eb429" formatted="false">おいしい食べ物、無駄は少ない</string>
+    <string name="ui_good_recipes_deserve_a_place_to__f1bd5e" formatted="false">優れたレシピは、定着する価値があります。</string>
+    <string name="ui_import_2cff9b" formatted="false">インポート</string>
+    <string name="ui_import_json_backup_fe0cd1" formatted="false">JSON バックアップのインポート</string>
+    <string name="ui_import_this_backup_ecd47c" formatted="false">このバックアップをインポートしますか?</string>
+    <string name="ui_import_validates_the_entire_back_86e01c" formatted="false">インポートでは、書き込む前にバックアップ全体を検証するため、空のキッチンが必要です。</string>
+    <string name="ui_ingredients_87675d" formatted="false">材料</string>
+    <string name="ui_ingredients_one_per_line_e_g_200_d4d092" formatted="false">材料 · 1行に1つ（例：200 g 小麦粉）</string>
+    <string name="ui_item_name_70d5f4" formatted="false">項目名</string>
+    <string name="ui_keep_a_copy_e53d3b" formatted="false">コピーを保管しておいてください</string>
+    <string name="ui_keep_aggregate_usage_counts_on_t_a9093e" formatted="false">このデバイスの総使用数を保持します</string>
+    <string name="ui_keep_cooking_d9de3b" formatted="false">調理を続けます</string>
+    <string name="ui_keep_my_kitchen_79ce76" formatted="false">私のキッチンを維持してください</string>
+    <string name="ui_keep_track_of_what_you_already_h_9f24a1" formatted="false">すでに持っているものを追跡します。</string>
+    <string name="ui_language_accessibility_24f044" formatted="false">言語とアクセシビリティ</string>
+    <string name="ui_let_s_make_something_good_8f500e" formatted="false">良いものを作りましょう</string>
+    <string name="ui_load_demo_kitchen_df8474" formatted="false">ロードデモキッチン</string>
+    <string name="ui_made_again_loved_again_f1ebfd" formatted="false">また作りました。またまた愛されました。</string>
+    <string name="ui_made_for_the_joy_of_cooking_c83bee" formatted="false">料理を楽しむために作られました。</string>
+    <string name="ui_make_it_yours_34ca8a" formatted="false">自分のものにしましょう</string>
+    <string name="ui_make_room_for_good_food_e392e4" formatted="false">おいしい食べ物のためのスペースを確保する</string>
+    <string name="ui_make_shopping_list_ad0a17" formatted="false">買い物リストを作成する</string>
+    <string name="ui_make_yourself_at_home_a0548a" formatted="false">くつろいでください</string>
+    <string name="ui_maximum_total_minutes_4e76ea" formatted="false">最大合計分数</string>
+    <string name="ui_method_one_step_per_line_322349" formatted="false">作り方 · 1行に1手順</string>
+    <string name="ui_minutes_1_1440_5357e2" formatted="false">分 (1–1440)</string>
+    <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">登録、広告、分析の送信はありません。レシピとキッチンデータはこのデバイスに残ります。英語の写真認識がデバイス上で実行されます。 Web サイトのインポートは、要求されたサイトに接続してリダイレクトします。音声はプッシュトゥトークです。音声プロバイダーは音声をオンラインで処理する場合があります。 DishNest には生の音声は保存されません。構成すると、請求では Amazon ユーザーとレシート ID が検証サービスと Amazon に送信されます。署名された領収書は、復元とオフライン アクセスのために非公開で保存されます。クラウドバックアップが接続されていません。</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">定期購入は、Amazon の定期購入設定でキャンセルされるまで、Amazon を通じて更新されます。 Amazon は、お客様が確認する前に、該当する価格、請求期間、オファーを表示します。生涯にわたる購入は 1 回の支払いで済みます。 DishNest ではトライアルは約束されていません。</string>
+    <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">キッチンからのメモ</string>
+    <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">デフォルトではオフです。カウントには、レシピのコンテンツ、音声、名前、識別子は含まれません。何も伝わりません。スイッチをオフにすると、これらのカウンタが削除されます。課金が無効になっている間、購入およびトライアルのコンバージョン数は非アクティブになります。</string>
+    <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">リスト 1 つ、ライター ショップ</string>
+    <string name="ui_optional_usage_counts_ea8511" formatted="false">オプションの使用回数</string>
+    <string name="ui_permanently_delete_9003e1" formatted="false">完全に削除</string>
+    <string name="ui_permanently_remove_all_local_rec_62eb3a" formatted="false">すべてのローカル レシピ、プラン、パントリー アイテム、ショッピング アイテム、テンプレート、タイマー、および添付された写真を完全に削除します。最初に保持したいものをすべてエクスポートします。</string>
+    <string name="ui_personal_notes_210f34" formatted="false">個人的なメモ</string>
+    <string name="ui_plan_for_me_c13f33" formatted="false">私のために計画を立ててください</string>
+    <string name="ui_plan_seven_dinners_a453e5" formatted="false">7 回のディナーを計画する</string>
+    <string name="ui_planned_premium_features_821e28" formatted="false">プレミアム機能</string>
+    <string name="ui_premium_is_being_prepared_this_d_c133a3" formatted="false">無制限のレシピ、レシピのインポート、再利用可能な食事計画テンプレート。</string>
+    <string name="ui_prep_minutes_87773e" formatted="false">準備時間</string>
+    <string name="ui_privacy_permissions_77c242" formatted="false">プライバシーと権限</string>
+    <string name="ui_quantity_blank_if_unknown_1d8e1a" formatted="false">数量 · 不明の場合は空白</string>
+    <string name="ui_read_a_recipe_photo_on_your_devi_ea83af" formatted="false">デバイスでレシピの写真を読み取ります。バンドルされている英語 OCR モデルはオフラインで動作します。精度は写真によって異なります。画像はアップロードされていません。</string>
+    <string name="ui_read_step_e03fc7" formatted="false">読み取りステップ</string>
+    <string name="ui_recipe_name_c343c4" formatted="false">レシピ名</string>
+    <string name="ui_required_dietary_tag_exact_saved_84dad6" formatted="false">必須の食事タグ · 正確に保存されたタグ</string>
+    <string name="ui_restore_amazon_purchases_3b7842" formatted="false">Amazon での購入を復元する</string>
+    <string name="ui_review_every_ingredient_and_step_5bcc99" formatted="false">保存する前に、すべての材料と手順を確認してください。不足している分量とタイミングを入力する必要があります。適切な場合にのみ 0 分を使用してください。</string>
+    <string name="ui_review_structured_recipe_4cf14b" formatted="false">構造化されたレシピを確認する</string>
+    <string name="ui_room_for_more_627976" formatted="false">もっと余地がある</string>
+    <string name="ui_save_1509f5" formatted="false">保存</string>
+    <string name="ui_save_recipe_5622a7" formatted="false">レシピを保存する</string>
+    <string name="ui_save_template_47f72a" formatted="false">テンプレートの保存</string>
+    <string name="ui_save_this_week_s_rhythm_229a2e" formatted="false">今週のリズムを保存する</string>
+    <string name="ui_servings_32939b" formatted="false">人分</string>
+    <string name="ui_seven_dinners_from_your_saved_re_db57ba" formatted="false">保存したレシピから 7 種類のディナーを用意します。最初にパントリーに一致するものを使用します。これは完全にデバイス上で実行されます。</string>
+    <string name="ui_share_list_33f118" formatted="false">共有リスト</string>
+    <string name="ui_source_url_1adf66" formatted="false">ソース URL</string>
+    <string name="ui_speech_recognition_and_language__01e307" formatted="false">音声認識と言語サポートはデバイスによって異なります。すべての調理手順とタイマーはタッチ操作で操作できます。</string>
+    <string name="ui_start_timer_4fcf31" formatted="false">タイマーを開始します</string>
+    <string name="ui_tap_to_speak_8e8fa9" formatted="false">タップして話します</string>
+    <string name="ui_template_name_7b905e" formatted="false">テンプレート名</string>
+    <string name="ui_the_app_follows_your_device_s_la_2ed1cc" formatted="false">アプリはデバイスの言語、テキスト サイズ、レイアウトの方向に従います。インターフェイスの翻訳は、ネイティブ スピーカーによるレビューを待っているドラフトです。クッキング モードでは大きなテキストが使用され、画面が起動したままになります。</string>
+    <string name="ui_the_backup_will_be_validated_and_1a7df3" formatted="false">バックアップは検証され、空のキッチンに追加されます。既存のデータは上書きされません。</string>
+    <string name="ui_this_also_removes_it_from_planne_c25d45" formatted="false">これにより、計画された食事からも除外されます。コピーを保持したい場合は、まずコピーをエクスポートします。</string>
+    <string name="ui_this_cannot_be_undone_export_a_b_dfe37b" formatted="false">これは元に戻すことはできません。続行する前にバックアップをエクスポートしてください。</string>
+    <string name="ui_timer_label_6a43fd" formatted="false">タイマーラベル</string>
+    <string name="ui_today_2b065c" formatted="false">今日</string>
+    <string name="ui_under_30_min_c9922c" formatted="false">30 分以内</string>
+    <string name="ui_unit_g_kg_ml_l_tsp_tbsp_6e0535" formatted="false">単位・g、kg、ml、l、小さじ、大さじ…</string>
+    <string name="ui_unlimited_recipes_meal_plan_temp_05c133" formatted="false">確認済みのアクセスは、既知のサブスクリプションの有効期限に制限されて、最大 24 時間キャッシュされます。検証の有効期限が切れた場合は、再接続して復元します。保存したレシピは引き続き利用できます。</string>
+    <string name="ui_use_camera_25987b" formatted="false">カメラを使用する</string>
+    <string name="ui_use_what_you_have_37fd8b" formatted="false">持っているものを使用する</string>
+    <string name="ui_validate_and_import_c02c3a" formatted="false">検証してインポートする</string>
+    <string name="ui_view_original_source_4dd847" formatted="false">元のソースを表示</string>
+    <string name="ui_what_s_in_your_kitchen_577097" formatted="false">あなたのキッチンには何がありますか?</string>
+    <string name="ui_your_everyday_kitchen_f3db1b" formatted="false">毎日のキッチン</string>
+    <string name="ui_your_kitchen_beautifully_togethe_45a076" formatted="false">あなたのキッチンを美しく彩ります。</string>
+    <string name="ui_your_recipe_book_e5e04f" formatted="false">あなたのレシピ本</string>
+    <string name="ui_your_recipes_and_saved_templates_56c9f9" formatted="false">レシピと保存したテンプレートは引き続き利用できます。</string>
+    <string name="ui_your_recipes_plans_pantry_and_sh_135c7c" formatted="false">あなたのレシピ、計画、パントリー、買い物リストはこのデバイス上にあります。 JSON バックアップでは、添付された写真とタイマーは除外されます。エクスポートをプライベートな場所に保存します。</string>
+    <string name="billing_not_configured">購入には、Amazon カタログと検証サービスを設定する必要があります。このビルドでは課金はできません。</string>
+    <string name="billing_ready">Amazon アカウントの準備ができました。価格はAmazonから提供されます。</string>
+    <string name="billing_retry">ストアに到達できませんでした。もう一度試してください。</string>
+    <string name="billing_account_unavailable">Amazonでのご購入はできません。サポートされている Fire デバイスで Amazon にサインインして、もう一度試してください。</string>
+    <string name="billing_already_owned">購入済みです。購入品を確認しています。</string>
+    <string name="billing_pending">Amazon の購入承認を待っています。プレミアムは承認と検証後にロックが解除されます。</string>
+    <string name="billing_unavailable_product">この商品は、Amazon マーケットプレイスでは購入できません。</string>
+    <string name="billing_purchase_failed">購入が完了しませんでした。もう一度試すか、購入を復元できます。</string>
+    <string name="billing_verification_retry">検証を完了できませんでした。既存の検証済みアクセスは、検証の有効期限が切れるまで残ります。復元して再試行してください。</string>
+    <string name="billing_active">DishNest Premium がアクティブです。</string>
+    <string name="billing_no_purchases">この Amazon アカウントではアクティブなプレミアム購入が見つかりませんでした。</string>
+    <string name="premium_required">この機能には DishNest Premium が必要です。 [設定] を開いて、利用可能なプランを表示します。</string>
+    <string name="premium_features">無制限のレシピ、レシピのインポート、再利用可能な食事計画テンプレート。</string>
+    <string name="premium_terms">定期購入は、Amazon の定期購入設定でキャンセルされるまで、Amazon を通じて更新されます。 Amazon は、お客様が確認する前に、該当する価格、請求期間、オファーを表示します。生涯にわたる購入は 1 回の支払いで済みます。 DishNest ではトライアルは約束されていません。</string>
+    <string name="premium_cache">確認済みのアクセスは、既知のサブスクリプションの有効期限に制限されて、最大 24 時間キャッシュされます。検証の有効期限が切れた場合は、再接続して復元します。保存したレシピは引き続き利用できます。</string>
+    <string name="edition_free">無料版・レシピ数制限25</string>
+    <string name="edition_premium">プレミアム</string>
+    <string name="copy_0070948938" formatted="false">次のステップを試したり、それを繰り返したり、材料を表示したり、タイマーを 10 分に設定したりしてください。</string>
+    <string name="copy_024950cf2c" formatted="false">レシピのインポート</string>
+    <string name="copy_02a9db66ee" formatted="false">レシピが重複しています</string>
+    <string name="copy_03ba74aae3" formatted="false">レシピを確認する</string>
+    <string name="copy_04bf79e202" formatted="false">レシピを削除</string>
+    <string name="copy_073c7a8f10" formatted="false">調理を終了する</string>
+    <string name="copy_206e1064b7" formatted="false">このレシピに手順を追加します。</string>
+    <string name="copy_2198638b49" formatted="false">いくつかの食事を計画し、材料を集めます。</string>
+    <string name="copy_21fbde19cf" formatted="false">来週</string>
+    <string name="copy_241171761e" formatted="false">おいしい食べ物は保存する価値があります。</string>
+    <string name="copy_24486a0cb6" formatted="false">説明書なし</string>
+    <string name="copy_27809578e7" formatted="false">レシピテキストを貼り付けます</string>
+    <string name="copy_298a9207a7" formatted="false">次のステップ</string>
+    <string name="copy_2db80e2a1d" formatted="false">負ではない数量を入力してください。</string>
+    <string name="copy_2f4ddffe07" formatted="false">タイマーが一時停止しました</string>
+    <string name="copy_318c1da8d9" formatted="false">前のステップ</string>
+    <string name="copy_357d388fdf" formatted="false">タイマーをキャンセルします</string>
+    <string name="copy_3621a99bef" formatted="false">お気に入りを切り替え</string>
+    <string name="copy_3927421bab" formatted="false">食事や分量を変更する</string>
+    <string name="copy_4304f7be23" formatted="false">保存されたレシピ</string>
+    <string name="copy_477ef9ae15" formatted="false">あなたの 1 週間、綿密に計画</string>
+    <string name="copy_47b0904ec9" formatted="false">ウェブサイトへのリンク</string>
+    <string name="copy_481682c207" formatted="false">レシピを編集</string>
+    <string name="copy_48432b3843" formatted="false">パントリーアイテムを追加</string>
+    <string name="copy_49b8bc2c67" formatted="false">レシピの写真を追加</string>
+    <string name="copy_4d68fe9e8f" formatted="false">使用できるカメラ アプリはありません。代わりに画像を選択してください。</string>
+    <string name="copy_553628331c" formatted="false">キッチンを自分流に</string>
+    <string name="copy_55e1a0c898" formatted="false">タイマーの一時停止または再開</string>
+    <string name="copy_579e329ab4" formatted="false">1～100までの分量を確認してください。</string>
+    <string name="copy_591303470a" formatted="false">必要なものを追加して、次のショップをもう少しスマートにしましょう。</string>
+    <string name="copy_5ce282fca6" formatted="false">家族のお気に入り</string>
+    <string name="copy_5d4570598c" formatted="false">レシピを共有する</string>
+    <string name="copy_5ecc81d67a" formatted="false">エクスポートを書き込めません</string>
+    <string name="copy_640c34133b" formatted="false">平日ディナー</string>
+    <string name="copy_66bf733db7" formatted="false">マイクの許可が拒否されました。すべてのタッチ コントロールは引き続き利用可能です。</string>
+    <string name="copy_672e21cbc1" formatted="false">バックアップを書き込めません</string>
+    <string name="copy_68669895ac" formatted="false">項目名を入力します。</string>
+    <string name="copy_6a38c0b66f" formatted="false">ショッピング リストがエクスポートされました</string>
+    <string name="copy_6be2cd1944" formatted="false">表示されている成分</string>
+    <string name="copy_74a883a037" formatted="false">の設定</string>
+    <string name="copy_76c65b7344" formatted="false">レシピをインポートできません</string>
+    <string name="copy_793b69cce2" formatted="false">今週の食事</string>
+    <string name="copy_7d9eb7acb1" formatted="false">閉じる</string>
+    <string name="copy_7ec446a336" formatted="false">自分が何を持っているかを知ってください。素敵なものを作ってください。</string>
+    <string name="copy_86b1fdfa00" formatted="false">食料庫のアイテムを削除する</string>
+    <string name="copy_89ca7aafe1" formatted="false">すべての成分名が見つかりました。調理前に分量を確認してください。</string>
+    <string name="copy_89ea751a62" formatted="false">レシピブックをエクスポートしました</string>
+    <string name="copy_8b566d5081" formatted="false">あなたのキッチンへようこそ</string>
+    <string name="copy_8d014e1c45" formatted="false">レシピを追加</string>
+    <string name="copy_9328724b4c" formatted="false">テキストを貼り付け</string>
+    <string name="copy_93aa52c0ba" formatted="false">食事を取り除く</string>
+    <string name="copy_97a804fd48" formatted="false">ショッピングアイテム</string>
+    <string name="copy_9be45213e6" formatted="false">アクティブなタイマーはありません</string>
+    <string name="copy_9d3b335d3c" formatted="false">レシピを読んで…</string>
+    <string name="copy_9ee92f81e3" formatted="false">受け取りに</string>
+    <string name="copy_9f375d0d3d" formatted="false">DishNest ショッピングリスト</string>
+    <string name="copy_9f472a48e0" formatted="false">タイトル、材料の見出し、および方法または手順の見出しを含めます。欠けているものは何も発明されません。</string>
+    <string name="copy_9f6ac50566" formatted="false">あなたにとって効果的な一週間</string>
+    <string name="copy_a0910e26a9" formatted="false">保存権限のあるパブリック HTTPS ページからレシピ JSON-LD をインポートします。制限されたページはバイパスされません。</string>
+    <string name="copy_a25d1bda32" formatted="false">DishNest Premium</string>
+    <string name="copy_a6ebea75ab" formatted="false">OCR を初期化できませんでした。</string>
+    <string name="copy_a985a43f15" formatted="false">バックアップをエクスポートしました (写真は除きます)</string>
+    <string name="copy_ab00db4db2" formatted="false">レシピ名、材料、作り方を追加します。</string>
+    <string name="copy_ab524fd1c2" formatted="false">レシピを家に持ち帰る</string>
+    <string name="copy_adda900c1c" formatted="false">最初のレシピを保存します</string>
+    <string name="copy_b0059bc190" formatted="false">レシピを追加するか、別の検索を試してください。</string>
+    <string name="copy_b5b34f89ff" formatted="false">パントリー アイテム</string>
+    <string name="copy_c0f8bbcd41" formatted="false">前週</string>
+    <string name="copy_c7bb32b3d5" formatted="false">すべてのレシピ</string>
+    <string name="copy_ca07f55dcb" formatted="false">準備と調理の時間を 0 ～ 10080 の範囲で入力します。</string>
+    <string name="copy_ca2fa599a0" formatted="false">パントリーにある良いもの</string>
+    <string name="copy_cdc99bac2c" formatted="false">判読可能なテキストが見つかりませんでした。より明るく鮮明な写真を試してください。</string>
+    <string name="copy_cf31825cce" formatted="false">バックアップを開けません</string>
+    <string name="copy_d11fcfd774" formatted="false">成分が見つかりません。 「材料」をタップしてリストを確認します。</string>
+    <string name="copy_d84eebada9" formatted="false">写真</string>
+    <string name="copy_d944203610" formatted="false">アイテムを追加します</string>
+    <string name="copy_d97d51d370" formatted="false">お気に入り</string>
+    <string name="copy_e2a2406740" formatted="false">必要なものすべて</string>
+    <string name="copy_e39b24993c" formatted="false">お気に入り</string>
+    <string name="copy_e400521d2f" formatted="false">音声ガイダンスの切り替え</string>
+    <string name="copy_e5e04f3aa7" formatted="false">あなたのレシピ本</string>
+    <string name="copy_e5fc1da796" formatted="false">パントリー項目の編集</string>
+    <string name="copy_eacb35734f" formatted="false">設計によりプライベートです。あなたのものを保管してください。</string>
+    <string name="copy_f03f0e4ef3" formatted="false">「夕食は何ですか？」という質問が少し減りました。</string>
+    <string name="copy_f15ef2ba77" formatted="false">通知がオフになっています。タイマーを確認するには、調理モードを開いたままにしてください。</string>
+    <string name="copy_f46668cb02" formatted="false">レシピ写真の変更</string>
+    <string name="copy_f60047d5c0" formatted="false">画像を読み取れません</string>
+    <string name="copy_ff59fa9de2" formatted="false">DishNest ロゴ</string>
+    <string name="third_party_notices">第三者による通知</string>
+    <string name="billing_monthly">月額サブスクリプション</string>
+    <string name="billing_annual">年間サブスクリプション</string>
+    <string name="billing_one_time">1 回限りの購入</string>
+    <string name="meals_swapped">食事の交換</string>
+    <string name="swap_meals">2食を入れ替える</string>
+    <string name="swap_pick">予定されている食事を 2 つ選択してください</string>
+    <string name="source_https_required">ソース URL は https:// で始まる必要があります。</string>
+    <string name="backup_imported">バックアップがインポートされました</string>
+    <string name="export_photo_backup">写真付きバックアップをエクスポート (ZIP)</string>
+    <string name="import_photo_backup">写真付きバックアップをインポート (ZIP)</string>
+    <string name="photo_backup_limits">ZIP にはレシピ写真が含まれており、最大 64 MB です。輸入には空のキッチンが必要です。タイマーや購入記録は除きます。</string>
+    <string name="duration_minutes">%1$d 分</string>
+    <string name="servings_value">回分: %1$d</string>
+    <string name="prep_value">準備: %1$s</string>
+    <string name="cook_value">クック: %1$s</string>
+    <string name="step_position">ステップ %1$d / %2$d</string>
+    <string name="use_template">%1$s を使用する</string>
+    <string name="check_date_value">日付の確認: %1$s</string>
+    <string name="past_date_value">経過日: %1$s</string>
+    <string name="pantry_match">パントリー内の原材料名: %1$d / %2$d</string>
+    <string name="hero_planned">今日のメニュー</string>
+    <string name="hero_saved">レシピ本より</string>
+    <string name="hero_inspiration">おいしい食事はちょっとしたインスピレーションから始まります。</string>
+    <string name="slot_breakfast">朝食</string>
+    <string name="slot_lunch">ランチ</string>
+    <string name="slot_dinner">ディナー</string>
+    <string name="slot_snacks">スナック</string>
+    <string name="decrease_value">%1$s を減らす</string>
+    <string name="increase_value">%1$s を増やす</string>
+    <string name="people_label">人</string>
+    <string name="paused_label">一時停止しました</string>
+    <string name="timer_ready">調理タイマーの準備ができました。</string>
+    <string name="timer_channel">調理タイマー</string>
+    <string name="timer_set">タイマーセット: %1$s</string>
+    <string name="voice_listening">聞いています…</string>
+    <string name="voice_processing">処理中…</string>
+    <string name="voice_output_unavailable">音声出力は利用できません。画面上の手順に従ってください。</string>
+    <string name="voice_unavailable">音声認識は利用できません。タッチコントロールを使用します。</string>
+    <string name="voice_no_match">コマンドは聞こえませんでした。マイクをタップして再試行してください。</string>
+    <string name="recipe_filters">レシピフィルター</string>
+    <string name="any_filter">任意</string>
+    <string name="clear_filters">フィルターをクリア</string>
+    <string name="sort_title">タイトル順に並べ替え</string>
+    <string name="sort_recent">最近更新されました</string>
+    <string name="plan_meals">食事の計画を立てる</string>
+    <string name="open_pantry">オープンパントリー</string>
+    <string name="meal_inspiration">何か美味しいものはありますか？</string>
+    <string name="voice_examples">次の手順 · 前の手順 · 繰り返し · 材料 · 調理を終了 · タイマー5分</string>
+    <string name="default_plan">私の食事計画</string>
+    <string name="manage_plans">計画を管理する</string>
+    <string name="plan_name">プラン名</string>
+    <string name="rename_plan">プランの名前を変更</string>
+    <string name="delete_plan">計画の削除</string>
+    <string name="new_plan_name">新しいプラン名</string>
+    <string name="create_plan">計画の作成</string>
+    <string name="more_plans_premium">より多くのプランにはプレミアムが必要です。既存のプランは引き続きご利用いただけます。</string>
+    <string name="delete_plan_warning">%1$s とその予定されている食事を削除しますか?レシピやその他の計画が保存されます。</string>
+    <string name="pantry_reminders">パントリーチェックリマインダー</string>
+    <string name="pantry_reminder_hint">3 日以内のチェック日については、09:00 頃にオプションでリマインダーを送信します。端末の都合により配信が遅れる場合がございます。食べ物は自分でチェックしてください。</string>
+    <string name="pantry_reminder_message">一部のパントリーチェック日はまもなく期限が切れます。パントリーを見直してください。</string>
+    <string name="crop_photo">作物レシピの写真</string>
+    <string name="crop_left">左端</string>
+    <string name="crop_top">上端</string>
+    <string name="crop_right">右端</string>
+    <string name="crop_bottom">下端</string>
+    <string name="crop_reset">写真全体を使用する</string>
+    <string name="crop_read">選択範囲を読み込む</string>
+    <string name="crop_hint">レシピが入るように端を調整します。網掛け部分は除きます。 OCR は現在英語のテキストを読み取ります。</string>
+    <string name="crop_preview">レシピのクロッププレビュー</string>
+    <string name="voice_focus_unavailable">音声がビジーです。画面上のステップを使用します。</string>
+    <string name="combine_plan_shopping">選択したプランからショッピング</string>
+    <string name="error_action_retry">このアクションを完了できませんでした。もう一度試してください。</string>
+    <string name="recipe_saved">レシピを保存しました</string>
+    <string name="recipe_deleted">レシピが削除されました</string>
+    <string name="dinners_planned">7 回のディナーを予定</string>
+    <string name="template_saved">テンプレートを保存しました</string>
+    <string name="shopping_updated">買い物リストが更新されました。パントリーの数量が差し引かれます</string>
+    <string name="demo_loaded">デモキッチンがロードされました</string>
+    <string name="kitchen_deleted">すべてのキッチン データが削除されました</string>
+    <string name="error_recipe_fields">タイトル、1 ～ 100 食分、材料、手順を追加します。</string>
+    <string name="error_quantity">成分名と分量を確認してください。</string>
+    <string name="error_no_match">これらの設定に一致する保存されたレシピはありません。</string>
+    <string name="error_previous_week">前の週は食事がありません。</string>
+    <string name="error_empty_week">まず今週の食事を計画します。</string>
+    <string name="error_missing_record">このアイテムは存在しません。もう一度選択してください。</string>
+    <string name="error_plan_name">プラン名を200文字以内で入力します。</string>
+    <string name="error_plan_limit">プランの制限は 100 です。</string>
+    <string name="error_keep_plan">少なくとも 1 つの食事計画を立ててください。</string>
+    <string name="error_same_plan">同じプラン内で 2 食をお選びください。</string>
+    <string name="error_recipe_limit">無料のレシピブックには 25 のレシピが掲載されています。プレミアムはさらにスペースを追加します。</string>
+    <string name="error_empty_kitchen">輸入には空のキッチンが必要です。既存のデータを削除する前にエクスポートしてください。</string>
+    <string name="error_invalid_backup">このバックアップをインポートできませんでした。ファイル形式、サイズ、内容を確認してください。</string>
+    <string name="error_import_text">レシピのテキストとセクションの見出しを確認してください。使用文字数は 100,000 文字以内にしてください。</string>
+    <string name="error_import_website">このページをインポートできませんでした。パブリック HTTPS リンクと接続を確認するか、許可を得てテキスト インポートを使用します。</string>
+    <string name="error_invalid_date">有効な日付を YYYY-MM-DD 形式で入力します。</string>
+    <string name="category_meat">肉と魚</string>
+    <string name="category_dairy">乳製品と卵</string>
+    <string name="category_produce">果物と野菜</string>
+    <string name="category_cupboard">食器棚</string>
+    <string name="category_other">その他</string>
+    <string name="amount_unspecified">金額が指定されていません</string>
+    <string name="difficulty_easy">簡単</string>
+    <string name="difficulty_medium">中</string>
+    <string name="difficulty_hard">ハード</string>
+    <string name="method_heading">作り方</string>
+    <string name="unit_g">g</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_mg">mg</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_l">l</string>
+    <string name="unit_tsp">小さじ</string>
+    <string name="unit_tbsp">大さじ</string>
+    <string name="unit_oz">オンス</string>
+    <string name="unit_lb">ポンド</string>
+    <string name="premium_available">レシピブックを収納できるスペースが増えました。以下のオファーを選択してください。 Amazon では、お客様が確認する前に最終価格を表示します。</string>
+    <string name="premium_features_heading">プレミアム機能</string>
+    <string name="premium_purchase_terms">生涯は、サブスクリプションなしで 1 回の購入です。 Amazon を通じてキャンセルしない限り、月次および年次のサブスクリプションは自動的に更新されます。同じ Amazon アカウントを使用して購入を復元します。</string>
+    <string name="recipe_copy_title">%1$s (コピー)</string>
+    <string name="language_title">アプリの言語</string>
+    <string name="language_system">デバイス言語を使用する</string>
+    <string name="language_help">アプリの言語を選択するか、デバイスに従ってください。テキストのサイズはデバイスの設定に従います。保存したレシピは変更されません。</string>
+<plurals name="recipe_count">
+        <item quantity="other">レシピ%d件</item>
+    </plurals>
+
+
+
+
+
+
+</resources>

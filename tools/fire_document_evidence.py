@@ -23,11 +23,15 @@ def verify(report):
     if report.get('backupCoverage') != dict(recipes=4, meals=5, plans=2, bundledDemoPhotosOnly=True,
                                            timersAndPreferencesExcluded=True):
         return False
+    if (report.get('roundTripVerification') != 'All exported SQLite tables and fields, insertion-order independent' or
+            report.get('roundTripTables') != ['recipes', 'meals', 'pantry', 'shopping', 'templates', 'plans']):
+        return False
     try:
         if not all(report.get(k) == digest(ROOT / p) for k, p in (
             ('apkSha256', 'app/build/outputs/apk/qa/app-qa.apk'),
             ('instrumentationApkSha256', 'app/build/outputs/apk/androidTest/qa/app-qa-androidTest.apk'),
             ('controllerSha256', 'tools/run_fire_document_checks.py'),
+            ('backupStateHelperSha256', 'tools/document_backup_state.py'),
             ('helperSha256', 'tools/run_fire_offline_checks.py'),
             ('seedTraceSha256', 'artifacts/fire-document-seed.txt'),
             ('ocrHelperSha256', 'tools/ocr_local_image.ps1'))):

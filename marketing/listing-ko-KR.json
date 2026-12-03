@@ -1,0 +1,51 @@
+{
+  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "locale": "ko-KR",
+  "title": "DishNest - 레시피북·식단·장보기",
+  "short_description": "레시피를 저장하고 일주일 식단과 장보기 목록을 정리하세요. 식료품 재고를 관리하고 저장한 레시피를 인터넷 없이 읽을 수 있습니다.",
+  "full_description": "레시피와 사진, 메모를 한곳에 모으세요. DishNest는 식단, 장보기 목록, 식료품 재고를 함께 관리하는 주방 앱입니다. 주방 데이터는 기기에 저장됩니다.\n\n나만의 레시피북\n레시피와 사진, 메모를 한곳에 모으세요.\n\n일주일 식단을 한눈에\n인원에 맞춰 분량을 조절하고 식단을 정리하세요.\n\n식단에서 장보기 목록으로\n재료를 합산하고 보유한 양을 차감합니다.\n\n한 단계씩 따라 요리하기\n터치 조작, 음성 읽기, 여러 타이머를 지원합니다.\n\n가져오기 전에 확인\n가져오기는 Premium 기능입니다. 사진의 글자 인식은 영어만 지원합니다.\n\n식료품 재고 관리\n수량과 확인 날짜를 기록하고 알림은 선택해서 설정하세요.\n\n저장한 레시피를 오프라인으로\n저장한 레시피는 인터넷 없이도 읽을 수 있습니다.\n\n매일의 식사를 더 간편하게\n식단 템플릿과 추가 식단표는 Premium이 필요합니다.\n\n등록, 광고 또는 분석 전송이 없습니다. 레시피와 주방 데이터는 이 기기에 유지됩니다. 영어 사진 인식이 기기에서 실행됩니다. 웹사이트 가져오기는 요청한 사이트에 접속하여 리디렉션됩니다. 음성은 푸시 투 토크입니다. 음성 제공업체는 온라인으로 오디오를 처리할 수 있습니다. DishNest은 원시 오디오를 저장하지 않습니다. 구성된 경우 결제는 Amazon 사용자 및 영수증 식별자를 확인 서비스 및 Amazon으로 보냅니다. 서명된 영수증은 복원 및 오프라인 액세스를 위해 비공개로 저장됩니다. 클라우드 백업이 연결되지 않았습니다.\n\n무료 버전에는 최대 25개 레시피와 식단표 하나가 포함됩니다. Premium은 더 많은 레시피, 가져오기, 템플릿, 추가 식단표, 여러 식단의 통합 장보기 목록을 제공합니다. 평생 이용 일회성 구매 또는 월간·연간 구독 중 선택하세요. 구매 전 Amazon의 가격과 조건을 확인하세요.\n\n구독은 Amazon 구독 설정에서 취소할 때까지 Amazon을 통해 갱신됩니다. Amazon은 귀하가 확인하기 전에 해당 가격, 청구 기간 및 제안을 표시합니다. 평생 구매는 단일 결제입니다. DishNest에서는 어떠한 평가판도 약속하지 않습니다.",
+  "feature_bullets": [
+    "나만의 레시피북: 레시피와 사진, 메모를 한곳에 모으세요.",
+    "일주일 식단을 한눈에: 인원에 맞춰 분량을 조절하고 식단을 정리하세요.",
+    "식단에서 장보기 목록으로: 재료를 합산하고 보유한 양을 차감합니다.",
+    "식료품 재고 관리: 수량과 확인 날짜를 기록하고 알림은 선택해서 설정하세요.",
+    "한 단계씩 따라 요리하기: 터치 조작, 음성 읽기, 여러 타이머를 지원합니다."
+  ],
+  "keywords": [
+    "레시피북",
+    "식단표",
+    "장보기 목록",
+    "식료품 관리",
+    "요리",
+    "주방 타이머",
+    "레시피 저장",
+    "오프라인 레시피"
+  ],
+  "release_notes": "시스템 다크 모드, 추가 언어, 큰 글자에서의 요리 조작을 개선했습니다. 음성 인식을 사용할 수 없을 때 터치 대안을 명확히 안내합니다.",
+  "support_contact": "https://github.com/lanray07/DishNest/issues",
+  "support_email": "banksmi@mail.com",
+  "privacy_policy_url": "https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt",
+  "website_url": "https://github.com/lanray07/DishNest",
+  "amazon_listing_url": null,
+  "updated_at": "2026-12-03",
+  "draft_notes": {
+    "publication_permitted": false,
+    "console_entered": false,
+    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "required_publisher_inputs": [
+      "Native language and legal/privacy approval",
+      "Verified data-preserving exact production APK hardware tests and signing-key recovery",
+      "Remaining real Amazon purchase lifecycle evidence",
+      "Final live store forms, terms and publisher export certification"
+    ],
+    "native_language_approved": false,
+    "localized_artwork_approved": false,
+    "console_verified_after_reload": false,
+    "localized_artwork_prepared": true,
+    "localized_artwork_console_entered": false,
+    "previous_console_entry_retained": false,
+    "store_locale_availability_verified": false,
+    "keyword_basis": "Intent-based copy; search volume and ranking are not verified",
+    "previous_artwork_console_entry_retained": false
+  }
+}

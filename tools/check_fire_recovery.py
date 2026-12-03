@@ -16,10 +16,15 @@ import re
 import subprocess
 import tarfile
 import uuid
+from fire_data_guard import persistent_paths
 
 ROOT = Path(__file__).resolve().parents[1]
 SDK = Path(os.environ['LOCALAPPDATA']) / 'Android/Sdk'
 PRIVATE = Path(os.environ['LOCALAPPDATA']) / 'DishNest/publisher-private/fire-recovery'
+if not PRIVATE.exists():
+    redirected = Path(os.environ['LOCALAPPDATA']) / 'Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Local/DishNest/publisher-private/fire-recovery'
+    if redirected.exists():
+        PRIVATE = redirected
 QA = 'com.dishnest.app.qa'
 ORIGINAL = 'com.dishnest.app'
 LIMIT = 128 * 1024 * 1024
@@ -57,7 +62,7 @@ def decrypt(data):
 def main():
     # The C: folder must have protected ACLs and only this user/SYSTEM access.
     audit = r'''$ErrorActionPreference='Stop';
-    $folder=Join-Path $env:LOCALAPPDATA 'DishNest\publisher-private\fire-recovery';
+    $folder=$env:DISHNEST_RECOVERY_FOLDER;
     $sidValue=[System.Security.Principal.WindowsIdentity]::GetCurrent().User.Value;
     $aclValue=Get-Acl -LiteralPath $folder;
     $rulesValue=$aclValue.GetAccessRules($true,$true,[System.Security.Principal.SecurityIdentifier]);
@@ -67,6 +72,7 @@ def main():
     # Windows PowerShell cannot load PowerShell Core's inherited security module.
     # Let it discover its own system modules; do not weaken or skip the ACL check.
     audit_env = {key: value for key, value in os.environ.items() if key.upper() != 'PSMODULEPATH'}
+    audit_env['DISHNEST_RECOVERY_FOLDER'] = str(PRIVATE)
     acl = json.loads(checked(['powershell.exe', '-NoProfile', '-Command', audit], env=audit_env))
     if not acl['protected'] or acl['unexpected'] or acl['denied']:
         raise ValueError('Protected recovery folder required')
@@ -102,7 +108,9 @@ def main():
         raise ValueError('Expected Fire tablet')
 
     def ordinary():
-        paths = run('exec-out', 'run-as', ORIGINAL, 'find', '.', '-type', 'f').decode().splitlines()
+        root = run('shell', 'run-as', ORIGINAL, 'pwd').decode()
+        listing = run('exec-out', 'run-as', ORIGINAL, 'find', '.', '-type', 'f').decode()
+        paths = persistent_paths(root, listing)
         return {path[2:]: run('exec-out', 'run-as', ORIGINAL, 'cat', path)
                 for path in sorted(paths) if path.startswith(('./databases/', './shared_prefs/', './files/', './no_backup/'))}
 

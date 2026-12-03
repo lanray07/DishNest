@@ -11,7 +11,8 @@ from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parents[1]
 LANGUAGES = {'en-rGB':'en', 'en-rUS':'en', 'es':'es', 'fr':'fr', 'de':'de', 'it':'it',
-             'pt-rBR':'pt', 'pt-rPT':'pt-PT', 'nl':'nl', 'pl':'pl', 'ar':'ar', 'hi':'hi'}
+             'pt-rBR':'pt', 'pt-rPT':'pt-PT', 'nl':'nl', 'pl':'pl', 'ar':'ar', 'hi':'hi',
+             'ja':'ja','ko':'ko','b+zh+Hans':'zh-CN','b+zh+Hant':'zh-TW','tr':'tr','in':'id','sv':'sv'}
 CACHE = ROOT/'localisation'/'draft-cache'
 
 def android(text):
@@ -27,12 +28,14 @@ def translate(language, text):
             with urllib.request.urlopen('https://translate.googleapis.com/translate_a/single?'+params, timeout=40) as response:
                 result = ''.join(segment[0] for segment in json.load(response)[0] if segment[0])
             file.write_text(json.dumps(result, ensure_ascii=False),encoding='utf-8')
+            time.sleep(0.75)
             return result
         except urllib.error.HTTPError as error:
-            if error.code != 429 or attempt == 3: raise
-            delay=max(60, min(180,int(error.headers.get('Retry-After','60'))))
-            print(f'{language}: provider throttled; waiting {delay}s',flush=True)
-            time.sleep(delay)
+            # Stop at provider throttling; never retry around a rate limit.
+            if error.code in (500,502,503,504) and attempt == 0:
+                time.sleep(2)
+                continue
+            raise
         except Exception:
             if attempt == 3: raise
             time.sleep(2 ** attempt)
@@ -86,8 +89,10 @@ def draft(qualifier, language, nodes):
       'es':['%d receta','%d recetas'], 'fr':['%d recette','%d recettes'], 'de':['%d Rezept','%d Rezepte'],
       'it':['%d ricetta','%d ricette'], 'pt-rBR':['%d receita','%d receitas'], 'pt-rPT':['%d receita','%d receitas'],
       'nl':['%d recept','%d recepten'], 'pl':['%d przepis','%d przepisy','%d przepisów','%d przepisu'],
-      'ar':['%d وصفة','%d وصفة','%d وصفتان','%d وصفات','%d وصفة','%d وصفة'], 'hi':['%d रेसिपी','%d रेसिपी']}
-    categories = ['zero','one','two','few','many','other'] if language=='ar' else ['one','few','many','other'] if language=='pl' else ['one','many','other'] if language in ['es','fr','it','pt','pt-PT'] else ['one','other']
+      'ar':['%d وصفة','%d وصفة','%d وصفتان','%d وصفات','%d وصفة','%d وصفة'], 'hi':['%d रेसिपी','%d रेसिपी'],
+      'ja':['レシピ%d件'],'ko':['레시피 %d개'],'b+zh+Hans':['%d 道食谱'],'b+zh+Hant':['%d 道食譜'],
+      'in':['%d resep'],'tr':['%d tarif','%d tarif'],'sv':['%d recept','%d recept']}
+    categories = ['other'] if language in ['ja','ko','zh-CN','zh-TW','id'] else ['zero','one','two','few','many','other'] if language=='ar' else ['one','few','many','other'] if language=='pl' else ['one','many','other'] if language in ['es','fr','it','pt','pt-PT'] else ['one','other']
     if categories==['one','many','other']:templates[qualifier]=[templates[qualifier][0],templates[qualifier][1],templates[qualifier][1]]
     out.append('    <plurals name="recipe_count">')
     out.extend(f'        <item quantity="{cat}">{android(value)}</item>' for cat,value in zip(categories,templates[qualifier]))
@@ -97,11 +102,11 @@ def draft(qualifier, language, nodes):
     return qualifier
 
 if __name__ == '__main__':
-    parser=argparse.ArgumentParser();parser.add_argument('--generate',action='store_true');args=parser.parse_args()
+    parser=argparse.ArgumentParser();parser.add_argument('--generate',action='store_true');parser.add_argument('--locale',action='append',choices=LANGUAGES);args=parser.parse_args()
     if not args.generate: parser.error('Network translation requires explicit --generate')
     CACHE.mkdir(parents=True,exist_ok=True)
     nodes=ET.parse(ROOT/'app/src/main/res/values/strings.xml').getroot().findall('string')
-    with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-        futures=[pool.submit(draft,q,l,nodes) for q,l in LANGUAGES.items()]
-        for f in concurrent.futures.as_completed(futures): print('Completed',f.result(),flush=True)
-    (ROOT/'localisation'/'DRAFT_PROVENANCE.json').write_text(json.dumps({'provider':'Google public translation endpoint','content':'App UI copy only; no recipe databases','method':'Automatic drafts plus existing authored navigation and plural resources','human_review':'pending','release_approved':False},indent=2),encoding='utf-8')
+    selected=args.locale or list(LANGUAGES)
+    for qualifier in selected:
+        print('Completed',draft(qualifier,LANGUAGES[qualifier],nodes),flush=True)
+    (ROOT/'localisation'/'DRAFT_PROVENANCE.json').write_text(json.dumps({'provider':'Google public translation endpoint','content':'App UI copy only; no recipe databases','generated_qualifiers':selected,'method':'Automatic drafts plus existing authored navigation and plural resources','human_review':'pending','release_approved':False},indent=2),encoding='utf-8')

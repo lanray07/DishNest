@@ -145,13 +145,13 @@ fun PlanScreen(
                         ) {
                             Text(
                                 date.format(DateTimeFormatter.ofPattern("EEE", uiResources.configuration.locales[0])),
-                                color = if (date == LocalDate.now()) Color.White else Sage,
+                                color = if (date == LocalDate.now()) MaterialTheme.colorScheme.onPrimary else Sage,
                                 style = MaterialTheme.typography.labelSmall,
                             )
                             Text(
                                 uiResources.number(date.dayOfMonth),
                                 style = MaterialTheme.typography.titleLarge,
-                                color = if (date == LocalDate.now()) Color.White else Ink,
+                                color = if (date == LocalDate.now()) MaterialTheme.colorScheme.onPrimary else Ink,
                             )
                         }
                     }
@@ -473,7 +473,7 @@ fun ShoppingScreen(s: KitchenState, vm: KitchenViewModel) {
             }
         }
         item {
-            Surface(color = Color(0xFFE9EDDF), shape = RoundedCornerShape(12.dp)) {
+            Surface(color = MaterialTheme.colorScheme.tertiaryContainer, shape = RoundedCornerShape(12.dp)) {
                 Row(Modifier.padding(16.dp), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     Icon(Icons.Outlined.CheckCircleOutline, null, tint = Sage)
                     Text(
@@ -682,7 +682,7 @@ fun PantryScreen(s: KitchenState, vm: KitchenViewModel, onRecipe: (Recipe) -> Un
                     OutlinedCard(
                         onClick = { onRecipe(match.recipe) },
                         modifier = Modifier.fillMaxWidth(),
-                        colors = CardDefaults.outlinedCardColors(containerColor = Color.White),
+                        colors = CardDefaults.outlinedCardColors(containerColor = MaterialTheme.colorScheme.surface),
                     ) {
                         Column(
                             Modifier.padding(20.dp),

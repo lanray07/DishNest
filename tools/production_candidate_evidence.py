@@ -173,6 +173,12 @@ def inspect(unsigned_only=False):
     metadata = subprocess.check_output([str(sdk / 'aapt.exe'), 'dump', 'badging', str(apk)], text=True, encoding='utf-8')
     if "name='com.dishnest.app'" not in metadata or 'application-debuggable' in metadata:
         raise ValueError('Wrong package or debuggable APK')
+    version = re.search(r"^package:.*versionCode='(\d+)'.*versionName='([^']+)'", metadata, re.MULTILINE)
+    source = (ROOT / 'app/build.gradle.kts').read_text(encoding='utf-8')
+    expected_version = re.search(r'versionCode\s*=\s*(\d+)', source)
+    expected_name = re.search(r'versionName\s*=\s*"([^"]+)"', source)
+    if not version or not expected_version or not expected_name or version.groups() != (expected_version[1], expected_name[1]):
+        raise ValueError('Packaged version does not match current release inputs')
     manifest = subprocess.check_output([str(sdk / 'aapt.exe'), 'dump', 'xmltree', str(apk), 'AndroidManifest.xml'], text=True, encoding='utf-8')
     for receiver in ['com.amazon.device.iap.ResponseReceiver', 'com.amazon.device.drm.ResponseReceiver']:
         if receiver not in manifest:
@@ -226,7 +232,8 @@ def inspect(unsigned_only=False):
                 expectedCertificateSha256=certificate, signed=not unsigned_only,
                 sourceSha256=input_hashes(), evidenceSha256={p.relative_to(ROOT).as_posix(): digest(p) for p in paths},
                 environment='production', billingEnabled=True, endpoint=profile['endpoint'], publicKey=profile['public_key'],
-                package='com.dishnest.app', debuggable=False, signatureVerified=not unsigned_only, payloadUnchanged=True,
+                  package='com.dishnest.app', versionCode=int(version[1]), versionName=version[2],
+                  debuggable=False, signatureVerified=not unsigned_only, payloadUnchanged=True,
                 zipAlignment16k=True, nativeLoadAlignment16k=True, nativeLibraries=len(libraries),
                 packagedAssetsVerified=True, amazonReceiversPresent=True, testBindingsAbsent=True,
                 packagedBillingConstantsVerified=True,

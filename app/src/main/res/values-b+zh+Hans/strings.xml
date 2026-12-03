@@ -1,0 +1,391 @@
+<resources>
+    <string name="nav_home">首页</string>
+    <string name="nav_recipes">食谱</string>
+    <string name="nav_plan">餐食计划</string>
+    <string name="nav_shop">购物清单</string>
+    <string name="nav_pantry">食材库</string>
+    <string name="nav_settings">设置</string>
+    <string name="greeting">一点计划。更多的快乐。</string>
+    <string name="save">保存</string>
+    <string name="cancel">取消</string>
+    <string name="delete">删除</string>
+    <string name="add_recipe">添加食谱</string>
+    <string name="search">搜索你的食谱</string>
+    <string name="cook">开始做饭</string>
+    <string name="next">下一步</string>
+    <string name="previous">上一步</string>
+    <string name="empty_recipes">您的下一个最爱从这里开始。</string>
+    <string name="empty_hint">保存食谱并享受宾至如归的感觉。</string>
+    <string name="premium">DishNest Premium</string>
+    <string name="ui_a_calmer_week_188aa5" formatted="false">平静的一周</string>
+    <string name="ui_a_clean_slate_cc5380" formatted="false">干净的石板</string>
+    <string name="ui_a_fresh_page_in_your_recipe_book_91f362" formatted="false">你的食谱书中的新一页</string>
+    <string name="ui_a_good_shop_starts_with_a_plan_dfb246" formatted="false">一家好店从计划开始</string>
+    <string name="ui_a_little_description_e30ea8" formatted="false">一些描述</string>
+    <string name="ui_a_little_extra_for_your_kitchen_57e0a8" formatted="false">为您的厨房提供一点额外的东西。</string>
+    <string name="ui_a_little_extra_room_for_the_way__59991a" formatted="false">一点额外的空间\n为了你的烹饪方式。</string>
+    <string name="ui_a_little_inspiration_4c35e1" formatted="false">一点灵感</string>
+    <string name="ui_a_little_less_waste_b8146c" formatted="false">减少一点浪费</string>
+    <string name="ui_a_little_pantry_check_goes_a_lon_d0a60c" formatted="false">一点点食品储藏室检查会有很大帮助。</string>
+    <string name="ui_active_timers_will_continue_you__ab36a2" formatted="false">活动计时器将继续。您可以返回烹饪模式来管理它们。</string>
+    <string name="ui_add_a_meal_fe642f" formatted="false">加餐</string>
+    <string name="ui_add_item_d1a0b3" formatted="false">添加项目</string>
+    <string name="ui_add_recipe_8d014e" formatted="false">添加食谱</string>
+    <string name="ui_add_timer_5a6dfa" formatted="false">添加计时器</string>
+    <string name="ui_all_done_in_the_kitchen_a5b557" formatted="false">都是在厨房里完成的吗？</string>
+    <string name="ui_always_check_quantities_serving__0d0645" formatted="false">务必对照原件检查数量、份量、时间和说明。</string>
+    <string name="ui_back_to_kitchen_901962" formatted="false">回到厨房</string>
+    <string name="ui_background_alerts_may_be_delayed_84d690" formatted="false">后台警报可能会因设备电源设置而延迟。</string>
+    <string name="ui_cancel_19766e" formatted="false">取消</string>
+    <string name="ui_check_date_yyyy_mm_dd_optional_ebbc43" formatted="false">检查日期·YYYY-MM-DD（可选）</string>
+    <string name="ui_check_recipe_suitability_and_all_e97821" formatted="false">烹饪前请自行检查食谱的适用性和过敏原。</string>
+    <string name="ui_choose_photo_9c5bb7" formatted="false">选择照片</string>
+    <string name="ui_clear_this_week_0389b3" formatted="false">本周清楚吗？</string>
+    <string name="ui_clear_week_32148a" formatted="false">晴周</string>
+    <string name="ui_collected_with_love_4b0a34" formatted="false">用爱收集</string>
+    <string name="ui_collection_7b7907" formatted="false">收藏</string>
+    <string name="ui_cook_minutes_8b80a8" formatted="false">烹饪分钟</string>
+    <string name="ui_copy_previous_week_d774bf" formatted="false">复制上周</string>
+    <string name="ui_correct_recognised_text_add_ingr_2bc536" formatted="false">正确识别文本·添加成分和方法标题</string>
+    <string name="ui_cuisine_6814ff" formatted="false">美食</string>
+    <string name="ui_cuisine_leave_blank_for_any_1adbae" formatted="false">美食·任何留空</string>
+    <string name="ui_dates_are_reminders_to_check_you_fdb98c" formatted="false">日期提醒您检查食品及其包装；它们不是安全的保证。</string>
+    <string name="ui_delete_all_kitchen_data_013193" formatted="false">删除所有厨房数据</string>
+    <string name="ui_delete_all_kitchen_data_3aa3db" formatted="false">删除所有厨房数据？</string>
+    <string name="ui_delete_e2d0a5" formatted="false">删除</string>
+    <string name="ui_delete_this_recipe_4a5731" formatted="false">删除这个菜谱？</string>
+    <string name="ui_demo_kitchen_e41a43" formatted="false">演示厨房</string>
+    <string name="ui_demo_recipes_are_original_exampl_069377" formatted="false">演示食谱是原始示例。仅当您在空厨房中选择时才会添加演示数据。</string>
+    <string name="ui_dietary_tags_comma_separated_7222ad" formatted="false">饮食标签·逗号分隔</string>
+    <string name="ui_difficulty_be4413" formatted="false">难度</string>
+    <string name="ui_dishnest_0_1_0_development_previ_c14494" formatted="false">DishNest 0.1.0 · 开发预览\\\\\\\\n保存食谱。计划膳食。免提做饭。</string>
+    <string name="ui_dishnest_80ec64" formatted="false">DishNest</string>
+    <string name="ui_explore_a_demo_kitchen_6bdc4e" formatted="false">探索演示厨房</string>
+    <string name="ui_explore_dishnest_b5a56c" formatted="false">探索 DishNest</string>
+    <string name="ui_explore_dishnest_premium_5a187f" formatted="false">探索 DishNest Premium</string>
+    <string name="ui_explore_premium_7a1440" formatted="false">探索高级版 →</string>
+    <string name="ui_export_json_backup_0db468" formatted="false">导出 JSON 备份</string>
+    <string name="ui_export_recipe_book_as_text_f6ad1f" formatted="false">将食谱导出为文本</string>
+    <string name="ui_export_text_e4c312" formatted="false">导出文本</string>
+    <string name="ui_finish_cooking_073c7a" formatted="false">完成烹饪</string>
+    <string name="ui_from_this_week_s_plan_d1be4f" formatted="false">来自本周的计划</string>
+    <string name="ui_generated_quantities_reflect_pla_61a80d" formatted="false">生成的数量反映了计划的份量并扣除了兼容的食品储藏室数量。重建保留手动项目。</string>
+    <string name="ui_give_it_a_little_time_adfe27" formatted="false">给它一点时间</string>
+    <string name="ui_good_food_less_waste_4eb429" formatted="false">优质食物，减少浪费</string>
+    <string name="ui_good_recipes_deserve_a_place_to__f1bd5e" formatted="false">好的食谱值得拥有一席之地。</string>
+    <string name="ui_import_2cff9b" formatted="false">导入</string>
+    <string name="ui_import_json_backup_fe0cd1" formatted="false">导入 JSON 备份</string>
+    <string name="ui_import_this_backup_ecd47c" formatted="false">导入此备份吗？</string>
+    <string name="ui_import_validates_the_entire_back_86e01c" formatted="false">导入会在写入之前验证整个备份，并且需要一个空厨房。</string>
+    <string name="ui_ingredients_87675d" formatted="false">食材</string>
+    <string name="ui_ingredients_one_per_line_e_g_200_d4d092" formatted="false">食材 · 每行一项（例如：200 g 面粉）</string>
+    <string name="ui_item_name_70d5f4" formatted="false">项目名称</string>
+    <string name="ui_keep_a_copy_e53d3b" formatted="false">保留一份副本</string>
+    <string name="ui_keep_aggregate_usage_counts_on_t_a9093e" formatted="false">保留此设备上的累计使用次数</string>
+    <string name="ui_keep_cooking_d9de3b" formatted="false">继续做饭</string>
+    <string name="ui_keep_my_kitchen_79ce76" formatted="false">保留我的厨房</string>
+    <string name="ui_keep_track_of_what_you_already_h_9f24a1" formatted="false">跟踪您已有的内容。</string>
+    <string name="ui_language_accessibility_24f044" formatted="false">语言和辅助功能</string>
+    <string name="ui_let_s_make_something_good_8f500e" formatted="false">让我们做点好事</string>
+    <string name="ui_load_demo_kitchen_df8474" formatted="false">加载演示厨房</string>
+    <string name="ui_made_again_loved_again_f1ebfd" formatted="false">再次制作。又爱了。</string>
+    <string name="ui_made_for_the_joy_of_cooking_c83bee" formatted="false">为烹饪的乐趣而生。</string>
+    <string name="ui_make_it_yours_34ca8a" formatted="false">让它成为你的</string>
+    <string name="ui_make_room_for_good_food_e392e4" formatted="false">为美食腾出空间</string>
+    <string name="ui_make_shopping_list_ad0a17" formatted="false">制定购物清单</string>
+    <string name="ui_make_yourself_at_home_a0548a" formatted="false">让自己像在家一样</string>
+    <string name="ui_maximum_total_minutes_4e76ea" formatted="false">最大总分钟数</string>
+    <string name="ui_method_one_step_per_line_322349" formatted="false">做法 · 每行一个步骤</string>
+    <string name="ui_minutes_1_1440_5357e2" formatted="false">分钟 (1–1440)</string>
+    <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">没有注册、广告或分析传输。食谱和厨房数据保留在此设备上。设备上运行英文照片识别。网站导入联系所请求的网站并重定向。语音为一键通；您的语音提供商可能会在线处理音频。 DishNest 不存储原始音频。配置后，账单会将亚马逊用户和收据标识符发送到验证服务和亚马逊；签名的收据将被私下存储以供恢复和离线访问。云备份未连接。</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">订阅可通过亚马逊续订，直至在您的亚马逊订阅设置中取消。在您确认之前，亚马逊会显示适用的价格、计费周期和任何报价。终身购买是一次付款。 DishNest 不承诺试用。</string>
+    <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">厨房笔记</string>
+    <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">默认关闭。计数不包含食谱内容、音频、名称或标识符。没有任何内容被传送。关闭会删除这些计数器。禁用计费时，购买和试用转化计数处于非活动状态。</string>
+    <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">一张清单，一家打火机店</string>
+    <string name="ui_optional_usage_counts_ea8511" formatted="false">可选使用计数</string>
+    <string name="ui_permanently_delete_9003e1" formatted="false">永久删除</string>
+    <string name="ui_permanently_remove_all_local_rec_62eb3a" formatted="false">永久删除所有本地食谱、计划、食品储藏室物品、购物物品、模板、计时器和附加照片。首先导出您想要保留的任何内容。</string>
+    <string name="ui_personal_notes_210f34" formatted="false">个人笔记</string>
+    <string name="ui_plan_for_me_c13f33" formatted="false">为我计划</string>
+    <string name="ui_plan_seven_dinners_a453e5" formatted="false">计划七顿晚餐</string>
+    <string name="ui_planned_premium_features_821e28" formatted="false">高级功能</string>
+    <string name="ui_premium_is_being_prepared_this_d_c133a3" formatted="false">无限食谱、食谱导入和可重复使用的膳食计划模板。</string>
+    <string name="ui_prep_minutes_87773e" formatted="false">准备分钟</string>
+    <string name="ui_privacy_permissions_77c242" formatted="false">隐私和权限</string>
+    <string name="ui_quantity_blank_if_unknown_1d8e1a" formatted="false">数量 · 如果未知则空白</string>
+    <string name="ui_read_a_recipe_photo_on_your_devi_ea83af" formatted="false">在您的设备上阅读食谱照片。捆绑的英文OCR模型可离线工作；准确性取决于照片。您的图片未上传。</string>
+    <string name="ui_read_step_e03fc7" formatted="false">读取步骤</string>
+    <string name="ui_recipe_name_c343c4" formatted="false">食谱名称</string>
+    <string name="ui_required_dietary_tag_exact_saved_84dad6" formatted="false">必需的饮食标签 · 准确保存的标签</string>
+    <string name="ui_restore_amazon_purchases_3b7842" formatted="false">恢复亚马逊购买</string>
+    <string name="ui_review_every_ingredient_and_step_5bcc99" formatted="false">保存前检查每个成分和步骤。必须输入缺少的份量和时间；仅在适当时使用 0 分钟。</string>
+    <string name="ui_review_structured_recipe_4cf14b" formatted="false">回顾结构化配方</string>
+    <string name="ui_room_for_more_627976" formatted="false">还有更多空间</string>
+    <string name="ui_save_1509f5" formatted="false">保存</string>
+    <string name="ui_save_recipe_5622a7" formatted="false">保存食谱</string>
+    <string name="ui_save_template_47f72a" formatted="false">保存模板</string>
+    <string name="ui_save_this_week_s_rhythm_229a2e" formatted="false">保存本周的节奏</string>
+    <string name="ui_servings_32939b" formatted="false">份量</string>
+    <string name="ui_seven_dinners_from_your_saved_re_db57ba" formatted="false">从你保存的食谱中选择七份晚餐，首先是食品储藏室的火柴。这完全在您的设备上运行。</string>
+    <string name="ui_share_list_33f118" formatted="false">分享列表</string>
+    <string name="ui_source_url_1adf66" formatted="false">来源网址</string>
+    <string name="ui_speech_recognition_and_language__01e307" formatted="false">语音识别和语言支持因设备而异。所有烹饪步骤和计时器均通过触摸操作。</string>
+    <string name="ui_start_timer_4fcf31" formatted="false">启动计时器</string>
+    <string name="ui_tap_to_speak_8e8fa9" formatted="false">点击说话</string>
+    <string name="ui_template_name_7b905e" formatted="false">模板名称</string>
+    <string name="ui_the_app_follows_your_device_s_la_2ed1cc" formatted="false">该应用程序遵循您的设备语言、文本大小和布局方向。界面翻译是等待母语人士审核的草稿。烹饪模式使用大文本并保持屏幕唤醒。</string>
+    <string name="ui_the_backup_will_be_validated_and_1a7df3" formatted="false">备份将被验证并添加到空厨房。现有数据不会被覆盖。</string>
+    <string name="ui_this_also_removes_it_from_planne_c25d45" formatted="false">这也将其从计划膳食中删除。如果要保留，请先导出副本。</string>
+    <string name="ui_this_cannot_be_undone_export_a_b_dfe37b" formatted="false">此操作无法撤消。在继续之前导出备份。</string>
+    <string name="ui_timer_label_6a43fd" formatted="false">定时器标签</string>
+    <string name="ui_today_2b065c" formatted="false">今天</string>
+    <string name="ui_under_30_min_c9922c" formatted="false">30 分钟以下</string>
+    <string name="ui_unit_g_kg_ml_l_tsp_tbsp_6e0535" formatted="false">单位·克、公斤、毫升、升、茶匙、汤匙……</string>
+    <string name="ui_unlimited_recipes_meal_plan_temp_05c133" formatted="false">已验证的访问最多可缓存 24 小时，以任何已知的订阅到期时间为限。如果验证过期，请重新连接并恢复。保存的食谱仍然可用。</string>
+    <string name="ui_use_camera_25987b" formatted="false">使用相机</string>
+    <string name="ui_use_what_you_have_37fd8b" formatted="false">使用你拥有的</string>
+    <string name="ui_validate_and_import_c02c3a" formatted="false">验证并导入</string>
+    <string name="ui_view_original_source_4dd847" formatted="false">查看原始来源</string>
+    <string name="ui_what_s_in_your_kitchen_577097" formatted="false">你的厨房里有什么？</string>
+    <string name="ui_your_everyday_kitchen_f3db1b" formatted="false">您的日常厨房</string>
+    <string name="ui_your_kitchen_beautifully_togethe_45a076" formatted="false">你的厨房，完美地组合在一起。</string>
+    <string name="ui_your_recipe_book_e5e04f" formatted="false">你的食谱书</string>
+    <string name="ui_your_recipes_and_saved_templates_56c9f9" formatted="false">您的食谱和保存的模板将仍然可用。</string>
+    <string name="ui_your_recipes_plans_pantry_and_sh_135c7c" formatted="false">您的食谱、计划、食品储藏室和购物清单都在此设备上。 JSON 备份不包括附加的照片和计时器。将导出存储在私有的地方。</string>
+    <string name="billing_not_configured">购买需要配置亚马逊目录和验证服务。本次构建不收取任何费用。</string>
+    <string name="billing_ready">亚马逊账户准备就绪。价格由亚马逊提供。</string>
+    <string name="billing_retry">无法到达商店。请再试一次。</string>
+    <string name="billing_account_unavailable">亚马逊购买不可用。在受支持的 Fire 设备上登录 Amazon，然后重试。</string>
+    <string name="billing_already_owned">已购买。检查您的购买情况。</string>
+    <string name="billing_pending">正在等待亚马逊购买批准。高级版将在批准并验证后解锁。</string>
+    <string name="billing_unavailable_product">该产品在您的亚马逊市场上不可用。</string>
+    <string name="billing_purchase_failed">购买未完成。您可以重试或恢复购买。</string>
+    <string name="billing_verification_retry">验证无法完成。任何现有的已验证访问权限都会保留，直到其验证过期。恢复重试。</string>
+    <string name="billing_active">DishNest Premium 已激活。</string>
+    <string name="billing_no_purchases">未找到此亚马逊帐户的有效高级购买。</string>
+    <string name="premium_required">此功能需要 DishNest Premium。打开“设置”以查看可用计划。</string>
+    <string name="premium_features">无限食谱、食谱导入和可重复使用的膳食计划模板。</string>
+    <string name="premium_terms">订阅可通过亚马逊续订，直至在您的亚马逊订阅设置中取消。在您确认之前，亚马逊会显示适用的价格、计费周期和任何报价。终身购买是一次付款。 DishNest 不承诺试用。</string>
+    <string name="premium_cache">已验证的访问最多可缓存 24 小时，以任何已知的订阅到期时间为限。如果验证过期，请重新连接并恢复。保存的食谱仍然可用。</string>
+    <string name="edition_free">免费版·25个配方限制</string>
+    <string name="edition_premium">高级版</string>
+    <string name="copy_0070948938" formatted="false">尝试下一步，重复该步骤，显示成分，或设置十分钟的计时器。</string>
+    <string name="copy_024950cf2c" formatted="false">导入配方</string>
+    <string name="copy_02a9db66ee" formatted="false">重复配方</string>
+    <string name="copy_03ba74aae3" formatted="false">回顾食谱</string>
+    <string name="copy_04bf79e202" formatted="false">删除食谱</string>
+    <string name="copy_073c7a8f10" formatted="false">完成烹饪</string>
+    <string name="copy_206e1064b7" formatted="false">在此配方中添加说明。</string>
+    <string name="copy_2198638b49" formatted="false">计划几顿饭，然后将食材放在一起。</string>
+    <string name="copy_21fbde19cf" formatted="false">下周</string>
+    <string name="copy_241171761e" formatted="false">好的食物值得保留。</string>
+    <string name="copy_24486a0cb6" formatted="false">无说明</string>
+    <string name="copy_27809578e7" formatted="false">粘贴配方文本</string>
+    <string name="copy_298a9207a7" formatted="false">下一步</string>
+    <string name="copy_2db80e2a1d" formatted="false">输入一个非负数。</string>
+    <string name="copy_2f4ddffe07" formatted="false">计时器已暂停</string>
+    <string name="copy_318c1da8d9" formatted="false">上一步</string>
+    <string name="copy_357d388fdf" formatted="false">取消计时器</string>
+    <string name="copy_3621a99bef" formatted="false">切换收藏夹</string>
+    <string name="copy_3927421bab" formatted="false">改变膳食或份量</string>
+    <string name="copy_4304f7be23" formatted="false">保存的食谱</string>
+    <string name="copy_477ef9ae15" formatted="false">你的一周，经过深思熟虑的计划</string>
+    <string name="copy_47b0904ec9" formatted="false">网站链接</string>
+    <string name="copy_481682c207" formatted="false">编辑食谱</string>
+    <string name="copy_48432b3843" formatted="false">添加食品储藏室物品</string>
+    <string name="copy_49b8bc2c67" formatted="false">添加菜谱照片</string>
+    <string name="copy_4d68fe9e8f" formatted="false">没有可用的相机应用程序。请选择一个图像。</string>
+    <string name="copy_553628331c" formatted="false">你的厨房，你做主</string>
+    <string name="copy_55e1a0c898" formatted="false">暂停或恢复计时器</string>
+    <string name="copy_579e329ab4" formatted="false">确认份量从 1 到 100。</string>
+    <string name="copy_591303470a" formatted="false">添加您所拥有的东西，让您的下一家商店变得更加智能。</string>
+    <string name="copy_5ce282fca6" formatted="false">家庭最爱</string>
+    <string name="copy_5d4570598c" formatted="false">分享食谱</string>
+    <string name="copy_5ecc81d67a" formatted="false">无法写入导出</string>
+    <string name="copy_640c34133b" formatted="false">周末晚餐</string>
+    <string name="copy_66bf733db7" formatted="false">麦克风权限被拒绝。所有触摸控制仍然可用。</string>
+    <string name="copy_672e21cbc1" formatted="false">无法写入备份</string>
+    <string name="copy_68669895ac" formatted="false">输入项目名称。</string>
+    <string name="copy_6a38c0b66f" formatted="false">购物清单已导出</string>
+    <string name="copy_6be2cd1944" formatted="false">所示成分</string>
+    <string name="copy_74a883a037" formatted="false">设置</string>
+    <string name="copy_76c65b7344" formatted="false">无法导入配方</string>
+    <string name="copy_793b69cce2" formatted="false">本周膳食</string>
+    <string name="copy_7d9eb7acb1" formatted="false">关闭</string>
+    <string name="copy_7ec446a336" formatted="false">知道你拥有什么。做一些可爱的事情。</string>
+    <string name="copy_86b1fdfa00" formatted="false">删除食品储藏室物品</string>
+    <string name="copy_89ca7aafe1" formatted="false">找到所有成分名称。烹饪前检查数量。</string>
+    <string name="copy_89ea751a62" formatted="false">食谱书已导出</string>
+    <string name="copy_8b566d5081" formatted="false">欢迎来到你的厨房</string>
+    <string name="copy_8d014e1c45" formatted="false">添加食谱</string>
+    <string name="copy_9328724b4c" formatted="false">粘贴文本</string>
+    <string name="copy_93aa52c0ba" formatted="false">去除膳食</string>
+    <string name="copy_97a804fd48" formatted="false">购物项目</string>
+    <string name="copy_9be45213e6" formatted="false">没有活动计时器</string>
+    <string name="copy_9d3b335d3c" formatted="false">阅读食谱...</string>
+    <string name="copy_9ee92f81e3" formatted="false">领取</string>
+    <string name="copy_9f375d0d3d" formatted="false">DishNest 购物清单</string>
+    <string name="copy_9f472a48e0" formatted="false">包括标题、成分标题和方法或说明标题。任何缺失的东西都不会被发明出来。</string>
+    <string name="copy_9f6ac50566" formatted="false">适合您的一周</string>
+    <string name="copy_a0910e26a9" formatted="false">从您有权保存的公共 HTTPS 页面导入食谱 JSON-LD。不会绕过受限页面。</string>
+    <string name="copy_a25d1bda32" formatted="false">DishNest Premium</string>
+    <string name="copy_a6ebea75ab" formatted="false">OCR 无法初始化。</string>
+    <string name="copy_a985a43f15" formatted="false">备份已导出（不包括照片）</string>
+    <string name="copy_ab00db4db2" formatted="false">添加菜谱名称、成分和方法。</string>
+    <string name="copy_ab524fd1c2" formatted="false">把菜谱带回家</string>
+    <string name="copy_adda900c1c" formatted="false">保存您的第一个食谱</string>
+    <string name="copy_b0059bc190" formatted="false">添加食谱或尝试其他搜索。</string>
+    <string name="copy_b5b34f89ff" formatted="false">食品储藏室物品</string>
+    <string name="copy_c0f8bbcd41" formatted="false">上周</string>
+    <string name="copy_c7bb32b3d5" formatted="false">所有食谱</string>
+    <string name="copy_ca07f55dcb" formatted="false">输入 0 到 10080 之间的准备和烹饪分钟数。</string>
+    <string name="copy_ca2fa599a0" formatted="false">你的储藏室里有好东西</string>
+    <string name="copy_cdc99bac2c" formatted="false">未找到可读文本。尝试拍摄更明亮、更清晰的照片。</string>
+    <string name="copy_cf31825cce" formatted="false">无法打开备份</string>
+    <string name="copy_d11fcfd774" formatted="false">未找到成分。点击成分以查看列表。</string>
+    <string name="copy_d84eebada9" formatted="false">照片</string>
+    <string name="copy_d944203610" formatted="false">添加一个项目</string>
+    <string name="copy_d97d51d370" formatted="false">收藏夹</string>
+    <string name="copy_e2a2406740" formatted="false">你需要的一切</string>
+    <string name="copy_e39b24993c" formatted="false">最爱</string>
+    <string name="copy_e400521d2f" formatted="false">切换语音指导</string>
+    <string name="copy_e5e04f3aa7" formatted="false">你的食谱书</string>
+    <string name="copy_e5fc1da796" formatted="false">编辑食品储藏室项目</string>
+    <string name="copy_eacb35734f" formatted="false">设计上是私有的。你的要保留。</string>
+    <string name="copy_f03f0e4ef3" formatted="false">少一点“晚餐吃什么？”</string>
+    <string name="copy_f15ef2ba77" formatted="false">通知已关闭。保持烹饪模式打开以查看计时器。</string>
+    <string name="copy_f46668cb02" formatted="false">更改食谱照片</string>
+    <string name="copy_f60047d5c0" formatted="false">无法读取图像</string>
+    <string name="copy_ff59fa9de2" formatted="false">DishNest 标志</string>
+    <string name="third_party_notices">第三方通知</string>
+    <string name="billing_monthly">每月订阅</string>
+    <string name="billing_annual">年度订阅</string>
+    <string name="billing_one_time">一次性购买</string>
+    <string name="meals_swapped">餐食交换</string>
+    <string name="swap_meals">交换两餐</string>
+    <string name="swap_pick">选择两顿计划膳食</string>
+    <string name="source_https_required">源 URL 必须以 https:// 开头。</string>
+    <string name="backup_imported">备份已导入</string>
+    <string name="export_photo_backup">导出带照片的备份 (ZIP)</string>
+    <string name="import_photo_backup">导入带照片的备份 (ZIP)</string>
+    <string name="photo_backup_limits">ZIP 包括食谱照片，最大 64 MB。进口需要一个空厨房。计时器和购买记录不包括在内。</string>
+    <string name="duration_minutes">%1$d 分钟</string>
+    <string name="servings_value">份量：%1$d</string>
+    <string name="prep_value">准备：%1$s</string>
+    <string name="cook_value">库克：%1$s</string>
+    <string name="step_position">%2$d 的步骤 %1$d</string>
+    <string name="use_template">使用 %1$s</string>
+    <string name="check_date_value">检查日期：%1$s</string>
+    <string name="past_date_value">通过日期：%1$s</string>
+    <string name="pantry_match">食品储藏室中的成分名称：%1$d / %2$d</string>
+    <string name="hero_planned">今天的菜单上</string>
+    <string name="hero_saved">来自你的食谱书</string>
+    <string name="hero_inspiration">一顿美餐始于一点灵感。</string>
+    <string name="slot_breakfast">早餐</string>
+    <string name="slot_lunch">午餐</string>
+    <string name="slot_dinner">晚餐</string>
+    <string name="slot_snacks">零食</string>
+    <string name="decrease_value">减少 %1$s</string>
+    <string name="increase_value">增加 %1$s</string>
+    <string name="people_label">人</string>
+    <string name="paused_label">已暂停</string>
+    <string name="timer_ready">您的烹饪计时器已准备就绪。</string>
+    <string name="timer_channel">烹饪定时器</string>
+    <string name="timer_set">计时器设置：%1$s</string>
+    <string name="voice_listening">听着……</string>
+    <string name="voice_processing">处理中...</string>
+    <string name="voice_output_unavailable">语音输出不可用。按照屏幕上的步骤操作。</string>
+    <string name="voice_unavailable">语音识别不可用。使用触摸控制。</string>
+    <string name="voice_no_match">没有听到任何命令。点击麦克风重试。</string>
+    <string name="recipe_filters">配方过滤器</string>
+    <string name="any_filter">任意</string>
+    <string name="clear_filters">清除过滤器</string>
+    <string name="sort_title">按标题排序</string>
+    <string name="sort_recent">最近更新</string>
+    <string name="plan_meals">计划膳食</string>
+    <string name="open_pantry">打开储藏室</string>
+    <string name="meal_inspiration">有什么好吃的吗？</string>
+    <string name="voice_examples">下一步 · 上一步 · 重复 · 食材 · 结束烹饪 · 计时器5分钟</string>
+    <string name="default_plan">我的膳食计划</string>
+    <string name="manage_plans">管理计划</string>
+    <string name="plan_name">计划名称</string>
+    <string name="rename_plan">重命名计划</string>
+    <string name="delete_plan">删除计划</string>
+    <string name="new_plan_name">新计划名称</string>
+    <string name="create_plan">制定计划</string>
+    <string name="more_plans_premium">更多计划需要高级版。现有计划仍然可用。</string>
+    <string name="delete_plan_warning">删除%1$s及其计划的膳食？保留食谱和其他计划。</string>
+    <string name="pantry_reminders">食品储藏室检查提醒</string>
+    <string name="pantry_reminder_hint">对于三天内的检查日期，可选择在 09:00 左右提醒。交付可能会因设备而延迟。自己检查食物。</string>
+    <string name="pantry_reminder_message">一些食品储藏室检查日期即将到期。检查你的食品储藏室。</string>
+    <string name="crop_photo">作物食谱照片</string>
+    <string name="crop_left">左边缘</string>
+    <string name="crop_top">顶边</string>
+    <string name="crop_right">右边缘</string>
+    <string name="crop_bottom">底边</string>
+    <string name="crop_reset">使用整张照片</string>
+    <string name="crop_read">读取所选区域</string>
+    <string name="crop_hint">调整边缘以包含配方。阴影区域被排除。 OCR 目前读取英文文本。</string>
+    <string name="crop_preview">配方作物预览</string>
+    <string name="voice_focus_unavailable">音频正忙。使用屏幕上的步骤。</string>
+    <string name="combine_plan_shopping">从选定的计划中购物</string>
+    <string name="error_action_retry">无法完成此操作。请再试一次。</string>
+    <string name="recipe_saved">配方已保存</string>
+    <string name="recipe_deleted">食谱已删除</string>
+    <string name="dinners_planned">计划七顿晚餐</string>
+    <string name="template_saved">模板已保存</string>
+    <string name="shopping_updated">购物清单已更新；扣除食品储藏室数量</string>
+    <string name="demo_loaded">演示厨房已加载</string>
+    <string name="kitchen_deleted">所有厨房数据已删除</string>
+    <string name="error_recipe_fields">添加标题、1-100 份、成分和说明。</string>
+    <string name="error_quantity">查看成分名称和数量。</string>
+    <string name="error_no_match">没有保存的食谱符合这些偏好。</string>
+    <string name="error_previous_week">前一周没有吃饭。</string>
+    <string name="error_empty_week">首先计划本周的膳食。</string>
+    <string name="error_missing_record">该项目不再存在。再选择一次。</string>
+    <string name="error_plan_name">输入最多 200 个字符的计划名称。</string>
+    <string name="error_plan_limit">计划限制为 100。</string>
+    <string name="error_keep_plan">至少保留一份膳食计划。</string>
+    <string name="error_same_plan">在同一计划中选择两餐。</string>
+    <string name="error_recipe_limit">免费食谱书包含 25 种食谱。高级版增加了更多空间。</string>
+    <string name="error_empty_kitchen">进口需要一个空厨房。在删除现有数据之前将其导出。</string>
+    <string name="error_invalid_backup">无法导入此备份。检查文件格式、大小和内容。</string>
+    <string name="error_import_text">检查配方文本和章节标题。使用不超过 100,000 个字符。</string>
+    <string name="error_import_website">无法导入此页面。检查公共 HTTPS 链接和连接，或在获得许可的情况下使用文本导入。</string>
+    <string name="error_invalid_date">输入 YYYY-MM-DD 格式的有效日期。</string>
+    <string name="category_meat">肉和鱼</string>
+    <string name="category_dairy">乳制品和鸡蛋</string>
+    <string name="category_produce">水果和蔬菜</string>
+    <string name="category_cupboard">橱柜</string>
+    <string name="category_other">其他</string>
+    <string name="amount_unspecified">金额未指定</string>
+    <string name="difficulty_easy">简单</string>
+    <string name="difficulty_medium">中</string>
+    <string name="difficulty_hard">硬</string>
+    <string name="method_heading">做法</string>
+    <string name="unit_g">克</string>
+    <string name="unit_kg">公斤</string>
+    <string name="unit_mg">毫克</string>
+    <string name="unit_ml">毫升</string>
+    <string name="unit_l">l</string>
+    <string name="unit_tsp">茶匙</string>
+    <string name="unit_tbsp">汤匙</string>
+    <string name="unit_oz">盎司</string>
+    <string name="unit_lb">磅</string>
+    <string name="premium_available">为您的食谱书提供更多空间。选择下面的报价；在您确认之前，亚马逊会显示最终价格。</string>
+    <string name="premium_features_heading">高级功能</string>
+    <string name="premium_purchase_terms">终身是一次购买，无需订阅。除非通过亚马逊取消，否则按月和按年订阅会自动续订。使用同一亚马逊帐户恢复购买。</string>
+    <string name="recipe_copy_title">%1$s（副本）</string>
+    <string name="language_title">应用程序语言</string>
+    <string name="language_system">使用设备语言</string>
+    <string name="language_help">选择应用程序语言或遵循您的设备。文本大小遵循您的设备设置。您保存的食谱没有改变。</string>
+<plurals name="recipe_count">
+        <item quantity="other">%d 道食谱</item>
+    </plurals>
+
+
+
+
+
+
+</resources>

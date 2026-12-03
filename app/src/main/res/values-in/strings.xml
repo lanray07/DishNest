@@ -1,0 +1,388 @@
+<resources>
+    <string name="nav_home">Beranda</string>
+    <string name="nav_recipes">Resep</string>
+    <string name="nav_plan">Rencana makan</string>
+    <string name="nav_shop">Belanja</string>
+    <string name="nav_pantry">Persediaan</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="greeting">Sedikit perencanaan. Lebih banyak kegembiraan.</string>
+    <string name="save">Simpan</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="add_recipe">Tambahkan resep</string>
+    <string name="search">Cari resep Anda</string>
+    <string name="cook">Mulai memasak</string>
+    <string name="next">Langkah selanjutnya</string>
+    <string name="previous">Langkah sebelumnya</string>
+    <string name="empty_recipes">Favorit Anda berikutnya dimulai di sini.</string>
+    <string name="empty_hint">Simpan resep dan buat sendiri di rumah.</string>
+    <string name="premium">DishNest Premium</string>
+    <string name="ui_a_calmer_week_188aa5" formatted="false">Minggu yang lebih tenang</string>
+    <string name="ui_a_clean_slate_cc5380" formatted="false">Sebuah catatan yang bersih</string>
+    <string name="ui_a_fresh_page_in_your_recipe_book_91f362" formatted="false">Halaman baru di buku resep Anda</string>
+    <string name="ui_a_good_shop_starts_with_a_plan_dfb246" formatted="false">Toko yang bagus dimulai dengan sebuah rencana</string>
+    <string name="ui_a_little_description_e30ea8" formatted="false">Sedikit penjelasan</string>
+    <string name="ui_a_little_extra_for_your_kitchen_57e0a8" formatted="false">Sedikit tambahan untuk dapur Anda.</string>
+    <string name="ui_a_little_extra_room_for_the_way__59991a" formatted="false">Sedikit ruang ekstra\nuntuk caramu memasak.</string>
+    <string name="ui_a_little_inspiration_4c35e1" formatted="false">Sedikit inspirasi</string>
+    <string name="ui_a_little_less_waste_b8146c" formatted="false">Sedikit limbah</string>
+    <string name="ui_a_little_pantry_check_goes_a_lon_d0a60c" formatted="false">Sedikit pemeriksaan di dapur akan bermanfaat.</string>
+    <string name="ui_active_timers_will_continue_you__ab36a2" formatted="false">Pengatur waktu aktif akan berlanjut. Anda dapat kembali ke mode memasak untuk mengelolanya.</string>
+    <string name="ui_add_a_meal_fe642f" formatted="false">Tambahkan makanan</string>
+    <string name="ui_add_item_d1a0b3" formatted="false">Tambahkan item</string>
+    <string name="ui_add_recipe_8d014e" formatted="false">Tambahkan resep</string>
+    <string name="ui_add_timer_5a6dfa" formatted="false">Tambahkan pengatur waktu</string>
+    <string name="ui_all_done_in_the_kitchen_a5b557" formatted="false">Semua selesai di dapur?</string>
+    <string name="ui_always_check_quantities_serving__0d0645" formatted="false">Selalu periksa kuantitas, ukuran porsi, waktu dan instruksi dengan aslinya.</string>
+    <string name="ui_back_to_kitchen_901962" formatted="false">Kembali ke dapur</string>
+    <string name="ui_background_alerts_may_be_delayed_84d690" formatted="false">Peringatan latar belakang mungkin tertunda karena pengaturan daya perangkat.</string>
+    <string name="ui_cancel_19766e" formatted="false">Batal</string>
+    <string name="ui_check_date_yyyy_mm_dd_optional_ebbc43" formatted="false">Tanggal pemeriksaan · YYYY-MM-DD (opsional)</string>
+    <string name="ui_check_recipe_suitability_and_all_e97821" formatted="false">Periksa sendiri kesesuaian resep dan alergennya sebelum dimasak.</string>
+    <string name="ui_choose_photo_9c5bb7" formatted="false">Pilih foto</string>
+    <string name="ui_clear_this_week_0389b3" formatted="false">Hapus minggu ini?</string>
+    <string name="ui_clear_week_32148a" formatted="false">Minggu yang cerah</string>
+    <string name="ui_collected_with_love_4b0a34" formatted="false">Dikumpulkan dengan cinta</string>
+    <string name="ui_collection_7b7907" formatted="false">Koleksi</string>
+    <string name="ui_cook_minutes_8b80a8" formatted="false">Masak beberapa menit</string>
+    <string name="ui_copy_previous_week_d774bf" formatted="false">Salin minggu sebelumnya</string>
+    <string name="ui_correct_recognised_text_add_ingr_2bc536" formatted="false">Teks yang dikenali dengan benar · tambahkan judul Bahan dan Metode</string>
+    <string name="ui_cuisine_6814ff" formatted="false">Masakan</string>
+    <string name="ui_cuisine_leave_blank_for_any_1adbae" formatted="false">Masakan · biarkan kosong jika ada</string>
+    <string name="ui_dates_are_reminders_to_check_you_fdb98c" formatted="false">Tanggal adalah pengingat untuk memeriksa makanan Anda dan kemasannya; itu bukan jaminan keamanan.</string>
+    <string name="ui_delete_all_kitchen_data_013193" formatted="false">Hapus semua data dapur</string>
+    <string name="ui_delete_all_kitchen_data_3aa3db" formatted="false">Hapus semua data dapur?</string>
+    <string name="ui_delete_e2d0a5" formatted="false">Hapus</string>
+    <string name="ui_delete_this_recipe_4a5731" formatted="false">Hapus resep ini?</string>
+    <string name="ui_demo_kitchen_e41a43" formatted="false">Dapur demo</string>
+    <string name="ui_demo_recipes_are_original_exampl_069377" formatted="false">Resep demo adalah contoh orisinal. Data demo ditambahkan hanya ketika Anda memilihnya di dapur kosong.</string>
+    <string name="ui_dietary_tags_comma_separated_7222ad" formatted="false">Tag diet · dipisahkan koma</string>
+    <string name="ui_difficulty_be4413" formatted="false">Kesulitan</string>
+    <string name="ui_dishnest_0_1_0_development_previ_c14494" formatted="false">DishNest 0.1.0 · Pratinjau pengembangan\\\\\\\\nSimpan resep. Rencanakan makanan. Masak tanpa menggunakan tangan.</string>
+    <string name="ui_dishnest_80ec64" formatted="false">DishNest</string>
+    <string name="ui_explore_a_demo_kitchen_6bdc4e" formatted="false">Jelajahi dapur demo</string>
+    <string name="ui_explore_dishnest_b5a56c" formatted="false">Jelajahi DishNest</string>
+    <string name="ui_explore_dishnest_premium_5a187f" formatted="false">Jelajahi DishNest Premium</string>
+    <string name="ui_explore_premium_7a1440" formatted="false">Jelajahi Premium →</string>
+    <string name="ui_export_json_backup_0db468" formatted="false">Ekspor cadangan JSON</string>
+    <string name="ui_export_recipe_book_as_text_f6ad1f" formatted="false">Ekspor buku resep sebagai teks</string>
+    <string name="ui_export_text_e4c312" formatted="false">Ekspor teks</string>
+    <string name="ui_finish_cooking_073c7a" formatted="false">Selesai memasak</string>
+    <string name="ui_from_this_week_s_plan_d1be4f" formatted="false">Dari rencana minggu ini</string>
+    <string name="ui_generated_quantities_reflect_pla_61a80d" formatted="false">Jumlah yang dihasilkan mencerminkan porsi yang direncanakan dan mengurangi jumlah dapur yang kompatibel. Pembangunan kembali menyimpan item manual.</string>
+    <string name="ui_give_it_a_little_time_adfe27" formatted="false">Berikan sedikit waktu</string>
+    <string name="ui_good_food_less_waste_4eb429" formatted="false">Makanan enak, lebih sedikit limbah</string>
+    <string name="ui_good_recipes_deserve_a_place_to__f1bd5e" formatted="false">Resep yang bagus layak mendapat tempat untuk menginap.</string>
+    <string name="ui_import_2cff9b" formatted="false">Impor</string>
+    <string name="ui_import_json_backup_fe0cd1" formatted="false">Impor cadangan JSON</string>
+    <string name="ui_import_this_backup_ecd47c" formatted="false">Impor cadangan ini?</string>
+    <string name="ui_import_validates_the_entire_back_86e01c" formatted="false">Impor memvalidasi seluruh cadangan sebelum menulis dan memerlukan dapur kosong.</string>
+    <string name="ui_ingredients_87675d" formatted="false">Bahan</string>
+    <string name="ui_ingredients_one_per_line_e_g_200_d4d092" formatted="false">Bahan · satu per baris (mis. 200 g tepung)</string>
+    <string name="ui_item_name_70d5f4" formatted="false">Nama barang</string>
+    <string name="ui_keep_a_copy_e53d3b" formatted="false">Simpan salinannya</string>
+    <string name="ui_keep_aggregate_usage_counts_on_t_a9093e" formatted="false">Pertahankan jumlah penggunaan agregat pada perangkat ini</string>
+    <string name="ui_keep_cooking_d9de3b" formatted="false">Lanjutkan memasak</string>
+    <string name="ui_keep_my_kitchen_79ce76" formatted="false">Jaga dapurku</string>
+    <string name="ui_keep_track_of_what_you_already_h_9f24a1" formatted="false">Pantau apa yang sudah Anda miliki.</string>
+    <string name="ui_language_accessibility_24f044" formatted="false">Bahasa &amp; aksesibilitas</string>
+    <string name="ui_let_s_make_something_good_8f500e" formatted="false">Mari kita membuat sesuatu yang baik</string>
+    <string name="ui_load_demo_kitchen_df8474" formatted="false">Muat dapur demo</string>
+    <string name="ui_made_again_loved_again_f1ebfd" formatted="false">Dibuat lagi. Dicintai lagi.</string>
+    <string name="ui_made_for_the_joy_of_cooking_c83bee" formatted="false">Dibuat untuk kesenangan memasak.</string>
+    <string name="ui_make_it_yours_34ca8a" formatted="false">Jadikan itu milikmu</string>
+    <string name="ui_make_room_for_good_food_e392e4" formatted="false">Berikan ruang untuk makanan enak</string>
+    <string name="ui_make_shopping_list_ad0a17" formatted="false">Membuat daftar belanjaan</string>
+    <string name="ui_make_yourself_at_home_a0548a" formatted="false">Anggaplah seperti rumah sendiri</string>
+    <string name="ui_maximum_total_minutes_4e76ea" formatted="false">Total menit maksimum</string>
+    <string name="ui_method_one_step_per_line_322349" formatted="false">Cara membuat · satu langkah per baris</string>
+    <string name="ui_minutes_1_1440_5357e2" formatted="false">Menit (1–1440)</string>
+    <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">Tidak ada registrasi, iklan, atau transmisi analitik. Resep dan data dapur tetap ada di perangkat ini. Pengenalan foto bahasa Inggris berjalan di perangkat. Impor situs web menghubungi situs yang diminta dan mengalihkan. Suara bersifat push-to-talk; penyedia ucapan Anda mungkin memproses audio secara online. DishNest tidak menyimpan audio mentah. Saat dikonfigurasi, penagihan mengirimkan pengidentifikasi pengguna dan tanda terima Amazon ke layanan verifikasi dan Amazon; tanda terima yang ditandatangani disimpan secara pribadi untuk pemulihan dan akses offline. Cadangan cloud tidak terhubung.</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">Langganan diperpanjang melalui Amazon hingga dibatalkan di pengaturan langganan Amazon Anda. Amazon menunjukkan harga yang berlaku, periode penagihan, dan penawaran apa pun sebelum Anda mengonfirmasi. Pembelian seumur hidup adalah pembayaran tunggal. Tidak ada uji coba yang dijanjikan oleh DishNest.</string>
+    <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">Catatan dari dapur Anda</string>
+    <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">Mati secara default. Hitungan tidak mengandung konten resep, audio, nama atau pengidentifikasi. Tidak ada yang ditransmisikan. Mematikan akan menghapus penghitung ini. Jumlah konversi pembelian dan uji coba tidak aktif saat penagihan dinonaktifkan.</string>
+    <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">Satu daftar, toko yang lebih ringan</string>
+    <string name="ui_optional_usage_counts_ea8511" formatted="false">Jumlah penggunaan opsional</string>
+    <string name="ui_permanently_delete_9003e1" formatted="false">Hapus secara permanen</string>
+    <string name="ui_permanently_remove_all_local_rec_62eb3a" formatted="false">Hapus secara permanen semua resep lokal, rencana, item dapur, item belanja, templat, pengatur waktu, dan foto terlampir. Ekspor apa pun yang ingin Anda simpan terlebih dahulu.</string>
+    <string name="ui_personal_notes_210f34" formatted="false">Catatan pribadi</string>
+    <string name="ui_plan_for_me_c13f33" formatted="false">Rencanakan untukku</string>
+    <string name="ui_plan_seven_dinners_a453e5" formatted="false">Rencanakan tujuh makan malam</string>
+    <string name="ui_planned_premium_features_821e28" formatted="false">Fitur premium</string>
+    <string name="ui_premium_is_being_prepared_this_d_c133a3" formatted="false">Resep tak terbatas, impor resep, dan templat rencana makan yang dapat digunakan kembali.</string>
+    <string name="ui_prep_minutes_87773e" formatted="false">Menit persiapan</string>
+    <string name="ui_privacy_permissions_77c242" formatted="false">Privasi &amp; izin</string>
+    <string name="ui_quantity_blank_if_unknown_1d8e1a" formatted="false">Jumlah · kosong jika tidak diketahui</string>
+    <string name="ui_read_a_recipe_photo_on_your_devi_ea83af" formatted="false">Baca foto resep di perangkat Anda. Model OCR bahasa Inggris yang dibundel bekerja secara offline; akurasi tergantung pada foto. Gambar Anda tidak diunggah.</string>
+    <string name="ui_read_step_e03fc7" formatted="false">Baca langkahnya</string>
+    <string name="ui_recipe_name_c343c4" formatted="false">Nama resep</string>
+    <string name="ui_required_dietary_tag_exact_saved_84dad6" formatted="false">Tag diet yang diperlukan · tag tersimpan yang tepat</string>
+    <string name="ui_restore_amazon_purchases_3b7842" formatted="false">Pulihkan pembelian Amazon</string>
+    <string name="ui_review_every_ingredient_and_step_5bcc99" formatted="false">Tinjau setiap bahan dan langkah sebelum menyimpannya. Ukuran dan waktu penyajian yang tidak ada harus dimasukkan; gunakan 0 menit hanya jika diperlukan.</string>
+    <string name="ui_review_structured_recipe_4cf14b" formatted="false">Tinjau resep terstruktur</string>
+    <string name="ui_room_for_more_627976" formatted="false">Ruang untuk lebih banyak lagi</string>
+    <string name="ui_save_1509f5" formatted="false">Simpan</string>
+    <string name="ui_save_recipe_5622a7" formatted="false">Simpan resep</string>
+    <string name="ui_save_template_47f72a" formatted="false">Simpan templat</string>
+    <string name="ui_save_this_week_s_rhythm_229a2e" formatted="false">Simpan ritme minggu ini</string>
+    <string name="ui_servings_32939b" formatted="false">Porsi</string>
+    <string name="ui_seven_dinners_from_your_saved_re_db57ba" formatted="false">Tujuh makan malam dari resep yang Anda simpan, dengan dapur yang cocok terlebih dahulu. Ini sepenuhnya berjalan di perangkat Anda.</string>
+    <string name="ui_share_list_33f118" formatted="false">Bagikan daftar</string>
+    <string name="ui_source_url_1adf66" formatted="false">URL Sumber</string>
+    <string name="ui_speech_recognition_and_language__01e307" formatted="false">Pengenalan ucapan dan dukungan bahasa berbeda-beda tergantung perangkat. Semua langkah memasak dan pengatur waktu bekerja dengan sentuhan.</string>
+    <string name="ui_start_timer_4fcf31" formatted="false">Pengatur waktu mulai</string>
+    <string name="ui_tap_to_speak_8e8fa9" formatted="false">Ketuk untuk berbicara</string>
+    <string name="ui_template_name_7b905e" formatted="false">Nama templat</string>
+    <string name="ui_the_app_follows_your_device_s_la_2ed1cc" formatted="false">Aplikasi ini mengikuti bahasa perangkat Anda, ukuran teks, dan arah tata letak. Terjemahan antarmuka adalah draf yang menunggu tinjauan penutur asli. Mode memasak menggunakan teks besar dan menjaga layar tetap aktif.</string>
+    <string name="ui_the_backup_will_be_validated_and_1a7df3" formatted="false">Cadangan akan divalidasi dan ditambahkan ke dapur kosong. Data yang ada tidak akan ditimpa.</string>
+    <string name="ui_this_also_removes_it_from_planne_c25d45" formatted="false">Ini juga menghapusnya dari rencana makan. Ekspor salinannya terlebih dahulu jika Anda ingin menyimpannya.</string>
+    <string name="ui_this_cannot_be_undone_export_a_b_dfe37b" formatted="false">Ini tidak dapat dibatalkan. Ekspor cadangan sebelum melanjutkan.</string>
+    <string name="ui_timer_label_6a43fd" formatted="false">Label pengatur waktu</string>
+    <string name="ui_today_2b065c" formatted="false">Hari ini</string>
+    <string name="ui_under_30_min_c9922c" formatted="false">Di bawah 30 menit</string>
+    <string name="ui_unit_g_kg_ml_l_tsp_tbsp_6e0535" formatted="false">Satuan · g, kg, ml, l, sdt, sdm…</string>
+    <string name="ui_unlimited_recipes_meal_plan_temp_05c133" formatted="false">Akses terverifikasi disimpan dalam cache hingga 24 jam, dibatasi oleh masa berlaku langganan yang diketahui. Hubungkan kembali dan pulihkan jika verifikasi berakhir. Resep yang disimpan tetap tersedia.</string>
+    <string name="ui_use_camera_25987b" formatted="false">Gunakan kamera</string>
+    <string name="ui_use_what_you_have_37fd8b" formatted="false">Gunakan apa yang kamu punya</string>
+    <string name="ui_validate_and_import_c02c3a" formatted="false">Validasi dan impor</string>
+    <string name="ui_view_original_source_4dd847" formatted="false">Lihat sumber aslinya</string>
+    <string name="ui_what_s_in_your_kitchen_577097" formatted="false">Apa yang ada di dapurmu?</string>
+    <string name="ui_your_everyday_kitchen_f3db1b" formatted="false">DAPUR SEHARI-HARI ANDA</string>
+    <string name="ui_your_kitchen_beautifully_togethe_45a076" formatted="false">Dapur Anda, menyatu dengan indah.</string>
+    <string name="ui_your_recipe_book_e5e04f" formatted="false">Buku resep Anda</string>
+    <string name="ui_your_recipes_and_saved_templates_56c9f9" formatted="false">Resep dan templat yang Anda simpan akan tetap tersedia.</string>
+    <string name="ui_your_recipes_plans_pantry_and_sh_135c7c" formatted="false">Resep, rencana, dapur, dan daftar belanja Anda ada di perangkat ini. Cadangan JSON mengecualikan foto dan pengatur waktu yang terlampir. Simpan ekspor di tempat pribadi.</string>
+    <string name="billing_not_configured">Pembelian memerlukan katalog Amazon dan layanan verifikasi untuk dikonfigurasi. Tidak ada biaya yang dapat dikenakan dalam build ini.</string>
+    <string name="billing_ready">Akun Amazon siap. Harga dipasok oleh Amazon.</string>
+    <string name="billing_retry">Tidak dapat mencapai toko. Silakan coba lagi.</string>
+    <string name="billing_account_unavailable">Pembelian Amazon tidak tersedia. Masuk ke Amazon di perangkat Fire yang didukung dan coba lagi.</string>
+    <string name="billing_already_owned">Sudah dibeli. Memeriksa pembelian Anda.</string>
+    <string name="billing_pending">Menunggu persetujuan pembelian Amazon. Premium akan terbuka setelah persetujuan dan verifikasi.</string>
+    <string name="billing_unavailable_product">Produk ini tidak tersedia di pasar Amazon Anda.</string>
+    <string name="billing_purchase_failed">Pembelian tidak selesai. Anda dapat mencoba lagi atau memulihkan pembelian.</string>
+    <string name="billing_verification_retry">Verifikasi tidak dapat diselesaikan. Akses terverifikasi apa pun yang ada tetap ada hingga verifikasinya berakhir. Pulihkan untuk mencoba lagi.</string>
+    <string name="billing_active">DishNest Premium aktif.</string>
+    <string name="billing_no_purchases">Tidak ditemukan pembelian Premium aktif untuk akun Amazon ini.</string>
+    <string name="premium_required">Fitur ini memerlukan DishNest Premium. Buka Pengaturan untuk melihat paket yang tersedia.</string>
+    <string name="premium_features">Resep tak terbatas, impor resep, dan templat rencana makan yang dapat digunakan kembali.</string>
+    <string name="premium_terms">Langganan diperpanjang melalui Amazon hingga dibatalkan di pengaturan langganan Amazon Anda. Amazon menunjukkan harga yang berlaku, periode penagihan, dan penawaran apa pun sebelum Anda mengonfirmasi. Pembelian seumur hidup adalah pembayaran tunggal. Tidak ada uji coba yang dijanjikan oleh DishNest.</string>
+    <string name="premium_cache">Akses terverifikasi disimpan dalam cache hingga 24 jam, dibatasi oleh masa berlaku langganan yang diketahui. Hubungkan kembali dan pulihkan jika verifikasi berakhir. Resep yang disimpan tetap tersedia.</string>
+    <string name="edition_free">Edisi gratis · Batas 25 resep</string>
+    <string name="edition_premium">Premi</string>
+    <string name="copy_0070948938" formatted="false">Coba langkah berikutnya, ulangi, tunjukkan bahan-bahannya, atau setel pengatur waktu selama sepuluh menit.</string>
+    <string name="copy_024950cf2c" formatted="false">Impor resep</string>
+    <string name="copy_02a9db66ee" formatted="false">Resep duplikat</string>
+    <string name="copy_03ba74aae3" formatted="false">Tinjau resep</string>
+    <string name="copy_04bf79e202" formatted="false">Hapus resep</string>
+    <string name="copy_073c7a8f10" formatted="false">Selesai memasak</string>
+    <string name="copy_206e1064b7" formatted="false">Tambahkan instruksi pada resep ini.</string>
+    <string name="copy_2198638b49" formatted="false">Rencanakan beberapa makanan, lalu satukan bahan-bahannya.</string>
+    <string name="copy_21fbde19cf" formatted="false">Minggu depan</string>
+    <string name="copy_241171761e" formatted="false">Makanan enak layak disimpan.</string>
+    <string name="copy_24486a0cb6" formatted="false">Tidak ada instruksi</string>
+    <string name="copy_27809578e7" formatted="false">Tempel teks resep</string>
+    <string name="copy_298a9207a7" formatted="false">Langkah selanjutnya</string>
+    <string name="copy_2db80e2a1d" formatted="false">Masukkan kuantitas non-negatif.</string>
+    <string name="copy_2f4ddffe07" formatted="false">Pengatur waktu dijeda</string>
+    <string name="copy_318c1da8d9" formatted="false">Langkah sebelumnya</string>
+    <string name="copy_357d388fdf" formatted="false">Batalkan pengatur waktu</string>
+    <string name="copy_3621a99bef" formatted="false">Alihkan favorit</string>
+    <string name="copy_3927421bab" formatted="false">Ganti makanan atau porsi</string>
+    <string name="copy_4304f7be23" formatted="false">Resep tersimpan</string>
+    <string name="copy_477ef9ae15" formatted="false">Minggu Anda, direncanakan dengan matang</string>
+    <string name="copy_47b0904ec9" formatted="false">Tautan situs web</string>
+    <string name="copy_481682c207" formatted="false">Edit resep</string>
+    <string name="copy_48432b3843" formatted="false">Tambahkan item dapur</string>
+    <string name="copy_49b8bc2c67" formatted="false">Tambahkan foto resep</string>
+    <string name="copy_4d68fe9e8f" formatted="false">Tidak ada aplikasi kamera yang tersedia. Pilih gambar saja.</string>
+    <string name="copy_553628331c" formatted="false">Dapurmu, sesuai keinginanmu</string>
+    <string name="copy_55e1a0c898" formatted="false">Jeda atau lanjutkan pengatur waktu</string>
+    <string name="copy_579e329ab4" formatted="false">Konfirmasikan ukuran porsi dari 1 hingga 100.</string>
+    <string name="copy_591303470a" formatted="false">Tambahkan apa yang Anda miliki untuk membuat toko Anda berikutnya sedikit lebih pintar.</string>
+    <string name="copy_5ce282fca6" formatted="false">Favorit Keluarga</string>
+    <string name="copy_5d4570598c" formatted="false">Bagikan resep</string>
+    <string name="copy_5ecc81d67a" formatted="false">Tidak dapat menulis ekspor</string>
+    <string name="copy_640c34133b" formatted="false">Makan Malam di Malam Hari</string>
+    <string name="copy_66bf733db7" formatted="false">Izin mikrofon ditolak. Semua kontrol sentuh tetap tersedia.</string>
+    <string name="copy_672e21cbc1" formatted="false">Tidak dapat menulis cadangan</string>
+    <string name="copy_68669895ac" formatted="false">Masukkan nama item.</string>
+    <string name="copy_6a38c0b66f" formatted="false">Daftar belanja diekspor</string>
+    <string name="copy_6be2cd1944" formatted="false">Bahan-bahan ditampilkan</string>
+    <string name="copy_74a883a037" formatted="false">Pengaturan</string>
+    <string name="copy_76c65b7344" formatted="false">Tidak dapat mengimpor resep</string>
+    <string name="copy_793b69cce2" formatted="false">Makanan minggu ini</string>
+    <string name="copy_7d9eb7acb1" formatted="false">Tutup</string>
+    <string name="copy_7ec446a336" formatted="false">Ketahuilah apa yang Anda miliki. Buatlah sesuatu yang indah.</string>
+    <string name="copy_86b1fdfa00" formatted="false">Hapus item dapur</string>
+    <string name="copy_89ca7aafe1" formatted="false">Semua nama bahan ditemukan. Periksa jumlah sebelum dimasak.</string>
+    <string name="copy_89ea751a62" formatted="false">Buku resep diekspor</string>
+    <string name="copy_8b566d5081" formatted="false">Selamat datang di dapur Anda</string>
+    <string name="copy_8d014e1c45" formatted="false">Tambahkan resep</string>
+    <string name="copy_9328724b4c" formatted="false">Tempel teks</string>
+    <string name="copy_93aa52c0ba" formatted="false">Hapus makanan</string>
+    <string name="copy_97a804fd48" formatted="false">Barang belanjaan</string>
+    <string name="copy_9be45213e6" formatted="false">Tidak ada pengatur waktu yang aktif</string>
+    <string name="copy_9d3b335d3c" formatted="false">Membaca resep…</string>
+    <string name="copy_9ee92f81e3" formatted="false">Untuk mengambil</string>
+    <string name="copy_9f375d0d3d" formatted="false">Daftar belanja DishNest</string>
+    <string name="copy_9f472a48e0" formatted="false">Sertakan judul, judul Bahan, dan judul Metode atau Petunjuk. Tidak ada sesuatu pun yang hilang akan ditemukan.</string>
+    <string name="copy_9f6ac50566" formatted="false">Seminggu yang cocok untuk Anda</string>
+    <string name="copy_a0910e26a9" formatted="false">Impor Resep JSON-LD dari halaman HTTPS publik yang izinnya Anda simpan. Halaman yang dibatasi tidak dilewati.</string>
+    <string name="copy_a25d1bda32" formatted="false">DishNest Premium</string>
+    <string name="copy_a6ebea75ab" formatted="false">OCR tidak dapat diinisialisasi.</string>
+    <string name="copy_a985a43f15" formatted="false">Cadangan diekspor (foto tidak termasuk)</string>
+    <string name="copy_ab00db4db2" formatted="false">Tambahkan nama resep, bahan dan cara.</string>
+    <string name="copy_ab524fd1c2" formatted="false">Bawalah resep ke rumah</string>
+    <string name="copy_adda900c1c" formatted="false">Simpan resep pertama Anda</string>
+    <string name="copy_b0059bc190" formatted="false">Tambahkan resep atau coba pencarian lain.</string>
+    <string name="copy_b5b34f89ff" formatted="false">Barang dapur</string>
+    <string name="copy_c0f8bbcd41" formatted="false">Minggu sebelumnya</string>
+    <string name="copy_c7bb32b3d5" formatted="false">Semua resep</string>
+    <string name="copy_ca07f55dcb" formatted="false">Masukkan menit persiapan dan memasak antara 0 dan 10080.</string>
+    <string name="copy_ca2fa599a0" formatted="false">Hal-hal baik di dapur Anda</string>
+    <string name="copy_cdc99bac2c" formatted="false">Tidak ditemukan teks yang dapat dibaca. Cobalah foto yang lebih cerah dan tajam.</string>
+    <string name="copy_cf31825cce" formatted="false">Tidak dapat membuka cadangan</string>
+    <string name="copy_d11fcfd774" formatted="false">Bahan tidak ditemukan. Ketuk Bahan untuk meninjau daftarnya.</string>
+    <string name="copy_d84eebada9" formatted="false">Foto</string>
+    <string name="copy_d944203610" formatted="false">Tambahkan item</string>
+    <string name="copy_d97d51d370" formatted="false">Favorit</string>
+    <string name="copy_e2a2406740" formatted="false">Semua yang Anda butuhkan</string>
+    <string name="copy_e39b24993c" formatted="false">Favorit</string>
+    <string name="copy_e400521d2f" formatted="false">Alihkan panduan lisan</string>
+    <string name="copy_e5e04f3aa7" formatted="false">Buku resep Anda</string>
+    <string name="copy_e5fc1da796" formatted="false">Edit item dapur</string>
+    <string name="copy_eacb35734f" formatted="false">Pribadi berdasarkan desain. Milikmu untuk disimpan.</string>
+    <string name="copy_f03f0e4ef3" formatted="false">Sedikit lebih sedikit “makan malamnya apa?”</string>
+    <string name="copy_f15ef2ba77" formatted="false">Notifikasi tidak aktif. Tetap buka mode memasak untuk melihat pengatur waktu.</string>
+    <string name="copy_f46668cb02" formatted="false">Ganti foto resep</string>
+    <string name="copy_f60047d5c0" formatted="false">Tidak dapat membaca gambar</string>
+    <string name="copy_ff59fa9de2" formatted="false">logo DishNest</string>
+    <string name="third_party_notices">Pemberitahuan pihak ketiga</string>
+    <string name="billing_monthly">Langganan bulanan</string>
+    <string name="billing_annual">Langganan tahunan</string>
+    <string name="billing_one_time">Pembelian satu kali</string>
+    <string name="meals_swapped">Makanan ditukar</string>
+    <string name="swap_meals">Tukar dua kali makan</string>
+    <string name="swap_pick">Pilih dua makanan yang direncanakan</string>
+    <string name="source_https_required">URL sumber harus diawali dengan https://.</string>
+    <string name="backup_imported">Cadangan diimpor</string>
+    <string name="export_photo_backup">Ekspor cadangan dengan foto (ZIP)</string>
+    <string name="import_photo_backup">Impor cadangan dengan foto (ZIP)</string>
+    <string name="photo_backup_limits">ZIP menyertakan foto resep, hingga 64 MB. Impor membutuhkan dapur kosong. Pengatur waktu dan catatan pembelian tidak termasuk.</string>
+    <string name="duration_minutes">%1$d mnt</string>
+    <string name="servings_value">Porsi: %1$d</string>
+    <string name="prep_value">Persiapan: %1$s</string>
+    <string name="cook_value">Masak: %1$s</string>
+    <string name="step_position">Langkah %1$d dari %2$d</string>
+    <string name="use_template">Gunakan %1$s</string>
+    <string name="check_date_value">Tanggal pemeriksaan: %1$s</string>
+    <string name="past_date_value">Tanggal berlalu: %1$s</string>
+    <string name="pantry_match">Nama bahan di dapur: %1$d / %2$d</string>
+    <string name="hero_planned">Pada menu hari ini</string>
+    <string name="hero_saved">Dari buku resep Anda</string>
+    <string name="hero_inspiration">Makanan enak dimulai dengan sedikit inspirasi.</string>
+    <string name="slot_breakfast">Sarapan</string>
+    <string name="slot_lunch">Makan siang</string>
+    <string name="slot_dinner">Makan malam</string>
+    <string name="slot_snacks">Makanan ringan</string>
+    <string name="decrease_value">Kurangi %1$s</string>
+    <string name="increase_value">Tingkatkan %1$s</string>
+    <string name="people_label">Orang-orang</string>
+    <string name="paused_label">Dijeda</string>
+    <string name="timer_ready">Timer memasak Anda sudah siap.</string>
+    <string name="timer_channel">Pengatur waktu memasak</string>
+    <string name="timer_set">Pengaturan waktu: %1$s</string>
+    <string name="voice_listening">Mendengarkan…</string>
+    <string name="voice_processing">Memproses…</string>
+    <string name="voice_output_unavailable">Keluaran ucapan tidak tersedia. Ikuti langkah di layar.</string>
+    <string name="voice_unavailable">Pengenalan ucapan tidak tersedia. Gunakan kontrol sentuh.</string>
+    <string name="voice_no_match">Tidak ada perintah yang terdengar. Ketuk mikrofon untuk mencoba lagi.</string>
+    <string name="recipe_filters">Filter resep</string>
+    <string name="any_filter">Apa saja</string>
+    <string name="clear_filters">Hapus filter</string>
+    <string name="sort_title">Urutkan berdasarkan judul</string>
+    <string name="sort_recent">Baru-baru ini diperbarui</string>
+    <string name="plan_meals">Rencanakan makanan</string>
+    <string name="open_pantry">Buka dapur</string>
+    <string name="meal_inspiration">Sesuatu yang enak?</string>
+    <string name="voice_examples">Langkah berikutnya · langkah sebelumnya · ulangi · bahan · selesai memasak · timer 5 menit</string>
+    <string name="default_plan">Rencana makan saya</string>
+    <string name="manage_plans">Kelola rencana</string>
+    <string name="plan_name">Nama rencana</string>
+    <string name="rename_plan">Ganti nama rencana</string>
+    <string name="delete_plan">Hapus rencana</string>
+    <string name="new_plan_name">Nama paket baru</string>
+    <string name="create_plan">Buat rencana</string>
+    <string name="more_plans_premium">Lebih banyak paket memerlukan Premium. Paket yang ada tetap tersedia.</string>
+    <string name="delete_plan_warning">Hapus %1$s dan rencana makannya? Resep dan rencana lainnya disimpan.</string>
+    <string name="pantry_reminders">Pengingat pemeriksaan dapur</string>
+    <string name="pantry_reminder_hint">Pengingat opsional sekitar pukul 09:00 untuk tanggal pemeriksaan dalam tiga hari. Pengiriman mungkin tertunda oleh perangkat. Periksa makanan sendiri.</string>
+    <string name="pantry_reminder_message">Beberapa tanggal pemeriksaan dapur akan segera jatuh tempo. Tinjau dapur Anda.</string>
+    <string name="crop_photo">Pangkas foto resep</string>
+    <string name="crop_left">Tepi kiri</string>
+    <string name="crop_top">Tepi atas</string>
+    <string name="crop_right">Tepi kanan</string>
+    <string name="crop_bottom">Tepi bawah</string>
+    <string name="crop_reset">Gunakan seluruh foto</string>
+    <string name="crop_read">Membaca area yang dipilih</string>
+    <string name="crop_hint">Sesuaikan pinggirannya agar sesuai dengan resepnya. Area yang diarsir tidak termasuk. OCR saat ini membaca teks bahasa Inggris.</string>
+    <string name="crop_preview">Pratinjau pemangkasan resep</string>
+    <string name="voice_focus_unavailable">Audio sedang sibuk. Gunakan langkah di layar.</string>
+    <string name="combine_plan_shopping">Belanja dari paket yang dipilih</string>
+    <string name="error_action_retry">Tidak dapat menyelesaikan tindakan ini. Silakan coba lagi.</string>
+    <string name="recipe_saved">Resep disimpan</string>
+    <string name="recipe_deleted">Resep dihapus</string>
+    <string name="dinners_planned">Tujuh makan malam direncanakan</string>
+    <string name="template_saved">Templat disimpan</string>
+    <string name="shopping_updated">Daftar belanja diperbarui; jumlah dapur dikurangi</string>
+    <string name="demo_loaded">Dapur demo dimuat</string>
+    <string name="kitchen_deleted">Semua data dapur dihapus</string>
+    <string name="error_recipe_fields">Tambahkan judul, 1–100 porsi, bahan, dan instruksi.</string>
+    <string name="error_quantity">Tinjau nama bahan dan jumlahnya.</string>
+    <string name="error_no_match">Tidak ada resep tersimpan yang cocok dengan preferensi ini.</string>
+    <string name="error_previous_week">Tidak ada makan di minggu sebelumnya.</string>
+    <string name="error_empty_week">Rencanakan makanan untuk minggu ini terlebih dahulu.</string>
+    <string name="error_missing_record">Item ini sudah tidak ada lagi. Pilih lagi.</string>
+    <string name="error_plan_name">Masukkan nama paket hingga 200 karakter.</string>
+    <string name="error_plan_limit">Batas paket adalah 100.</string>
+    <string name="error_keep_plan">Simpan setidaknya satu rencana makan.</string>
+    <string name="error_same_plan">Pilih dua kali makan dalam paket yang sama.</string>
+    <string name="error_recipe_limit">Buku resep gratis berisi 25 resep. Premium menambahkan lebih banyak ruang.</string>
+    <string name="error_empty_kitchen">Impor membutuhkan dapur yang kosong. Ekspor data yang ada sebelum menghapusnya.</string>
+    <string name="error_invalid_backup">Tidak dapat mengimpor cadangan ini. Periksa format file, ukuran dan isinya.</string>
+    <string name="error_import_text">Periksa teks resep dan judul bagian. Gunakan tidak lebih dari 100.000 karakter.</string>
+    <string name="error_import_website">Tidak dapat mengimpor halaman ini. Periksa tautan dan koneksi HTTPS publik, atau gunakan impor teks dengan izin.</string>
+    <string name="error_invalid_date">Masukkan tanggal yang valid dalam format YYYY-MM-DD.</string>
+    <string name="category_meat">Daging &amp; ikan</string>
+    <string name="category_dairy">Susu &amp; telur</string>
+    <string name="category_produce">Buah &amp; sayuran</string>
+    <string name="category_cupboard">Lemari</string>
+    <string name="category_other">Lainnya</string>
+    <string name="amount_unspecified">Jumlahnya tidak ditentukan</string>
+    <string name="difficulty_easy">Mudah</string>
+    <string name="difficulty_medium">Sedang</string>
+    <string name="difficulty_hard">Sulit</string>
+    <string name="method_heading">Cara membuat</string>
+    <string name="unit_g">g</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_mg">mg</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_l">l</string>
+    <string name="unit_tsp">sdt</string>
+    <string name="unit_tbsp">sdm</string>
+    <string name="unit_oz">ons</string>
+    <string name="unit_lb">pon</string>
+    <string name="premium_available">Lebih banyak ruang untuk buku resep Anda. Pilih penawaran di bawah ini; Amazon menunjukkan harga akhir sebelum Anda mengonfirmasi.</string>
+    <string name="premium_features_heading">Fitur premium</string>
+    <string name="premium_purchase_terms">Seumur hidup adalah satu pembelian tanpa berlangganan. Langganan bulanan dan tahunan diperbarui secara otomatis kecuali dibatalkan melalui Amazon. Pulihkan pembelian menggunakan akun Amazon yang sama.</string>
+    <string name="recipe_copy_title">%1$s (salinan)</string>
+    <string name="language_title">Bahasa aplikasi</string>
+    <string name="language_system">Gunakan bahasa perangkat</string>
+    <string name="language_help">Pilih bahasa aplikasi atau ikuti perangkat Anda. Ukuran teks mengikuti pengaturan perangkat Anda. Resep yang Anda simpan tidak berubah.</string>
+<plurals name="recipe_count">
+        <item quantity="other">%d resep</item>
+    </plurals>
+
+
+
+</resources>

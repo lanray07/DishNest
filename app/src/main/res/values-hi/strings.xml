@@ -1,4 +1,3 @@
-<?xml version='1.0' encoding='utf-8'?>
 <resources>
     <string name="nav_home">मेरी रसोई</string>
     <string name="nav_recipes">रेसिपी बुक</string>
@@ -59,11 +58,11 @@
     <string name="ui_demo_recipes_are_original_exampl_069377" formatted="false">डेमो रेसिपी मूल उदाहरण हैं। डेमो डेटा तभी जोड़ा जाता है जब आप इसे खाली रसोई में चुनते हैं।</string>
     <string name="ui_dietary_tags_comma_separated_7222ad" formatted="false">आहार टैग · अल्पविराम से अलग किया गया</string>
     <string name="ui_difficulty_be4413" formatted="false">कठिनाई</string>
-    <string name="ui_dishnest_0_1_0_development_previ_c14494" formatted="false">डिशनेस्ट 0.1.0 · विकास पूर्वावलोकन\nरेसिपी सहेजें. भोजन की योजना बनाएं. हाथों से मुक्त होकर खाना पकाएं।</string>
+    <string name="ui_dishnest_0_1_0_development_previ_c14494" formatted="false">DishNest 0.1.0 · विकास पूर्वावलोकन\nरेसिपी सहेजें। भोजन की योजना बनाएँ। बिना हाथ लगाए पकाएँ।</string>
     <string name="ui_dishnest_80ec64" formatted="false">DishNest</string>
     <string name="ui_explore_a_demo_kitchen_6bdc4e" formatted="false">एक डेमो किचन का अन्वेषण करें</string>
-    <string name="ui_explore_dishnest_b5a56c" formatted="false">डिशनेस्ट का अन्वेषण करें</string>
-    <string name="ui_explore_dishnest_premium_5a187f" formatted="false">डिशनेस्टप्रीमियम का अन्वेषण करें</string>
+    <string name="ui_explore_dishnest_b5a56c" formatted="false">DishNest देखें</string>
+    <string name="ui_explore_dishnest_premium_5a187f" formatted="false">DishNest Premium देखें</string>
     <string name="ui_explore_premium_7a1440" formatted="false">प्रीमियम एक्सप्लोर करें →</string>
     <string name="ui_export_json_backup_0db468" formatted="false">JSON बैकअप निर्यात करें</string>
     <string name="ui_export_recipe_book_as_text_f6ad1f" formatted="false">रेसिपी पुस्तक को पाठ के रूप में निर्यात करें</string>

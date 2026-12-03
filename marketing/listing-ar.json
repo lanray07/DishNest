@@ -1,0 +1,51 @@
+{
+  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "locale": "ar",
+  "title": "DishNest - وصفات وتخطيط وجبات وقائمة تسوق",
+  "short_description": "احفظ وصفاتك، وخطّط لوجبات الأسبوع، وأنشئ قائمة التسوق وتابع مخزون المطبخ. اقرأ وصفاتك المحفوظة دون إنترنت واطبخ خطوة بخطوة.",
+  "full_description": "اجمع وصفاتك وصورها وملاحظاتك في مكان واحد. يساعدك DishNest على تنظيم وجباتك وقائمة التسوق ومخزون المطبخ، مع الاحتفاظ ببيانات المطبخ على جهازك.\n\nدفتر وصفاتك الشخصي\nالوصفات والصور والملاحظات معًا.\n\nخطط لوجبات الأسبوع\nعدّل الحصص ونظّم أسبوعك.\n\nتسوق حسب خطتك\nاجمع المكونات واطرح الكميات المتوفرة.\n\nاطبخ خطوة بخطوة\nتحكم باللمس وتعليمات منطوقة ومؤقتات.\n\nراجع الوصفات المستوردة\nاستيراد Premium؛ قراءة الصور للنص الإنجليزي فقط.\n\nتابع مخزون مطبخك\nكميات ومواعيد مراجعة وتذكيرات اختيارية.\n\nوصفاتك على جهازك اللوحي\nاقرأ الوصفات المحفوظة دون اتصال.\n\nوقت أكثر لطعام طيب\nالقوالب والخطط الإضافية تتطلب Premium.\n\nلا يوجد تسجيل أو إعلان أو نقل تحليلات. تبقى الوصفات وبيانات المطبخ على هذا الجهاز. يعمل التعرف على الصور باللغة الإنجليزية على الجهاز. يقوم استيراد موقع الويب بالاتصال بالموقع المطلوب وإعادة التوجيه. الصوت هو الضغط والتحدث؛ قد يقوم مزود الكلام الخاص بك بمعالجة الصوت عبر الإنترنت. لا يقوم DishNest بتخزين الصوت الخام. عند التهيئة، ترسل الفواتير معرفات مستخدم أمازون والإيصالات إلى خدمة التحقق وأمازون؛ يتم تخزين الإيصالات الموقعة بشكل خاص لاستعادتها والوصول إليها دون اتصال بالإنترنت. النسخ الاحتياطي السحابي غير متصل.\n\nتشمل النسخة المجانية حتى 25 وصفة وخطة وجبات واحدة. يتيح Premium المزيد من الوصفات والاستيراد والقوالب والخطط الإضافية ودمج قوائم التسوق. اختر شراء الوصول مدى الحياة أو اشتراكًا شهريًا أو سنويًا. تحقّق من عرض Amazon وسعره قبل التأكيد.\n\nيتم تجديد الاشتراكات من خلال أمازون حتى يتم إلغاؤها في إعدادات اشتراك أمازون الخاصة بك. تعرض أمازون السعر المطبق وفترة الفاتورة وأي عرض قبل التأكيد. الشراء مدى الحياة هو دفعة واحدة. لا وعدت DishNest بأي تجربة.",
+  "feature_bullets": [
+    "دفتر وصفاتك الشخصي: الوصفات والصور والملاحظات معًا.",
+    "خطط لوجبات الأسبوع: عدّل الحصص ونظّم أسبوعك.",
+    "تسوق حسب خطتك: اجمع المكونات واطرح الكميات المتوفرة.",
+    "تابع مخزون مطبخك: كميات ومواعيد مراجعة وتذكيرات اختيارية.",
+    "اطبخ خطوة بخطوة: تحكم باللمس وتعليمات منطوقة ومؤقتات."
+  ],
+  "keywords": [
+    "وصفات",
+    "كتاب وصفات",
+    "تخطيط وجبات",
+    "قائمة تسوق",
+    "مخزون المطبخ",
+    "طبخ",
+    "مؤقت مطبخ",
+    "وصفات دون إنترنت"
+  ],
+  "release_notes": "الوضع الداكن حسب إعداد النظام، ومزيد من اللغات، وتحسين أدوات الطهي مع النص الكبير. توضيح بديل اللمس عند عدم توفر التعرف على الكلام.",
+  "support_contact": "https://github.com/lanray07/DishNest/issues",
+  "support_email": "banksmi@mail.com",
+  "privacy_policy_url": "https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt",
+  "website_url": "https://github.com/lanray07/DishNest",
+  "amazon_listing_url": null,
+  "updated_at": "2026-12-03",
+  "draft_notes": {
+    "publication_permitted": false,
+    "console_entered": false,
+    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "required_publisher_inputs": [
+      "Native language and legal/privacy approval",
+      "Verified data-preserving exact production APK hardware tests and signing-key recovery",
+      "Remaining real Amazon purchase lifecycle evidence",
+      "Final live store forms, terms and publisher export certification"
+    ],
+    "native_language_approved": false,
+    "localized_artwork_approved": false,
+    "console_verified_after_reload": false,
+    "localized_artwork_prepared": true,
+    "localized_artwork_console_entered": false,
+    "previous_console_entry_retained": false,
+    "store_locale_availability_verified": false,
+    "keyword_basis": "Intent-based copy; search volume and ranking are not verified",
+    "previous_artwork_console_entry_retained": false
+  }
+}

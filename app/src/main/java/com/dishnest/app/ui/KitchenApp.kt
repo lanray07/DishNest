@@ -80,7 +80,7 @@ fun KitchenApp(vm: KitchenViewModel = viewModel()) {
             snackbarHost = { SnackbarHost(snackbar) },
             bottomBar = {
                 if (!wide && !cooking)
-                    NavigationBar(containerColor = Color.White) {
+                    NavigationBar(containerColor = MaterialTheme.colorScheme.surface) {
                         navigation.forEach { n ->
                             NavigationBarItem(
                                 selected = screen == n.id,
@@ -100,7 +100,7 @@ fun KitchenApp(vm: KitchenViewModel = viewModel()) {
                     Column(
                         Modifier.width(210.dp)
                             .fillMaxHeight()
-                            .background(Color(0xFFF0F1E9))
+                            .background(MaterialTheme.colorScheme.surfaceVariant)
                             .padding(20.dp),
                         verticalArrangement = Arrangement.spacedBy(8.dp),
                     ) {
@@ -132,12 +132,12 @@ fun KitchenApp(vm: KitchenViewModel = viewModel()) {
                                     Icon(
                                         n.icon,
                                         null,
-                                        tint = if (active) Color.White else Muted,
+                                        tint = if (active) MaterialTheme.colorScheme.onPrimary else Muted,
                                         modifier = Modifier.size(21.dp),
                                     )
                                     Text(
                                         stringResource(n.label),
-                                        color = if (active) Color.White else Ink,
+                                        color = if (active) MaterialTheme.colorScheme.onPrimary else Ink,
                                         style = MaterialTheme.typography.labelLarge,
                                     )
                                 }
@@ -422,7 +422,7 @@ fun SoftCard(modifier: Modifier = Modifier, content: @Composable ColumnScope.() 
     Surface(
         modifier,
         border = BorderStroke(1.dp, Line),
-        color = Color.White,
+        color = MaterialTheme.colorScheme.surface,
         shape = RoundedCornerShape(18.dp),
     ) {
         Column(Modifier.padding(20.dp), content = content)
@@ -475,9 +475,9 @@ fun FoodImage(recipe: Recipe, modifier: Modifier = Modifier) {
         Box(
             modifier.background(
                 when (recipe.collection) {
-                    "Quick Meals" -> Color(0xFFEADFCB)
-                    "Batch Cooking" -> Color(0xFFEAD6CB)
-                    else -> Color(0xFFE5EADF)
+                    "Quick Meals" -> MaterialTheme.colorScheme.secondaryContainer
+                    "Batch Cooking" -> MaterialTheme.colorScheme.tertiaryContainer
+                    else -> MaterialTheme.colorScheme.primaryContainer
                 }
             ),
             contentAlignment = Alignment.Center,
@@ -499,7 +499,7 @@ fun RecipeCard(
         onClick = onClick,
         modifier = modifier,
         border = BorderStroke(1.dp, Line),
-        color = Color.White,
+        color = MaterialTheme.colorScheme.surface,
         shape = RoundedCornerShape(16.dp),
     ) {
         Column {
@@ -512,7 +512,7 @@ fun RecipeCard(
                             Modifier.align(Alignment.TopEnd)
                                 .padding(8.dp)
                                 .size(34.dp)
-                                .background(Color.White, RoundedCornerShape(50)),
+                                .background(MaterialTheme.colorScheme.surface, RoundedCornerShape(50)),
                     ) {
                         Icon(
                             if (r.favourite) Icons.Outlined.Favorite
@@ -609,7 +609,7 @@ fun HomeScreen(
             else
                 BoxWithConstraints {
                     val wide = maxWidth >= 620.dp
-                    Surface(color = Color(0xFFE9EDDF), shape = RoundedCornerShape(22.dp)) {
+                    Surface(color = MaterialTheme.colorScheme.tertiaryContainer, shape = RoundedCornerShape(22.dp)) {
                         if (wide)
                             Row(Modifier.height(IntrinsicSize.Min)) {
                                 HeroCopy(hero, planned.isNotEmpty(), onCook, Modifier.weight(1f))
@@ -754,7 +754,7 @@ private fun Stat(
         onClick = onClick,
         modifier = modifier,
         shape = RoundedCornerShape(14.dp),
-        color = Color.White,
+        color = MaterialTheme.colorScheme.surface,
         border = BorderStroke(1.dp, Line),
     ) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {

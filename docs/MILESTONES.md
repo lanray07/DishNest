@@ -18,3 +18,7 @@ Executed Gradle targets include `wrapper`, `:app:assembleDebug`, `:app:assembleR
 The next release priorities are the explicitly recorded remaining product scope, publisher-owned Amazon/verifier configuration, native language approval, physical Fire/accessibility tests and approved hardware screenshots. Current authoritative evidence and blockers are generated in `docs/RELEASE_READINESS.md` and `artifacts/submission-readiness.json`. Publication and public website deployment are prohibited by the current user instruction.
 
 Local readiness continuation adds photo-inclusive ZIP backups, transactional restore/export, reference-aware photo cleanup, combined recipe filters, persisted meal swaps, exact voice command dictionaries and environment-only signing preparation. Source commits and GitHub pushes are authorized; app deployment and store submission remain prohibited. See the generated readiness report for executed evidence and remaining scope.
+
+## December continuation
+
+The current revision adds system dark mode and completes technical resources for all 19 priority locale variants, including native-script demo data, voice command examples and 19 local store listing drafts. New regression suites cover priority-language parsing, system themes/contrast and large-font missing-voice fallback. Refer to current generated readiness evidence for actual build/device results. Neither resource completeness nor a production-signed binary closes native-language, legal, Amazon lifecycle or exact production hardware gates.

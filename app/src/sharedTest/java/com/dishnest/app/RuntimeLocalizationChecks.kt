@@ -11,7 +11,7 @@ import org.junit.Assert.*
 /** The same checks run on host resources and the real Fire resource/number-format runtime. */
 object RuntimeLocalizationChecks {
     fun allLocales(context: Context) {
-        val locales = listOf("en-US", "en-GB", "de", "es", "fr", "it", "pt-BR", "pt-PT", "nl", "pl", "ar", "hi")
+        val locales = com.dishnest.app.platform.AppLanguages.choices.keys
         val privateText = "My recipe · وصفتي · मेरी रेसिपी"
         for (tag in locales) {
             val resources = context.createConfigurationContext(Configuration(context.resources.configuration).apply {

@@ -14,6 +14,8 @@ object AppLanguages {
         "es" to "Español", "fr" to "Français", "de" to "Deutsch", "it" to "Italiano",
         "pt-BR" to "Português (Brasil)", "pt-PT" to "Português (Portugal)",
         "nl" to "Nederlands", "pl" to "Polski", "ar" to "العربية", "hi" to "हिन्दी",
+        "ja" to "日本語", "ko" to "한국어", "zh-Hans" to "简体中文", "zh-Hant" to "繁體中文",
+        "tr" to "Türkçe", "id" to "Bahasa Indonesia", "sv" to "Svenska",
     )
 
     private fun preferences(context: Context) = context.getSharedPreferences("app_language", Context.MODE_PRIVATE)

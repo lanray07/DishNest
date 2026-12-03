@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-03T18:38:19.713653+00:00",
+  "originalApkMatched": true,
+  "ownerWasUnregistered": true,
+  "ownerStorageWasEmpty": true,
+  "originalRegistrationRecoveredWithoutUninstall": true,
+  "encryptedBackupSha256": "22563acf4c67a289ebc151b268c00e21d0f298edd04b2d60d2922678431441fb",
+  "nativeSqliteIntegrity": true,
+  "ownerPersistentFilesExact": true,
+  "persistentFiles": 5,
+  "otherProfileModified": false,
+  "ordinaryAppLaunched": false,
+  "androidManagedStateVerified": false,
+  "productionApkInstalled": false,
+  "publicSubmissionPerformed": false
+}

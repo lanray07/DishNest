@@ -1,8 +1,8 @@
 {
-  "testedAt": "2026-11-12T14:14:48.851929+00:00",
+  "testedAt": "2026-12-03T19:16:25.706062+00:00",
   "packageId": "com.dishnest.app.qa",
   "passed": true,
-  "controllerSha256": "181b4cd2643367008c1cfa08d02ac69fe815625dafde0b486cd7b81698222485",
+  "controllerSha256": "65f8a3f8b16acfbfe8366f370f93baea2157224bca154f091f7efa7833fb8353",
   "helperSha256": "bb95ba7037db13f27afe1997d521df8abe6f665b3ab3973b9e63c35d7a10f528",
   "ordinaryAppModified": false,
   "paidServicesEnabled": false,
@@ -20,17 +20,28 @@
     "jsonProviderRoundTrip": true,
     "zipProviderRoundTrip": true
   },
-  "nullRootRetries": 175,
+  "nullRootRetries": 106,
   "refusalFramesSha256": {
-    "artifacts/screens/fire-document-nonempty-json-refusal.png": "023e6a1ebded1515de48f40c1f2bd266adbecfbef5d35b7373f087af5f5a671f",
-    "artifacts/screens/fire-document-nonempty-zip-refusal.png": "251e63f3db71eca04f4561d2a13625908952122d32011683b897bac07469e193"
+    "artifacts/screens/fire-document-nonempty-json-refusal.png": "c8af229057d0fee72e0e3f33ff20d705f1c200fb03c8409b628a1fde65070c94",
+    "artifacts/screens/fire-document-nonempty-zip-refusal.png": "c8af229057d0fee72e0e3f33ff20d705f1c200fb03c8409b628a1fde65070c94"
   },
+  "roundTripVerification": "All exported SQLite tables and fields, insertion-order independent",
+  "roundTripTables": [
+    "recipes",
+    "meals",
+    "pantry",
+    "shopping",
+    "templates",
+    "plans"
+  ],
+  "backupStateHelperSha256": "68866f22d9b90b30a10ecdeec3546c9d24995fd80e7dc37c55f4436a80573802",
   "ocrHelperSha256": "111643dcbdeff434402466280f740dc8c7ffedac599d5d029f1de29efd4c4eb6",
   "model": "KFTRWI",
-  "apkSha256": "481a9b8f9edcc690efc7a0d0ae8c78f99110ffb88e05b4ff5df72a3bc3475c62",
-  "instrumentationApkSha256": "d5a7fcf75d339f43ebabbfb611838718e3e52efe966360192ecf9d3076d9910d",
+  "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
+  "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
   "installedApksVerified": true,
-  "seedTraceSha256": "b9e00eacb7ab19b864dc780cf0dd3c3e29acea06f562327e8fd435023f4447a6",
+  "seedTraceSha256": "7eb5562f64ad52c82fa8a0d1cf03b355f1bac4e2ea22b311d0795df1fc1dd41b",
+  "qaColdRestartsBeforeDeletion": 2,
   "backupCoverage": {
     "recipes": 4,
     "meals": 5,

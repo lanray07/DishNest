@@ -71,7 +71,7 @@ class AppLanguagesTest {
             }
         }
         assertEquals(AppLanguages.choices.keys, advertised)
-        assertEquals(12, AppLanguages.choices.size)
+        assertEquals(19, AppLanguages.choices.size)
         for (tag in AppLanguages.choices.keys) {
             context.getSharedPreferences("app_language", 0).edit().putString("tag", tag).commit()
             val translated = AppLanguages.localized(context)
@@ -83,6 +83,19 @@ class AppLanguagesTest {
         catch (_: IllegalArgumentException) { }
         context.getSharedPreferences("app_language", 0).edit().putString("tag", "xx-private").commit()
         assertEquals("", AppLanguages.selected(context))
+    }
+
+    @Test fun priorityLocalesResolveTheirOwnLabelsAndChineseScriptsStayDistinct() {
+        val homes=mapOf("ja" to "ホーム", "ko" to "홈", "zh-Hans" to "首页", "zh-Hant" to "首頁",
+            "tr" to "Ana sayfa", "id" to "Beranda", "sv" to "Hem")
+        for ((tag, label) in homes) {
+            val config=android.content.res.Configuration(context.resources.configuration).apply {
+                setLocale(java.util.Locale.forLanguageTag(tag))
+            }
+            val resources=context.createConfigurationContext(config).resources
+            assertEquals(tag,label,resources.getString(R.string.nav_home))
+            assertFalse(tag,resources.getQuantityString(R.plurals.recipe_count,2,2).contains("recipes"))
+        }
     }
 
 

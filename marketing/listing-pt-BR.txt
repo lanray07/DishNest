@@ -1,6 +1,6 @@
 DISHNEST - LOCAL STORE LISTING DRAFT
-Saved in Amazon console as a draft; not approved for submission.
-Updated 2026-10-18.
+Not entered in the console; not approved for submission.
+Updated 2026-12-03.
 
 Display title
 DishNest - Receitas, cardápio e lista de compras
@@ -27,7 +27,7 @@ Confira o texto importado, dados de sites de receitas compatíveis ou texto impr
 ARMAZENAMENTO LOCAL SEM CONTA
 Mantenha receitas, planos e listas localmente, sem cadastro nem anúncios. Exporte backups JSON ou ZIP com fotos das receitas. Restaure em uma cozinha vazia; você controla os arquivos exportados.
 
-As compras da Amazon estão desativadas nesta prévia de desenvolvimento. Mais de 25 receitas, importações, modelos, planos adicionais e compras combinadas exigem Premium. As ofertas e os preços Premium ainda não estão disponíveis nesta versão.
+A versão gratuita inclui até 25 receitas e um plano de refeições. O Premium oferece mais receitas, importações, modelos, planos adicionais e listas de compras combinadas. Escolha uma compra de acesso vitalício ou uma assinatura mensal ou anual. As assinaturas se renovam até o cancelamento pela Amazon. O preço local e o período são exibidos antes da confirmação. Não há promessa de teste gratuito.
 
 Product feature bullets
 Salve receitas, fotos, favoritos e anotações em um livro com busca
@@ -40,7 +40,7 @@ Keywords
 receitas, cardápio, refeições, planejamento, compras, lista, despensa, cozinha, culinária, temporizador, offline
 
 Release notes
-Development preview. See testing instructions and readiness checklist before release.
+Modo escuro do sistema, mais idiomas e controles de preparo melhores com texto grande. Alternativa por toque mais clara sem reconhecimento de voz.
 
 Website URL
 https://github.com/lanray07/DishNest
@@ -52,8 +52,7 @@ Privacy policy URL (draft policy)
 https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt
 
 Publisher fields still required
-Publisher legal identity and final service operator disclosures
-Approved production billing setup, prices and terms
-Publisher-signed release APK and exact device verification
-Export-compliance certification by the publisher
-Native-approved translations and final hardware screenshots
+Native language and legal/privacy approval
+Verified data-preserving exact production APK hardware tests and signing-key recovery
+Remaining real Amazon purchase lifecycle evidence
+Final live store forms, terms and publisher export certification

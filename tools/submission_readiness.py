@@ -11,6 +11,7 @@ from fire_layout_evidence import verify as verify_layout
 from fire_document_evidence import verify as verify_documents
 from fire_settings_evidence import verify as verify_fire_settings
 from production_candidate_evidence import verify as verify_production_candidate
+from product_scope_evidence import verify as verify_core_product
 ROOT=Path(__file__).resolve().parents[1]
 checks=[]
 def check(name,passed,evidence,remaining=''):
@@ -33,6 +34,14 @@ for suffix, name in [('ReadinessDataTest', 'Restore, photo archive and planner d
     selected = [suite for suite in suites if suite.get('name', '').endswith(suffix)]
     passed = bool(selected) and all(int(s.get('tests', 0)) > 0 and int(s.get('failures', 0)) + int(s.get('errors', 0)) == 0 for s in selected)
     check(name, passed, f'app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.{suffix}.xml', 'Run the current complete host test suite')
+for suffix, count, name in [('ThemeUiTest', 3, 'System light and dark mode'),
+                            ('PriorityLocaleTest', 4, 'Priority-language cooking and quantity grammar'),
+                            ('VoiceFallbackUiTest', 2, 'Missing voice provider and large-text cooking')]:
+    selected = [suite for suite in suites if suite.get('name', '').endswith('.' + suffix)]
+    passed = verify_build() and len(selected) == 1 and int(selected[0].get('tests', 0)) >= count and all(
+        int(selected[0].get(k, 0)) == 0 for k in ('failures', 'errors', 'skipped'))
+    check(name, passed, f'app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.{suffix}.xml',
+          'Run the current full host suite; native and hardware approval remain separate')
 from local_settings_evidence import verify as verify_settings
 check('Local language picker and privacy controls',verify_settings(),'artifacts/local-settings-qa.json','Run the complete host suite, record build provenance and run tools/local_settings_evidence.py')
 check('Fire language picker and privacy controls',verify_fire_settings(read_json('artifacts/fire-settings-qa.json')),'artifacts/fire-settings-qa.json','Verify French/Arabic cold language persistence, translated accessible usage labels, device-language reset and real QA deletion/consent UI; preserve ordinary app data and restore settings')
@@ -92,7 +101,7 @@ native_fire=read_json('artifacts/fire-native-qa.json')
 native_fire_current=all((ROOT/path).is_file() and native_fire.get(key)==digest(ROOT/path) for path,key in [
     ('app/build/outputs/apk/qa/app-qa.apk','apkSha256'),
     ('app/build/outputs/apk/androidTest/qa/app-qa-androidTest.apk','instrumentationApkSha256'),
-    ('tools/run_fire_native_checks.py','controllerSha256')])
+    ('tools/run_fire_native_checks.py','controllerSha256'), ('tools/fire_data_guard.py','dataGuardSha256')])
 native_fire_passed=native_fire_current and native_fire.get('passed') is True and native_fire.get('passedTests',0)>=6 and native_fire.get('installedApksVerified') is True and native_fire.get('ordinaryDataHashesUnchanged') is True
 check('Physical Fire native components',native_fire_passed or (fire_current and fire.get('passedTests', fire.get('tests', 0) if fire.get('passed') else 0) >= 4),'artifacts/fire-native-qa.json; artifacts/fire-device-qa.json','Run native SQLite, image/archive, OCR fixture and resource tests on the current APK')
 check('Physical Fire instrumentation smoke',fire.get('passed') is True and fire_current,'artifacts/fire-device-qa.json','Native tests passed; unlock the secure Fire display to rerun the UI smoke suite' if fire.get('uiBlocker') else 'Run the native/UI smoke suite on the selected device with the current isolated QA APK')
@@ -116,8 +125,8 @@ inventory=read_json('docs/dependencies/runtime-inventory.json')
 check('Resolved dependency inventory',bool(inventory.get('components')) and all(c.get('licenses') for c in inventory['components']),'docs/dependencies/runtime-inventory.json','Generate from exact releaseRuntimeClasspath and resolve missing licence declarations')
 check('Licensing/privacy approval',False,'THIRD_PARTY_NOTICES.md','Publisher O. Bankole confirmed; approval of distribution obligations, production service-operation details and privacy disclosures remains pending')
 check('Publisher-signed release device test',False,'artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json','Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Secure portable signing-key recovery and exact production hardware coverage remain pending.')
-check('Final store and website metadata',False,'marketing/amazon-console-draft.json','Current artwork in all seven offered locales was reloaded and byte-matched to the local files; prior receipts remain versioned. Native/legal/commercial approval, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending')
-check('Remaining product scope',False,'docs/RELEASE_READINESS.md','Complete the explicitly listed outstanding app features and integration checks')
+check('Final store and website metadata',False,'marketing/amazon-console-draft.json','Refreshed 19-language local listings and artwork require console synchronization; October upload receipts are historical. Native/legal/commercial approval, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending')
+check('Core product implementation',verify_core_product(),'artifacts/core-product-qa.json; docs/PRODUCT_ACCEPTANCE.md','Verify executed core implementation tests and isolated Fire flows. Full provider/device, language and commercial approvals remain separate release gates.')
 result={'generatedAt':datetime.now(timezone.utc).isoformat(),'submission_ready':all(c['status']=='passed' for c in checks),
  'publishing_permitted':False,'git_push_permitted':True,'publication':'Private LAT explicitly authorized and submitted; public store release remains conditional on every readiness gate; website deployment not authorized; source commits and GitHub pushes authorized','checks':checks}
 (ROOT/'artifacts/submission-readiness.json').write_text(json.dumps(result,indent=2),encoding='utf-8')

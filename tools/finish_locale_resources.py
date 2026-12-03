@@ -42,9 +42,7 @@ if __name__=='__main__':
         file=ROOT/f'app/src/main/res/values-{qualifier}/strings.xml'
         plural=ET.parse(file).getroot().findall('plurals') if file.exists() else []
         if not plural:
-            p=ET.Element('plurals',{'name':'recipe_count'})
-            for category in ['one','other']:ET.SubElement(p,'item',{'quantity':category}).text='%d रेसिपी'
-            plural=[p]
+            raise ValueError(f'Localized plural resources are required for {qualifier}; generate or author them first')
         out.extend(ET.tostring(p,encoding='unicode') for p in plural)
         out.append('</resources>')
         file.parent.mkdir(exist_ok=True);file.write_text('\n'.join(out)+'\n',encoding='utf-8')

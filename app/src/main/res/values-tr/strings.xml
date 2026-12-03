@@ -1,0 +1,389 @@
+<resources>
+    <string name="nav_home">Ana sayfa</string>
+    <string name="nav_recipes">Tarifler</string>
+    <string name="nav_plan">Yemek planı</string>
+    <string name="nav_shop">Alışveriş</string>
+    <string name="nav_pantry">Kiler</string>
+    <string name="nav_settings">Ayarlar</string>
+    <string name="greeting">Küçük bir planlama. Çok daha fazla mutluluk.</string>
+    <string name="save">Kaydet</string>
+    <string name="cancel">İptal</string>
+    <string name="delete">Sil</string>
+    <string name="add_recipe">Tarif ekle</string>
+    <string name="search">Tariflerinizi arayın</string>
+    <string name="cook">Pişirmeye başla</string>
+    <string name="next">Sonraki adım</string>
+    <string name="previous">Önceki adım</string>
+    <string name="empty_recipes">Bir sonraki favoriniz burada başlıyor.</string>
+    <string name="empty_hint">Bir tarif kaydedin ve kendinizi evinizdeymiş gibi hissedin.</string>
+    <string name="premium">DishNest Premium</string>
+    <string name="ui_a_calmer_week_188aa5" formatted="false">Daha sakin bir hafta</string>
+    <string name="ui_a_clean_slate_cc5380" formatted="false">Temiz bir sayfa</string>
+    <string name="ui_a_fresh_page_in_your_recipe_book_91f362" formatted="false">Tarif kitabınızda yeni bir sayfa</string>
+    <string name="ui_a_good_shop_starts_with_a_plan_dfb246" formatted="false">İyi bir mağaza bir planla başlar</string>
+    <string name="ui_a_little_description_e30ea8" formatted="false">Küçük bir açıklama</string>
+    <string name="ui_a_little_extra_for_your_kitchen_57e0a8" formatted="false">Mutfağınız için biraz ekstra.</string>
+    <string name="ui_a_little_extra_room_for_the_way__59991a" formatted="false">Biraz ekstra oda\npişirme şekliniz için.</string>
+    <string name="ui_a_little_inspiration_4c35e1" formatted="false">Küçük bir ilham</string>
+    <string name="ui_a_little_less_waste_b8146c" formatted="false">Biraz daha az atık</string>
+    <string name="ui_a_little_pantry_check_goes_a_lon_d0a60c" formatted="false">Küçük bir kiler kontrolü çok işe yarar.</string>
+    <string name="ui_active_timers_will_continue_you__ab36a2" formatted="false">Etkin zamanlayıcılar devam edecek. Bunları yönetmek için pişirme moduna dönebilirsiniz.</string>
+    <string name="ui_add_a_meal_fe642f" formatted="false">Yemek ekle</string>
+    <string name="ui_add_item_d1a0b3" formatted="false">Öğe ekle</string>
+    <string name="ui_add_recipe_8d014e" formatted="false">Tarif ekle</string>
+    <string name="ui_add_timer_5a6dfa" formatted="false">Zamanlayıcı ekle</string>
+    <string name="ui_all_done_in_the_kitchen_a5b557" formatted="false">Her şey mutfakta mı yapıldı?</string>
+    <string name="ui_always_check_quantities_serving__0d0645" formatted="false">Her zaman miktarları, porsiyon boyutunu, zamanlamaları ve talimatları orijinaline göre kontrol edin.</string>
+    <string name="ui_back_to_kitchen_901962" formatted="false">Mutfağa dönüş</string>
+    <string name="ui_background_alerts_may_be_delayed_84d690" formatted="false">Arka plan uyarıları cihazın güç ayarları nedeniyle gecikebilir.</string>
+    <string name="ui_cancel_19766e" formatted="false">İptal</string>
+    <string name="ui_check_date_yyyy_mm_dd_optional_ebbc43" formatted="false">Tarihi kontrol et · YYYY-AA-GG (isteğe bağlı)</string>
+    <string name="ui_check_recipe_suitability_and_all_e97821" formatted="false">Pişirmeden önce tarifin uygunluğunu ve alerjenleri kendiniz kontrol edin.</string>
+    <string name="ui_choose_photo_9c5bb7" formatted="false">Fotoğraf seç</string>
+    <string name="ui_clear_this_week_0389b3" formatted="false">Bu hafta temiz mi?</string>
+    <string name="ui_clear_week_32148a" formatted="false">Haftayı temizle</string>
+    <string name="ui_collected_with_love_4b0a34" formatted="false">Sevgiyle toplandı</string>
+    <string name="ui_collection_7b7907" formatted="false">Koleksiyon</string>
+    <string name="ui_cook_minutes_8b80a8" formatted="false">Dakika pişirin</string>
+    <string name="ui_copy_previous_week_d774bf" formatted="false">Önceki haftayı kopyala</string>
+    <string name="ui_correct_recognised_text_add_ingr_2bc536" formatted="false">Tanınan metni düzeltin · Malzemeler ve Yöntem başlıklarını ekleyin</string>
+    <string name="ui_cuisine_6814ff" formatted="false">Mutfak</string>
+    <string name="ui_cuisine_leave_blank_for_any_1adbae" formatted="false">Mutfak · herhangi biri için boş bırakın</string>
+    <string name="ui_dates_are_reminders_to_check_you_fdb98c" formatted="false">Tarihler, yemeğinizi ve ambalajını kontrol etmenizi hatırlatır; bunlar güvenliğin garantisi değildir.</string>
+    <string name="ui_delete_all_kitchen_data_013193" formatted="false">Tüm mutfak verilerini sil</string>
+    <string name="ui_delete_all_kitchen_data_3aa3db" formatted="false">Tüm mutfak verileri silinsin mi?</string>
+    <string name="ui_delete_e2d0a5" formatted="false">Sil</string>
+    <string name="ui_delete_this_recipe_4a5731" formatted="false">Bu tarif silinsin mi?</string>
+    <string name="ui_demo_kitchen_e41a43" formatted="false">Demo mutfak</string>
+    <string name="ui_demo_recipes_are_original_exampl_069377" formatted="false">Demo tarifler orijinal örneklerdir. Demo verileri yalnızca boş bir mutfakta seçtiğinizde eklenir.</string>
+    <string name="ui_dietary_tags_comma_separated_7222ad" formatted="false">Diyet etiketleri · virgülle ayrılmış</string>
+    <string name="ui_difficulty_be4413" formatted="false">Zorluk</string>
+    <string name="ui_dishnest_0_1_0_development_previ_c14494" formatted="false">DishNest 0.1.0 · Geliştirme önizlemesi\\\\\\\\nTarifleri kaydedin. Yemekleri planlayın. Ellerinizi kullanmadan pişirin.</string>
+    <string name="ui_dishnest_80ec64" formatted="false">DishNest</string>
+    <string name="ui_explore_a_demo_kitchen_6bdc4e" formatted="false">Bir demo mutfağı keşfedin</string>
+    <string name="ui_explore_dishnest_b5a56c" formatted="false">DishNest\\\\\\\\\\\\\\\'i keşfedin</string>
+    <string name="ui_explore_dishnest_premium_5a187f" formatted="false">DishNest Premium\\\\\\\\\\\\\\\'u keşfedin</string>
+    <string name="ui_explore_premium_7a1440" formatted="false">Premium\'u keşfedin →</string>
+    <string name="ui_export_json_backup_0db468" formatted="false">JSON yedeklemesini dışa aktar</string>
+    <string name="ui_export_recipe_book_as_text_f6ad1f" formatted="false">Tarif kitabını metin olarak dışa aktar</string>
+    <string name="ui_export_text_e4c312" formatted="false">Metni dışa aktar</string>
+    <string name="ui_finish_cooking_073c7a" formatted="false">Pişirmeyi bitir</string>
+    <string name="ui_from_this_week_s_plan_d1be4f" formatted="false">Bu haftanın planından</string>
+    <string name="ui_generated_quantities_reflect_pla_61a80d" formatted="false">Oluşturulan miktarlar, planlanan porsiyonları yansıtır ve uyumlu kiler miktarları düşülür. Yeniden oluşturma, manuel öğeleri korur.</string>
+    <string name="ui_give_it_a_little_time_adfe27" formatted="false">Biraz zaman ver</string>
+    <string name="ui_good_food_less_waste_4eb429" formatted="false">İyi yemek, daha az atık</string>
+    <string name="ui_good_recipes_deserve_a_place_to__f1bd5e" formatted="false">İyi tarifler kalacak bir yeri hak eder.</string>
+    <string name="ui_import_2cff9b" formatted="false">İçe Aktarma</string>
+    <string name="ui_import_json_backup_fe0cd1" formatted="false">JSON yedeklemesini içe aktar</string>
+    <string name="ui_import_this_backup_ecd47c" formatted="false">Bu yedekleme içe aktarılsın mı?</string>
+    <string name="ui_import_validates_the_entire_back_86e01c" formatted="false">İçe aktarma, yazmadan önce yedeklemenin tamamını doğrular ve boş bir mutfak gerektirir.</string>
+    <string name="ui_ingredients_87675d" formatted="false">Malzemeler</string>
+    <string name="ui_ingredients_one_per_line_e_g_200_d4d092" formatted="false">Malzemeler · her satıra bir malzeme (ör. 200 g un)</string>
+    <string name="ui_item_name_70d5f4" formatted="false">Öğe adı</string>
+    <string name="ui_keep_a_copy_e53d3b" formatted="false">Bir kopyasını sakla</string>
+    <string name="ui_keep_aggregate_usage_counts_on_t_a9093e" formatted="false">Bu cihazda toplam kullanım sayımlarını tut</string>
+    <string name="ui_keep_cooking_d9de3b" formatted="false">Pişirmeye devam et</string>
+    <string name="ui_keep_my_kitchen_79ce76" formatted="false">Mutfağımı koru</string>
+    <string name="ui_keep_track_of_what_you_already_h_9f24a1" formatted="false">Halihazırda sahip olduklarınızı takip edin.</string>
+    <string name="ui_language_accessibility_24f044" formatted="false">Dil ve erişilebilirlik</string>
+    <string name="ui_let_s_make_something_good_8f500e" formatted="false">Hadi iyi bir şey yapalım</string>
+    <string name="ui_load_demo_kitchen_df8474" formatted="false">Demo mutfağı yükle</string>
+    <string name="ui_made_again_loved_again_f1ebfd" formatted="false">Tekrar yapıldı. Tekrar sevdim.</string>
+    <string name="ui_made_for_the_joy_of_cooking_c83bee" formatted="false">Yemek pişirme keyfi için tasarlandı.</string>
+    <string name="ui_make_it_yours_34ca8a" formatted="false">Senin olsun</string>
+    <string name="ui_make_room_for_good_food_e392e4" formatted="false">İyi yemeğe yer açın</string>
+    <string name="ui_make_shopping_list_ad0a17" formatted="false">Alışveriş listesi oluştur</string>
+    <string name="ui_make_yourself_at_home_a0548a" formatted="false">Kendinizi evinizdeymiş gibi hissedin</string>
+    <string name="ui_maximum_total_minutes_4e76ea" formatted="false">Maksimum toplam dakika</string>
+    <string name="ui_method_one_step_per_line_322349" formatted="false">Hazırlanışı · her satıra bir adım</string>
+    <string name="ui_minutes_1_1440_5357e2" formatted="false">Dakika (1–1440)</string>
+    <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">Kayıt, reklam veya analiz aktarımı yok. Tarifler ve mutfak verileri bu cihazda kalır. İngilizce fotoğraf tanıma cihazda çalışır. Web sitesini içe aktarma, istenen siteyle bağlantı kurar ve yönlendirir. Ses bas-konuş şeklindedir; konuşma sağlayıcınız sesi çevrimiçi olarak işleyebilir. DishNest ham ses saklamaz. Faturalandırma, yapılandırıldığında Amazon kullanıcı ve makbuz tanımlayıcılarını doğrulama hizmetine ve Amazon\\\\\\\\\\\\\\\'a gönderir; imzalı makbuzlar, geri yükleme ve çevrimdışı erişim için özel olarak saklanır. Bulut yedekleme bağlı değil.</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">Abonelikler, Amazon abonelik ayarlarınızda iptal edilene kadar Amazon aracılığıyla yenilenir. Amazon, siz onaylamadan önce geçerli fiyatı, fatura dönemini ve tüm teklifleri gösterir. Ömür boyu satın alma tek bir ödemedir. DishNest tarafından herhangi bir duruşma sözü verilmemektedir.</string>
+    <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">Mutfağınızdan notlar</string>
+    <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">Varsayılan olarak kapalıdır. Sayımlar hiçbir tarif içeriği, ses, isim veya tanımlayıcı içermez. Hiçbir şey aktarılmıyor. Kapatma işlemi bu sayaçları siler. Faturalandırma devre dışıyken satın alma ve deneme dönüşüm sayıları etkin değildir.</string>
+    <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">Bir liste, daha hafif bir mağaza</string>
+    <string name="ui_optional_usage_counts_ea8511" formatted="false">İsteğe bağlı kullanım sayıları</string>
+    <string name="ui_permanently_delete_9003e1" formatted="false">Kalıcı olarak sil</string>
+    <string name="ui_permanently_remove_all_local_rec_62eb3a" formatted="false">Tüm yerel tarifleri, planları, kiler öğelerini, alışveriş öğelerini, şablonları, zamanlayıcıları ve ekli fotoğrafları kalıcı olarak kaldırın. Önce saklamak istediğiniz her şeyi dışa aktarın.</string>
+    <string name="ui_personal_notes_210f34" formatted="false">Kişisel notlar</string>
+    <string name="ui_plan_for_me_c13f33" formatted="false">Benim için plan yap</string>
+    <string name="ui_plan_seven_dinners_a453e5" formatted="false">Yedi akşam yemeği planlayın</string>
+    <string name="ui_planned_premium_features_821e28" formatted="false">Premium özellikler</string>
+    <string name="ui_premium_is_being_prepared_this_d_c133a3" formatted="false">Sınırsız yemek tarifi, yemek tarifi içe aktarma ve yeniden kullanılabilir yemek planı şablonları.</string>
+    <string name="ui_prep_minutes_87773e" formatted="false">Hazırlık dakikaları</string>
+    <string name="ui_privacy_permissions_77c242" formatted="false">Gizlilik ve izinler</string>
+    <string name="ui_quantity_blank_if_unknown_1d8e1a" formatted="false">Miktar · bilinmiyorsa boş</string>
+    <string name="ui_read_a_recipe_photo_on_your_devi_ea83af" formatted="false">Cihazınızda bir tarif fotoğrafı okuyun. Birlikte verilen İngilizce OCR modeli çevrimdışı çalışır; doğruluk fotoğrafa bağlıdır. Resminiz yüklenmedi.</string>
+    <string name="ui_read_step_e03fc7" formatted="false">Adımı okuyun</string>
+    <string name="ui_recipe_name_c343c4" formatted="false">Tarif adı</string>
+    <string name="ui_required_dietary_tag_exact_saved_84dad6" formatted="false">Gerekli diyet etiketi · tam olarak kaydedilen etiket</string>
+    <string name="ui_restore_amazon_purchases_3b7842" formatted="false">Amazon satın alımlarını geri yükleyin</string>
+    <string name="ui_review_every_ingredient_and_step_5bcc99" formatted="false">Kaydetmeden önce her malzemeyi ve adımı gözden geçirin. Eksik porsiyon boyutları ve zamanlamaları girilmelidir; 0 dakikayı yalnızca uygun olduğunda kullanın.</string>
+    <string name="ui_review_structured_recipe_4cf14b" formatted="false">Yapılandırılmış tarifi inceleyin</string>
+    <string name="ui_room_for_more_627976" formatted="false">Daha fazlası için yer var</string>
+    <string name="ui_save_1509f5" formatted="false">Kaydet</string>
+    <string name="ui_save_recipe_5622a7" formatted="false">Tarifi kaydet</string>
+    <string name="ui_save_template_47f72a" formatted="false">Şablonu kaydet</string>
+    <string name="ui_save_this_week_s_rhythm_229a2e" formatted="false">Bu haftanın ritmini kaydedin</string>
+    <string name="ui_servings_32939b" formatted="false">Porsiyon</string>
+    <string name="ui_seven_dinners_from_your_saved_re_db57ba" formatted="false">Kaydedilen tariflerinizden, önce kiler eşleşmeleri olmak üzere yedi akşam yemeği. Bu tamamen cihazınızda çalışır.</string>
+    <string name="ui_share_list_33f118" formatted="false">Paylaşma listesi</string>
+    <string name="ui_source_url_1adf66" formatted="false">Kaynak URL\'si</string>
+    <string name="ui_speech_recognition_and_language__01e307" formatted="false">Konuşma tanıma ve dil desteği cihaza göre değişir. Tüm pişirme adımları ve zamanlayıcılar dokunarak çalışır.</string>
+    <string name="ui_start_timer_4fcf31" formatted="false">Zamanlayıcıyı başlat</string>
+    <string name="ui_tap_to_speak_8e8fa9" formatted="false">Konuşmak için dokunun</string>
+    <string name="ui_template_name_7b905e" formatted="false">Şablon adı</string>
+    <string name="ui_the_app_follows_your_device_s_la_2ed1cc" formatted="false">Uygulama cihazınızın dilini, metin boyutunu ve düzen yönünü takip eder. Arayüz çevirileri, anadili İngilizce olan kişilerin incelemesini bekleyen taslaklardır. Pişirme modu büyük metinler kullanır ve ekranı uyanık tutar.</string>
+    <string name="ui_the_backup_will_be_validated_and_1a7df3" formatted="false">Yedekleme doğrulanacak ve boş bir mutfağa eklenecek. Mevcut verilerin üzerine yazılmayacaktır.</string>
+    <string name="ui_this_also_removes_it_from_planne_c25d45" formatted="false">Bu aynı zamanda onu planlanan öğünlerden de çıkarır. Saklamak istiyorsanız önce bir kopyasını dışa aktarın.</string>
+    <string name="ui_this_cannot_be_undone_export_a_b_dfe37b" formatted="false">Bu geri alınamaz. Devam etmeden önce bir yedeği dışa aktarın.</string>
+    <string name="ui_timer_label_6a43fd" formatted="false">Zamanlayıcı etiketi</string>
+    <string name="ui_today_2b065c" formatted="false">Bugün</string>
+    <string name="ui_under_30_min_c9922c" formatted="false">30 dakikadan az</string>
+    <string name="ui_unit_g_kg_ml_l_tsp_tbsp_6e0535" formatted="false">Birim · g, kg, ml, l, çay kaşığı, yemek kaşığı…</string>
+    <string name="ui_unlimited_recipes_meal_plan_temp_05c133" formatted="false">Doğrulanmış erişim, bilinen herhangi bir aboneliğin sona ermesiyle sınırlı olarak 24 saate kadar önbelleğe alınır. Doğrulamanın süresi dolarsa yeniden bağlanın ve geri yükleyin. Kaydedilen tarifler kullanılabilir durumda kalır.</string>
+    <string name="ui_use_camera_25987b" formatted="false">Kamerayı kullan</string>
+    <string name="ui_use_what_you_have_37fd8b" formatted="false">Sahip olduklarınızı kullanın</string>
+    <string name="ui_validate_and_import_c02c3a" formatted="false">Doğrula ve içe aktar</string>
+    <string name="ui_view_original_source_4dd847" formatted="false">Orijinal kaynağı görüntüle</string>
+    <string name="ui_what_s_in_your_kitchen_577097" formatted="false">Mutfağınızda ne var?</string>
+    <string name="ui_your_everyday_kitchen_f3db1b" formatted="false">GÜNLÜK MUTFAĞINIZ</string>
+    <string name="ui_your_kitchen_beautifully_togethe_45a076" formatted="false">Mutfağınız, güzel bir şekilde bir arada.</string>
+    <string name="ui_your_recipe_book_e5e04f" formatted="false">Tarif kitabınız</string>
+    <string name="ui_your_recipes_and_saved_templates_56c9f9" formatted="false">Tarifleriniz ve kayıtlı şablonlarınız kullanılabilir durumda kalacak.</string>
+    <string name="ui_your_recipes_plans_pantry_and_sh_135c7c" formatted="false">Tarifleriniz, planlarınız, kileriniz ve alışveriş listeniz bu cihazda yayında. JSON yedeklemeleri, eklenen fotoğrafları ve zamanlayıcıları hariç tutar. İhracatı özel bir yerde saklayın.</string>
+    <string name="billing_not_configured">Satın alma işlemlerinin Amazon kataloğunun ve doğrulama hizmetinin yapılandırılması gerekir. Bu yapıda herhangi bir ücret alınamaz.</string>
+    <string name="billing_ready">Amazon hesabı hazır. Fiyatlar Amazon tarafından sağlanmaktadır.</string>
+    <string name="billing_retry">Mağazaya ulaşılamadı. Lütfen tekrar deneyin.</string>
+    <string name="billing_account_unavailable">Amazon\'dan satın alma işlemi yapılamıyor. Desteklenen bir Fire cihazında Amazon\'da oturum açın ve tekrar deneyin.</string>
+    <string name="billing_already_owned">Zaten satın alındı. Satın alma işlemleriniz kontrol ediliyor.</string>
+    <string name="billing_pending">Amazon satın alma onayı bekleniyor. Premium, onay ve doğrulamanın ardından açılacaktır.</string>
+    <string name="billing_unavailable_product">Bu ürün Amazon pazaryerinizde mevcut değil.</string>
+    <string name="billing_purchase_failed">Satın alma işlemi tamamlanmadı. Tekrar deneyebilir veya satın aldığınız ürünleri geri yükleyebilirsiniz.</string>
+    <string name="billing_verification_retry">Doğrulama tamamlanamadı. Mevcut tüm doğrulanmış erişimler, doğrulamanın süresi dolana kadar kalır. Yeniden denemek için geri yükleyin.</string>
+    <string name="billing_active">DishNest Premium aktif.</string>
+    <string name="billing_no_purchases">Bu Amazon hesabı için aktif Premium satın alımı bulunamadı.</string>
+    <string name="premium_required">Bu özellik DishNest Premium gerektirir. Mevcut planları görüntülemek için Ayarlar\\\\\\\\\\\\\\\'ı açın.</string>
+    <string name="premium_features">Sınırsız yemek tarifi, yemek tarifi içe aktarma ve yeniden kullanılabilir yemek planı şablonları.</string>
+    <string name="premium_terms">Abonelikler, Amazon abonelik ayarlarınızda iptal edilene kadar Amazon aracılığıyla yenilenir. Amazon, siz onaylamadan önce geçerli fiyatı, fatura dönemini ve tüm teklifleri gösterir. Ömür boyu satın alma tek bir ödemedir. DishNest tarafından herhangi bir duruşma sözü verilmemektedir.</string>
+    <string name="premium_cache">Doğrulanmış erişim, bilinen herhangi bir aboneliğin sona ermesiyle sınırlı olarak 24 saate kadar önbelleğe alınır. Doğrulamanın süresi dolarsa yeniden bağlanın ve geri yükleyin. Kaydedilen tarifler kullanılabilir durumda kalır.</string>
+    <string name="edition_free">Ücretsiz sürüm · 25 tarif limiti</string>
+    <string name="edition_premium">Premium</string>
+    <string name="copy_0070948938" formatted="false">Sonraki adımı deneyin, bunu tekrarlayın, malzemeleri gösterin veya on dakikaya bir zamanlayıcı ayarlayın.</string>
+    <string name="copy_024950cf2c" formatted="false">Tarifi içe aktar</string>
+    <string name="copy_02a9db66ee" formatted="false">Yinelenen tarif</string>
+    <string name="copy_03ba74aae3" formatted="false">Tarifi inceleyin</string>
+    <string name="copy_04bf79e202" formatted="false">Tarifi sil</string>
+    <string name="copy_073c7a8f10" formatted="false">Pişirmeyi bitir</string>
+    <string name="copy_206e1064b7" formatted="false">Bu tarife talimatlar ekleyin.</string>
+    <string name="copy_2198638b49" formatted="false">Birkaç öğün planlayın, ardından malzemelerini bir araya getirin.</string>
+    <string name="copy_21fbde19cf" formatted="false">Gelecek hafta</string>
+    <string name="copy_241171761e" formatted="false">İyi yemek saklanmaya değerdir.</string>
+    <string name="copy_24486a0cb6" formatted="false">Talimat yok</string>
+    <string name="copy_27809578e7" formatted="false">Tarif metnini yapıştırın</string>
+    <string name="copy_298a9207a7" formatted="false">Sonraki adım</string>
+    <string name="copy_2db80e2a1d" formatted="false">Negatif olmayan bir miktar girin.</string>
+    <string name="copy_2f4ddffe07" formatted="false">Zamanlayıcı duraklatıldı</string>
+    <string name="copy_318c1da8d9" formatted="false">Önceki adım</string>
+    <string name="copy_357d388fdf" formatted="false">Zamanlayıcıyı iptal et</string>
+    <string name="copy_3621a99bef" formatted="false">Favoriyi değiştir</string>
+    <string name="copy_3927421bab" formatted="false">Yemeği veya porsiyonu değiştirin</string>
+    <string name="copy_4304f7be23" formatted="false">Kayıtlı tarifler</string>
+    <string name="copy_477ef9ae15" formatted="false">Düşünceli bir şekilde planlanmış haftanız</string>
+    <string name="copy_47b0904ec9" formatted="false">Web sitesi bağlantısı</string>
+    <string name="copy_481682c207" formatted="false">Tarifi düzenle</string>
+    <string name="copy_48432b3843" formatted="false">Kiler öğesi ekle</string>
+    <string name="copy_49b8bc2c67" formatted="false">Tarif fotoğrafı ekle</string>
+    <string name="copy_4d68fe9e8f" formatted="false">Kamera uygulaması mevcut değil. Bunun yerine bir resim seçin.</string>
+    <string name="copy_553628331c" formatted="false">Sizin mutfağınız, sizin tarzınız</string>
+    <string name="copy_55e1a0c898" formatted="false">Zamanlayıcıyı duraklatın veya devam ettirin</string>
+    <string name="copy_579e329ab4" formatted="false">1\'den 100\'e kadar bir porsiyon boyutunu onaylayın.</string>
+    <string name="copy_591303470a" formatted="false">Bir sonraki mağazanızı biraz daha akıllı hale getirmek için gerekenleri ekleyin.</string>
+    <string name="copy_5ce282fca6" formatted="false">Ailenin Favorileri</string>
+    <string name="copy_5d4570598c" formatted="false">Tarifi paylaş</string>
+    <string name="copy_5ecc81d67a" formatted="false">Dışa aktarma yazılamıyor</string>
+    <string name="copy_640c34133b" formatted="false">Hafta İçi Akşam Yemekleri</string>
+    <string name="copy_66bf733db7" formatted="false">Mikrofon izni reddedildi. Tüm dokunmatik kontroller kullanılabilir durumda kalır.</string>
+    <string name="copy_672e21cbc1" formatted="false">Yedekleme yazılamıyor</string>
+    <string name="copy_68669895ac" formatted="false">Bir öğe adı girin.</string>
+    <string name="copy_6a38c0b66f" formatted="false">Alışveriş listesi dışa aktarıldı</string>
+    <string name="copy_6be2cd1944" formatted="false">Gösterilen malzemeler</string>
+    <string name="copy_74a883a037" formatted="false">Ayarlar</string>
+    <string name="copy_76c65b7344" formatted="false">Tarif içe aktarılamıyor</string>
+    <string name="copy_793b69cce2" formatted="false">Bu haftaki yemekler</string>
+    <string name="copy_7d9eb7acb1" formatted="false">Kapat</string>
+    <string name="copy_7ec446a336" formatted="false">Neye sahip olduğunuzu bilin. Güzel bir şey yap.</string>
+    <string name="copy_86b1fdfa00" formatted="false">Kiler öğesini kaldır</string>
+    <string name="copy_89ca7aafe1" formatted="false">Tüm içerik adları bulundu. Pişirmeden önce miktarları kontrol edin.</string>
+    <string name="copy_89ea751a62" formatted="false">Tarif kitabı dışa aktarıldı</string>
+    <string name="copy_8b566d5081" formatted="false">Mutfağınıza hoş geldiniz</string>
+    <string name="copy_8d014e1c45" formatted="false">Tarif ekle</string>
+    <string name="copy_9328724b4c" formatted="false">Metni yapıştır</string>
+    <string name="copy_93aa52c0ba" formatted="false">Öğün kaldır</string>
+    <string name="copy_97a804fd48" formatted="false">Alışveriş öğesi</string>
+    <string name="copy_9be45213e6" formatted="false">Etkin zamanlayıcı yok</string>
+    <string name="copy_9d3b335d3c" formatted="false">Tarif okunuyor…</string>
+    <string name="copy_9ee92f81e3" formatted="false">Almak için</string>
+    <string name="copy_9f375d0d3d" formatted="false">DishNest alışveriş listesi</string>
+    <string name="copy_9f472a48e0" formatted="false">Bir başlık, Malzemeler başlığı ve Yöntem veya Talimatlar başlığı ekleyin. Eksik hiçbir şey icat edilmeyecek.</string>
+    <string name="copy_9f6ac50566" formatted="false">İşinize yarayacak bir hafta</string>
+    <string name="copy_a0910e26a9" formatted="false">JSON-LD Tarifini, kaydetme izniniz olan genel bir HTTPS sayfasından içe aktarın. Kısıtlanmış sayfalar atlanmaz.</string>
+    <string name="copy_a25d1bda32" formatted="false">DishNest Premium</string>
+    <string name="copy_a6ebea75ab" formatted="false">OCR başlatılamadı.</string>
+    <string name="copy_a985a43f15" formatted="false">Yedekleme dışa aktarıldı (fotoğraflar hariç)</string>
+    <string name="copy_ab00db4db2" formatted="false">Bir tarif adı, malzemeler ve yöntem ekleyin.</string>
+    <string name="copy_ab524fd1c2" formatted="false">Eve bir tarif getir</string>
+    <string name="copy_adda900c1c" formatted="false">İlk tarifinizi kaydedin</string>
+    <string name="copy_b0059bc190" formatted="false">Bir tarif ekleyin veya başka bir arama yapmayı deneyin.</string>
+    <string name="copy_b5b34f89ff" formatted="false">Kiler öğesi</string>
+    <string name="copy_c0f8bbcd41" formatted="false">Önceki hafta</string>
+    <string name="copy_c7bb32b3d5" formatted="false">Tüm tarifler</string>
+    <string name="copy_ca07f55dcb" formatted="false">Hazırlama ve pişirme dakikalarını 0 ile 10080 arasında girin.</string>
+    <string name="copy_ca2fa599a0" formatted="false">Kilerinizde güzel şeyler var</string>
+    <string name="copy_cdc99bac2c" formatted="false">Okunabilir metin bulunamadı. Daha parlak, daha keskin bir fotoğraf deneyin.</string>
+    <string name="copy_cf31825cce" formatted="false">Yedekleme açılamıyor</string>
+    <string name="copy_d11fcfd774" formatted="false">İçerik bulunamadı. Listeyi incelemek için Malzemeler\'e dokunun.</string>
+    <string name="copy_d84eebada9" formatted="false">Fotoğraf</string>
+    <string name="copy_d944203610" formatted="false">Bir öğe ekle</string>
+    <string name="copy_d97d51d370" formatted="false">Favoriler</string>
+    <string name="copy_e2a2406740" formatted="false">İhtiyacınız olan her şey</string>
+    <string name="copy_e39b24993c" formatted="false">Favori</string>
+    <string name="copy_e400521d2f" formatted="false">Sözlü yönlendirmeyi aç/kapat</string>
+    <string name="copy_e5e04f3aa7" formatted="false">Tarif kitabınız</string>
+    <string name="copy_e5fc1da796" formatted="false">Kiler öğesini düzenle</string>
+    <string name="copy_eacb35734f" formatted="false">Tasarım gereği özel. Saklamak senin.</string>
+    <string name="copy_f03f0e4ef3" formatted="false">Biraz daha az “akşam yemeğinde ne var?”</string>
+    <string name="copy_f15ef2ba77" formatted="false">Bildirimler kapalı. Zamanlayıcıları görmek için pişirme modunu açık tutun.</string>
+    <string name="copy_f46668cb02" formatted="false">Tarif fotoğrafını değiştir</string>
+    <string name="copy_f60047d5c0" formatted="false">Resim okunamıyor</string>
+    <string name="copy_ff59fa9de2" formatted="false">DishNest logosu</string>
+    <string name="third_party_notices">Üçüncü taraf bildirimleri</string>
+    <string name="billing_monthly">Aylık abonelik</string>
+    <string name="billing_annual">Yıllık abonelik</string>
+    <string name="billing_one_time">Tek seferlik satın alma</string>
+    <string name="meals_swapped">Yemekler değiştirildi</string>
+    <string name="swap_meals">İki öğünü değiştir</string>
+    <string name="swap_pick">Planlanan iki öğün seç</string>
+    <string name="source_https_required">Kaynak URL\'si https:// ile başlamalıdır.</string>
+    <string name="backup_imported">Yedekleme içe aktarıldı</string>
+    <string name="export_photo_backup">Yedeklemeyi fotoğraflarla birlikte dışa aktarın (ZIP)</string>
+    <string name="import_photo_backup">Fotoğraflı yedeği içe aktar (ZIP)</string>
+    <string name="photo_backup_limits">ZIP, 64 MB\'a kadar yemek tarifi fotoğrafları içerir. İthalat boş bir mutfak gerektirir. Zamanlayıcılar ve satın alma kayıtları hariçtir.</string>
+    <string name="duration_minutes">%1$d dk.</string>
+    <string name="servings_value">Porsiyon: %1$d</string>
+    <string name="prep_value">Hazırlık: %1$s</string>
+    <string name="cook_value">Pişirme: %1$s</string>
+    <string name="step_position">Adım %1$d / %2$d</string>
+    <string name="use_template">%1$s\'i kullanın</string>
+    <string name="check_date_value">Tarihi kontrol et: %1$s</string>
+    <string name="past_date_value">Geçen tarih: %1$s</string>
+    <string name="pantry_match">Kilerdeki içerik adları: %1$d / %2$d</string>
+    <string name="hero_planned">Bugün menüde</string>
+    <string name="hero_saved">Tarif kitabınızdan</string>
+    <string name="hero_inspiration">İyi bir yemek biraz ilhamla başlar.</string>
+    <string name="slot_breakfast">Kahvaltı</string>
+    <string name="slot_lunch">Öğle Yemeği</string>
+    <string name="slot_dinner">Akşam Yemeği</string>
+    <string name="slot_snacks">Atıştırmalıklar</string>
+    <string name="decrease_value">%1$s\'i azaltın</string>
+    <string name="increase_value">%1$s\'i artırın</string>
+    <string name="people_label">Kişi</string>
+    <string name="paused_label">Duraklatıldı</string>
+    <string name="timer_ready">Pişirme zamanlayıcınız hazır.</string>
+    <string name="timer_channel">Pişirme zamanlayıcıları</string>
+    <string name="timer_set">Zamanlayıcı ayarı: %1$s</string>
+    <string name="voice_listening">Dinleniyor…</string>
+    <string name="voice_processing">İşleniyor…</string>
+    <string name="voice_output_unavailable">Konuşma çıkışı kullanılamıyor. Ekrandaki adımı izleyin.</string>
+    <string name="voice_unavailable">Konuşma tanıma kullanılamıyor. Dokunmatik kontrolleri kullanın.</string>
+    <string name="voice_no_match">Hiçbir komut duyulmadı. Tekrar denemek için mikrofona dokunun.</string>
+    <string name="recipe_filters">Tarif filtreleri</string>
+    <string name="any_filter">Herhangi biri</string>
+    <string name="clear_filters">Filtreleri temizle</string>
+    <string name="sort_title">Başlığa göre sırala</string>
+    <string name="sort_recent">Yakın zamanda güncellendi</string>
+    <string name="plan_meals">Yemek planlayın</string>
+    <string name="open_pantry">Açık kiler</string>
+    <string name="meal_inspiration">Lezzetli bir şey mi var?</string>
+    <string name="voice_examples">Sonraki adım · önceki adım · tekrarla · malzemeler · pişirmeyi bitir · zamanlayıcı 5 dakika</string>
+    <string name="default_plan">Yemek planım</string>
+    <string name="manage_plans">Planları yönet</string>
+    <string name="plan_name">Plan adı</string>
+    <string name="rename_plan">Planı yeniden adlandır</string>
+    <string name="delete_plan">Planı sil</string>
+    <string name="new_plan_name">Yeni plan adı</string>
+    <string name="create_plan">Plan oluştur</string>
+    <string name="more_plans_premium">Daha fazla plan Premium gerektirir. Mevcut planlar kullanılabilir durumda kalır.</string>
+    <string name="delete_plan_warning">%1$s ve planlanan öğünleri silinsin mi? Tarifler ve diğer planlar saklanır.</string>
+    <string name="pantry_reminders">Kiler kontrolü hatırlatıcıları</string>
+    <string name="pantry_reminder_hint">Üç gün içindeki kontrol tarihleri için saat 09:00 civarında isteğe bağlı hatırlatma. Teslimat cihaz nedeniyle gecikebilir. Yiyecekleri kendiniz kontrol edin.</string>
+    <string name="pantry_reminder_message">Bazı kiler kontrol tarihlerinin zamanı yaklaşıyor. Kilerinizi gözden geçirin.</string>
+    <string name="crop_photo">Mahsul tarifi fotoğrafı</string>
+    <string name="crop_left">Sol kenar</string>
+    <string name="crop_top">Üst kenar</string>
+    <string name="crop_right">Sağ kenar</string>
+    <string name="crop_bottom">Alt kenar</string>
+    <string name="crop_reset">Fotoğrafın tamamını kullan</string>
+    <string name="crop_read">Seçilen alanı oku</string>
+    <string name="crop_hint">Tarifi içerecek şekilde kenarları ayarlayın. Gölgeli alan hariçtir. OCR şu anda İngilizce metni okuyor.</string>
+    <string name="crop_preview">Tarifin mahsul önizlemesi</string>
+    <string name="voice_focus_unavailable">Ses meşgul. Ekrandaki adımı kullanın.</string>
+    <string name="combine_plan_shopping">Seçilen planlardan alışveriş</string>
+    <string name="error_action_retry">Bu işlem tamamlanamadı. Lütfen tekrar deneyin.</string>
+    <string name="recipe_saved">Tarif kaydedildi</string>
+    <string name="recipe_deleted">Tarif silindi</string>
+    <string name="dinners_planned">Yedi akşam yemeği planlandı</string>
+    <string name="template_saved">Şablon kaydedildi</string>
+    <string name="shopping_updated">Alışveriş listesi güncellendi; düşülen kiler miktarları</string>
+    <string name="demo_loaded">Demo mutfak yüklendi</string>
+    <string name="kitchen_deleted">Tüm mutfak verileri silindi</string>
+    <string name="error_recipe_fields">Bir başlık, 1-100 porsiyon, malzemeler ve talimatlar ekleyin.</string>
+    <string name="error_quantity">İçerik adlarını ve miktarlarını gözden geçirin.</string>
+    <string name="error_no_match">Bu tercihlerle eşleşen kayıtlı tarif yok.</string>
+    <string name="error_previous_week">Önceki hafta yemek yoktu.</string>
+    <string name="error_empty_week">Öncelikle bu hafta için bir yemek planlayın.</string>
+    <string name="error_missing_record">Bu öğe artık mevcut değil. Tekrar seçin.</string>
+    <string name="error_plan_name">En fazla 200 karakterden oluşan bir plan adı girin.</string>
+    <string name="error_plan_limit">Plan sınırı 100\'dür.</string>
+    <string name="error_keep_plan">En az bir yemek planı tutun.</string>
+    <string name="error_same_plan">Aynı planda iki öğün seçin.</string>
+    <string name="error_recipe_limit">Ücretsiz tarif kitabında 25 tarif bulunur. Premium daha fazla alan ekler.</string>
+    <string name="error_empty_kitchen">İthalat boş bir mutfak gerektirir. Mevcut verileri silmeden önce dışa aktarın.</string>
+    <string name="error_invalid_backup">Bu yedekleme içe aktarılamadı. Dosya formatını, boyutunu ve içeriğini kontrol edin.</string>
+    <string name="error_import_text">Tarif metnini ve bölüm başlıklarını kontrol edin. 100.000\'den fazla karakter kullanmayın.</string>
+    <string name="error_import_website">Bu sayfa içe aktarılamadı. Genel HTTPS bağlantısını ve bağlantısını kontrol edin veya izin alarak metin içe aktarmayı kullanın.</string>
+    <string name="error_invalid_date">YYYY-AA-GG formatında geçerli bir tarih girin.</string>
+    <string name="category_meat">Et ve balık</string>
+    <string name="category_dairy">Süt ürünleri ve yumurtalar</string>
+    <string name="category_produce">Meyve ve sebzeler</string>
+    <string name="category_cupboard">Dolap</string>
+    <string name="category_other">Diğer</string>
+    <string name="amount_unspecified">Tutar belirtilmedi</string>
+    <string name="difficulty_easy">Kolay</string>
+    <string name="difficulty_medium">Orta</string>
+    <string name="difficulty_hard">Sert</string>
+    <string name="method_heading">Hazırlanışı</string>
+    <string name="unit_g">g</string>
+    <string name="unit_kg">kg</string>
+    <string name="unit_mg">mg</string>
+    <string name="unit_ml">ml</string>
+    <string name="unit_l">l</string>
+    <string name="unit_tsp">çay kaşığı</string>
+    <string name="unit_tbsp">yemek kaşığı</string>
+    <string name="unit_oz">ons</string>
+    <string name="unit_lb">lb</string>
+    <string name="premium_available">Tarif kitabınız için daha fazla yer. Aşağıdan bir teklif seçin; Amazon siz onaylamadan önce son fiyatı gösterir.</string>
+    <string name="premium_features_heading">Premium özellikler</string>
+    <string name="premium_purchase_terms">Ömür boyu abonelik gerektirmeyen bir satın alma işlemidir. Aylık ve yıllık abonelikler, Amazon aracılığıyla iptal edilmediği sürece otomatik olarak yenilenir. Satın aldığınız ürünleri aynı Amazon hesabını kullanarak geri yükleyin.</string>
+    <string name="recipe_copy_title">%1$s (kopyala)</string>
+    <string name="language_title">Uygulama dili</string>
+    <string name="language_system">Cihaz dilini kullan</string>
+    <string name="language_help">Bir uygulama dili seçin veya cihazınızı takip edin. Metin boyutu cihaz ayarlarınızı takip eder. Kaydedilen tarifleriniz değişmez.</string>
+<plurals name="recipe_count">
+        <item quantity="one">%d tarif</item>
+        <item quantity="other">%d tarif</item>
+    </plurals>
+
+
+
+</resources>

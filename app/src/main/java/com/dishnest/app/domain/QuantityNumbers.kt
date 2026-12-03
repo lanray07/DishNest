@@ -6,6 +6,7 @@ object QuantityNumbers {
         when (character) {
             '٫', '．' -> '.'
             '，' -> ','
+            '／', '⁄' -> '/'
             else -> Character.digit(character, 10).takeIf { it >= 0 }
                 ?.let { ('0'.code + it).toChar() } ?: character
         }

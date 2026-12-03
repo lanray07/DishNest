@@ -4,6 +4,7 @@ from build_evidence import verify as verify_build, build_log_text
 from website_evidence import verify as verify_website
 from publisher_evidence import verify as verify_publisher
 from production_candidate_evidence import verify as verify_production_candidate
+from product_scope_evidence import verify as verify_core_product
 from purchase_evidence import verify as verify_purchase
 from lat_evidence import verify as verify_lat
 from fire_offline_evidence import verify as verify_offline
@@ -85,6 +86,11 @@ def archive_source():
     source_zip=OUT/'DishNest-source.zip'
     evidence.add('billing-worker.json')
     evidence.add('production-candidate.json')
+    evidence.add('core-product-qa.json')
+    evidence.update({'production-device-preflight.json', 'fire-current-product-qa.json', 'fire-current-timer-qa.json',
+                     'fire-owner-recovery-20261203.json', 'fire-recovery-verification-20261203.json',
+                     'product-localization-qa-20261203.json',
+                     'local-tool-tests.xml', 'local-tool-tests.txt', 'local-tool-tests.log', 'billing-server-tests.log'})
     evidence.update({'production-preparation-qa.json', 'production-billing-tests.xml'})
     evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})
     evidence.add('fire-amazon-lat-qa.json')
@@ -131,6 +137,8 @@ if server_xml.findall('.//failure') or server_xml.findall('.//error'):raise Syst
 (ROOT/'artifacts/qa-summary.json').write_text(json.dumps({'jvm_suites':suites,'device_instrumentation':fire,'physical_fire_qa':'Partial smoke coverage only; full hardware matrix pending','billing_qa':f'Local SDK integration and signed-verification service prepared; {server_tests} server fixture/HTTP tests pass. App Tester/LAT not executed; default APK purchases disabled.','localisation_release_gate':'Resource coverage complete across 12 locales; native review and remaining interpolation/voice/marketing work pending. See localisation/validation.json.','store_submission':'Public release not performed; private LAT Test 1 submitted with publisher certification; actual LAT lifecycle QA pending','website_deployment':'not performed; local checks only'},indent=2),encoding='utf-8')
 summary_path=ROOT/'artifacts/qa-summary.json'
 summary=json.loads(summary_path.read_text(encoding='utf-8'))
+summary['core_product_implementation_verified']=verify_core_product()
+summary['core_product_scope']='Implementation evidence only; language, provider/device, legal and purchase approval remain separate'
 summary['billing_qa']=f'{server_tests} service tests pass; '+('current isolated App Tester lifetime/restore and denial cases pass; subscription synthetic-expiry and LAT lifecycle remain pending.' if purchase else 'current App Tester evidence pending.')+' Default release purchases remain disabled.'
 summary['isolated_app_tester']={'current':purchase is not None,'production_purchases_approved':False,'evidence':'artifacts/amazon-purchase-device.json','remaining':'Subscription synthetic-expiry limitation, full lifecycle and LAT; all release approvals remain required'}
 summary['isolated_app_tester']['current_evidence_blocker']=purchase_blocker
@@ -153,7 +161,8 @@ if native_path.is_file():
         (ROOT/path).is_file() and hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==native.get(key)
         for path,key in [('app/build/outputs/apk/qa/app-qa.apk','apkSha256'),
                          ('app/build/outputs/apk/androidTest/qa/app-qa-androidTest.apk','instrumentationApkSha256'),
-                         ('tools/run_fire_native_checks.py','controllerSha256')])
+                         ('tools/run_fire_native_checks.py','controllerSha256'),
+                         ('tools/fire_data_guard.py','dataGuardSha256')])
 qa_source=ROOT/'app/build/outputs/apk/qa/app-qa.apk'
 test_source=ROOT/'app/build/outputs/apk/androidTest/qa/app-qa-androidTest.apk'
 summary['device_instrumentation_current']=all(path.is_file() and hashlib.sha256(path.read_bytes()).hexdigest()==fire.get(key)

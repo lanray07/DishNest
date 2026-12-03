@@ -18,20 +18,15 @@
     "id",
     "sv"
   ],
-  "unimplemented_priority_locales": [
-    "id",
-    "ja",
-    "ko",
-    "sv",
-    "tr",
-    "zh-Hans",
-    "zh-Hant"
-  ],
+  "unimplemented_priority_locales": [],
+  "locale_configuration_errors": [],
   "locales": [
     {
       "locale": "en-GB",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -40,6 +35,8 @@
       "locale": "en-US",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -48,6 +45,8 @@
       "locale": "es",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -56,6 +55,8 @@
       "locale": "fr",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -64,6 +65,8 @@
       "locale": "de",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -72,6 +75,8 @@
       "locale": "it",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -80,6 +85,8 @@
       "locale": "pt-BR",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -88,6 +95,8 @@
       "locale": "pt-PT",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -96,6 +105,8 @@
       "locale": "nl",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -104,6 +115,8 @@
       "locale": "pl",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -112,6 +125,8 @@
       "locale": "ar",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -120,6 +135,78 @@
       "locale": "hi",
       "missing": [],
       "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
+      "plural_errors": [],
+      "human_review": "pending",
+      "status": "resource-complete"
+    },
+    {
+      "locale": "ja",
+      "missing": [],
+      "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
+      "plural_errors": [],
+      "human_review": "pending",
+      "status": "resource-complete"
+    },
+    {
+      "locale": "ko",
+      "missing": [],
+      "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
+      "plural_errors": [],
+      "human_review": "pending",
+      "status": "resource-complete"
+    },
+    {
+      "locale": "zh-Hans",
+      "missing": [],
+      "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
+      "plural_errors": [],
+      "human_review": "pending",
+      "status": "resource-complete"
+    },
+    {
+      "locale": "zh-Hant",
+      "missing": [],
+      "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
+      "plural_errors": [],
+      "human_review": "pending",
+      "status": "resource-complete"
+    },
+    {
+      "locale": "tr",
+      "missing": [],
+      "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
+      "plural_errors": [],
+      "human_review": "pending",
+      "status": "resource-complete"
+    },
+    {
+      "locale": "id",
+      "missing": [],
+      "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
+      "plural_errors": [],
+      "human_review": "pending",
+      "status": "resource-complete"
+    },
+    {
+      "locale": "sv",
+      "missing": [],
+      "invalid_placeholders": [],
+      "invalid_text": [],
+      "brand_errors": [],
       "plural_errors": [],
       "human_review": "pending",
       "status": "resource-complete"
@@ -131,5 +218,30 @@
   "rtl": "manifest supportsRtl=true; device visual review pending",
   "resource_complete": true,
   "release_approved": false,
-  "complete": false
+  "complete": false,
+  "source_sha256": {
+    "app/src/main/res/values/strings.xml": "57c8a7caaaa2d0d673c6c36fe88f0d249dba45673cf5796be2595c90d96eccd1",
+    "app/src/main/res/xml/app_locales.xml": "ae1955425487d9778bdd9d7b2a152cbb1e3a78679485c9c5a1948ed2797925e5",
+    "app/src/main/java/com/dishnest/app/platform/AppLanguages.kt": "b86c2c1f6f351973f19e64a172c501e2baaf02888fb7c5502a4642eb9f190a84",
+    "tools/localize.py": "e7d6067a467ed3af8f98e578a2e25490d6faf1bfa6a35b86718e5bf055577b03",
+    "app/src/main/res/values-en-rGB/strings.xml": "4ea566a2bd081e3d0039bafee8abbfb4b2e26a1781e0847ef670ee7ee85db8b6",
+    "app/src/main/res/values-en-rUS/strings.xml": "77269acb09032d179338b5ce3e9decdece2490cea841a1b9222c967885a78a6a",
+    "app/src/main/res/values-es/strings.xml": "e8aee4c1f3968868ae2f816dbc45371b2ce570e7fbd29a42960227ba9bd672c1",
+    "app/src/main/res/values-fr/strings.xml": "e77bf72d804ce4a4ef5d5f40c876de78b4aa2f93daba74a1dfdb314b2939a850",
+    "app/src/main/res/values-de/strings.xml": "da44922db34611cbcd9b6c8795db5ad4f23e8fe9ba4f5d2867b4475a4fed6441",
+    "app/src/main/res/values-it/strings.xml": "9f4c5d5c5ca10c260cde1aa62add94551c9c5e139344889fcd446403c24b2dc8",
+    "app/src/main/res/values-pt-rBR/strings.xml": "504c8e00d403f6b9192243a49e8caf15ee937d6077305576211a2c3e881d1405",
+    "app/src/main/res/values-pt-rPT/strings.xml": "6abe866f08912b35e4385ffed211db6a5e58fe8335a7440295955d20248620bc",
+    "app/src/main/res/values-nl/strings.xml": "a3021982eb272d87d7d581e176756c1257e303cf1cbd65073cf1b38e2e131cdb",
+    "app/src/main/res/values-pl/strings.xml": "a5b32bee077ef5ecd64e275482d6885bdc9aeb15eb819ba5666aa2fa5a0905f1",
+    "app/src/main/res/values-ar/strings.xml": "b69b40b82afedd54577657e489eb97bbae83af0c0de3520557052420e98b61ce",
+    "app/src/main/res/values-hi/strings.xml": "4534f3c27cb17595d95842b26aad6a9ccb7352079876253845c80aacc0d54b8d",
+    "app/src/main/res/values-ja/strings.xml": "f0121d085f933fc44f14de0143efe2c1b0dfa2f524198fe3464b94f5c78ba074",
+    "app/src/main/res/values-ko/strings.xml": "7506e8177d44638d951c02191eb24821b1153621d03a164dc2549e9bcf942293",
+    "app/src/main/res/values-b+zh+Hans/strings.xml": "a4fd6ebe428c5f04b218b975d598a1415dff7c01e12c3380a51e864bdf75a6c4",
+    "app/src/main/res/values-b+zh+Hant/strings.xml": "98072a67486f39e0a5cfdf580763112a336eab6fe59734c2b640bb533d01b88b",
+    "app/src/main/res/values-tr/strings.xml": "4ce1376e730308e4a8201f66b88356f0f11c60e99286474164eef9646a05a4b8",
+    "app/src/main/res/values-in/strings.xml": "610c7c5e9ff38d6731c592d2990b5ecf8d05bcfebc65d79a9d90b85c8cc5a319",
+    "app/src/main/res/values-sv/strings.xml": "41904c83040642f948fa340ee13e8e943e03f5e694af0bc45eaa8d06a2479175"
+  }
 }

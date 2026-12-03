@@ -1,9 +1,9 @@
 {
-  "status": "DRAFT - saved in Amazon console; native review pending",
+  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
   "locale": "es-ES",
   "title": "DishNest - Recetario, menú semanal y lista de la compra",
   "short_description": "Guarda recetas, planifica el menú semanal y crea tu lista de la compra. Organiza la despensa y cocina paso a paso con instrucciones habladas y temporizadores.",
-  "full_description": "TU RECETARIO PERSONAL\nDishNest reúne tus recetas, el planificador de comidas, la lista de la compra y la despensa en tu tableta. Guarda ingredientes, pasos, fotos, raciones y notas. Marca favoritos, crea colecciones y busca o filtra tus recetas.\n\nPLANIFICA LA SEMANA\nOrganiza desayunos, comidas, cenas y tentempiés durante siete días. Ajusta las raciones, copia una semana anterior y recibe sugerencias sin conexión a partir de tus recetas guardadas. Los planes adicionales con nombre y las plantillas reutilizables requieren Premium.\n\nCOMPRA Y DESPENSA\nConvierte un plan en una lista de la compra agrupada. Las cantidades de ingredientes compatibles se suman, se ajustan a las raciones y descuentan las existencias compatibles. Añade productos, márcalos al comprarlos y comparte la lista como texto. Combinar varios planes requiere Premium. Registra cantidades y fechas de revisión opcionales; activa recordatorios diarios si lo deseas. Comprueba siempre las cantidades, los envases, la frescura y la adecuación a tu dieta.\n\nCOCINA PASO A PASO\nSigue instrucciones grandes con controles táctiles, narración y varios temporizadores. Los comandos de pulsar para hablar necesitan un servicio de reconocimiento de voz compatible. La disponibilidad y la conexión necesaria dependen del dispositivo y del proveedor. La configuración del dispositivo puede retrasar las notificaciones.\n\nREVISA LAS IMPORTACIONES\nRevisa texto de recetas, datos de sitios compatibles o texto impreso en inglés reconocido en el dispositivo. Recorta la foto antes del reconocimiento y comprueba el resultado. Las importaciones web requieren conexión y respetan las reglas de robots. Importar requiere Premium. Guarda solo contenido que tengas permiso para utilizar.\n\nALMACENAMIENTO LOCAL SIN CUENTA\nConserva recetas, planes y listas localmente, sin registro ni anuncios. Exporta copias JSON o ZIP con fotos de recetas. Restaura en una cocina vacía; tú controlas los archivos exportados.\n\nEsta versión de desarrollo tiene desactivadas las compras de Amazon. Más de 25 recetas, importaciones, plantillas, planes adicionales y compras combinadas requieren Premium. Las ofertas y los precios Premium aún no están disponibles en esta versión.",
+  "full_description": "TU RECETARIO PERSONAL\nDishNest reúne tus recetas, el planificador de comidas, la lista de la compra y la despensa en tu tableta. Guarda ingredientes, pasos, fotos, raciones y notas. Marca favoritos, crea colecciones y busca o filtra tus recetas.\n\nPLANIFICA LA SEMANA\nOrganiza desayunos, comidas, cenas y tentempiés durante siete días. Ajusta las raciones, copia una semana anterior y recibe sugerencias sin conexión a partir de tus recetas guardadas. Los planes adicionales con nombre y las plantillas reutilizables requieren Premium.\n\nCOMPRA Y DESPENSA\nConvierte un plan en una lista de la compra agrupada. Las cantidades de ingredientes compatibles se suman, se ajustan a las raciones y descuentan las existencias compatibles. Añade productos, márcalos al comprarlos y comparte la lista como texto. Combinar varios planes requiere Premium. Registra cantidades y fechas de revisión opcionales; activa recordatorios diarios si lo deseas. Comprueba siempre las cantidades, los envases, la frescura y la adecuación a tu dieta.\n\nCOCINA PASO A PASO\nSigue instrucciones grandes con controles táctiles, narración y varios temporizadores. Los comandos de pulsar para hablar necesitan un servicio de reconocimiento de voz compatible. La disponibilidad y la conexión necesaria dependen del dispositivo y del proveedor. La configuración del dispositivo puede retrasar las notificaciones.\n\nREVISA LAS IMPORTACIONES\nRevisa texto de recetas, datos de sitios compatibles o texto impreso en inglés reconocido en el dispositivo. Recorta la foto antes del reconocimiento y comprueba el resultado. Las importaciones web requieren conexión y respetan las reglas de robots. Importar requiere Premium. Guarda solo contenido que tengas permiso para utilizar.\n\nALMACENAMIENTO LOCAL SIN CUENTA\nConserva recetas, planes y listas localmente, sin registro ni anuncios. Exporta copias JSON o ZIP con fotos de recetas. Restaura en una cocina vacía; tú controlas los archivos exportados.\n\nLa versión gratuita incluye hasta 25 recetas y un plan de comidas. Premium permite guardar más recetas, importar, usar plantillas, crear planes adicionales y combinar listas. Elige una compra de acceso de por vida o una suscripción mensual o anual. Las suscripciones se renuevan hasta que las canceles en Amazon. Amazon muestra el precio local y el periodo antes de confirmar. No se promete una prueba gratuita.",
   "feature_bullets": [
     "Guarda recetas, fotos, favoritos y notas en un recetario con búsqueda",
     "Planifica menús semanales con raciones ajustables y sugerencias sin conexión",
@@ -24,28 +24,29 @@
     "temporizador",
     "offline"
   ],
-  "release_notes": "Development preview. See testing instructions and readiness checklist before release.",
+  "release_notes": "Modo oscuro del sistema, más idiomas y mejores controles de cocina con texto grande. Alternativa táctil más clara cuando no hay reconocimiento de voz.",
   "support_contact": "https://github.com/lanray07/DishNest/issues",
   "support_email": "banksmi@mail.com",
   "privacy_policy_url": "https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt",
   "website_url": "https://github.com/lanray07/DishNest",
   "amazon_listing_url": null,
-  "updated_at": "2026-10-18",
+  "updated_at": "2026-12-03",
   "draft_notes": {
     "publication_permitted": false,
-    "console_entered": true,
-    "copy_scope": "es-ES listing draft. Localized artwork prepared; saved in Amazon draft. Native and hardware approval pending.",
+    "console_entered": false,
+    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
     "required_publisher_inputs": [
-      "Publisher legal identity and final service operator disclosures",
-      "Approved production billing setup, prices and terms",
-      "Publisher-signed release APK and exact device verification",
-      "Export-compliance certification by the publisher",
-      "Native-approved translations and final hardware screenshots"
+      "Native language and legal/privacy approval",
+      "Verified data-preserving exact production APK hardware tests and signing-key recovery",
+      "Remaining real Amazon purchase lifecycle evidence",
+      "Final live store forms, terms and publisher export certification"
     ],
     "native_language_approved": false,
     "localized_artwork_approved": false,
-    "console_verified_after_reload": true,
+    "console_verified_after_reload": false,
     "localized_artwork_prepared": true,
-    "localized_artwork_console_entered": true
+    "localized_artwork_console_entered": false,
+    "previous_console_entry_retained": true,
+    "previous_artwork_console_entry_retained": true
   }
 }
