@@ -48,9 +48,9 @@
   "test3FollowupSubmitted": true,
   "independentTest3RvsDatesCaptured": false,
   "latestFollowup": {
-    "checkedOn": "2026-11-12",
+    "checkedOn": "2026-12-03",
     "replyDate": "2026-11-06",
-    "caseStatus": "In Process: pending Developer action",
+    "caseStatus": "In Process: pending Amazon action",
     "requestedEvidence": "Unfiltered device log covering Test 3 launch and full-history purchase restore, with date, time and time zone. Amazon permits redacting unrelated personal data.",
     "receiptInvestigationPending": true,
     "connectedFireCompatibleWithTest3": true,
@@ -102,6 +102,8 @@
       "iapEventsRetained": 42,
       "purchaseUpdateSequencesSucceeded": 2,
       "rawLogShared": false
-    }
+    },
+    "latestCaseUpdateOn": "2026-11-12",
+    "newAmazonReplyObserved": false
   }
 }

@@ -1,0 +1,45 @@
+{
+  "checkedOn": "2026-12-03",
+  "timezone": "Europe/London",
+  "amazonCase": {
+    "number": "22703564641",
+    "status": "In Process: pending Amazon action",
+    "lastUpdatedOn": "2026-11-12",
+    "newReplyObserved": false,
+    "method": "Signed-in Amazon case page readback"
+  },
+  "releaseConsole": {
+    "method": "Signed-in Amazon console readback",
+    "experience": "Release Tracks / Create a Release",
+    "releaseId": "amzn1.devportal.apprelease.22589c786046463387ac9edcee9d38e0",
+    "draftOpened": true,
+    "apkAttached": false,
+    "exportCertificationChecked": false,
+    "submitted": false,
+    "note": "The migrated console initially showed no releases. Create a release opened the existing release ID with an empty APK field. Historical artwork receipts were not revalidated in this form."
+  },
+  "localVerification": {
+    "buildProvenanceCurrent": true,
+    "localSettingsEvidenceCurrent": true,
+    "websiteEvidenceCurrent": true,
+    "assetValidationPassed": true,
+    "localizedVisualExports": 108,
+    "artworkHistoricalReceiptsCurrent": true,
+    "strictPreflightPassed": false,
+    "passedChecks": 29,
+    "pendingCategories": 7,
+    "freshAndroidBuildRun": false,
+    "freshDeviceTestsRun": false
+  },
+  "uploadBlockers": [
+    "Ordinary signed release inherits the verified billing-disabled payload; it is not the production Premium binary.",
+    "The separate billing-enabled candidate targets LAT and must not be uploaded as a production build.",
+    "Actual accelerated annual expiry and lifetime purchase remain unverified; Amazon investigation is pending.",
+    "Other required language, hardware, privacy/licensing, signing recovery, final metadata and scope approvals remain recorded in the strict readiness report."
+  ],
+  "ordinaryAppOrDataModified": false,
+  "tabletInputPerformed": false,
+  "paidServiceEnabled": false,
+  "deploymentPerformed": false,
+  "publicSubmissionPerformed": false
+}
