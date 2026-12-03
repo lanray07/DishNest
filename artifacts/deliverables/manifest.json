@@ -4,6 +4,8 @@
     "bytes": 59677169,
     "sha256": "15f047740cba818ea77c56f4fcf9948dc0ac564c5f507629d9d8f598148775a4",
     "signed": true,
+    "billing_enabled": false,
+    "kind": "Billing-disabled development/QA build",
     "production_ready": false
   },
   {
@@ -11,6 +13,8 @@
     "bytes": 50378479,
     "sha256": "60e41660f2c08d33fd19b4055ab5681cdac6c05d769b22407b7f712321bababf",
     "signed": false,
+    "billing_enabled": false,
+    "kind": "Billing-disabled development/QA build",
     "production_ready": false
   },
   {
@@ -18,6 +22,8 @@
     "bytes": 57652698,
     "sha256": "481a9b8f9edcc690efc7a0d0ae8c78f99110ffb88e05b4ff5df72a3bc3475c62",
     "signed": true,
+    "billing_enabled": false,
+    "kind": "Billing-disabled development/QA build",
     "production_ready": false
   },
   {
@@ -26,12 +32,25 @@
     "sha256": "5ebd157ec22da7594952b3972831a2d101bb7c35b0be6026d34df37036a8397a",
     "signed": true,
     "certificateSha256": "c2c7dcb307420a1605c48a06a50d0893af1f606c2db45a95669735f2834e1012",
+    "billing_enabled": false,
+    "kind": "Billing-disabled publisher build; use the separate production candidate for release QA",
+    "production_ready": false
+  },
+  {
+    "file": "DishNest-0.1.0-production.apk",
+    "bytes": 50427250,
+    "sha256": "615501b251d807be0f5d731a80b1afde0077881176238879b3cc35051f234787",
+    "signed": true,
+    "environment": "production",
+    "billing_enabled": true,
+    "certificateSha256": "c2c7dcb307420a1605c48a06a50d0893af1f606c2db45a95669735f2834e1012",
+    "kind": "Production billing candidate; hardware/purchase approval pending",
     "production_ready": false
   },
   {
     "file": "DishNest-source.zip",
-    "bytes": 101380875,
-    "sha256": "ea80ff4ba70194af04b525f196732cc26c5bf46d8a337256d568e36bf06e0a72",
+    "bytes": 101407362,
+    "sha256": "fe1387b0e9c83452ba53ad774c5364fca607461c45a019cdfac5ceef01d89a4b",
     "kind": "source archive with verification evidence",
     "production_ready": false
   }

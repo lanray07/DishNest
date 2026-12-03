@@ -10,6 +10,7 @@ from fire_offline_evidence import verify as verify_offline
 from fire_layout_evidence import verify as verify_layout
 from fire_document_evidence import verify as verify_documents
 from fire_settings_evidence import verify as verify_fire_settings
+from production_candidate_evidence import verify as verify_production_candidate
 ROOT=Path(__file__).resolve().parents[1]
 def data(path):return json.loads((ROOT/path).read_text(encoding='utf-8-sig'))
 suites=[ET.parse(p).getroot() for p in (ROOT/'app/build/test-results/testDebugUnitTest').glob('TEST-*.xml')]
@@ -70,11 +71,22 @@ support_summary = ("Amazon support received the redacted Test 3 launch and resto
                    f"Amazon support: the {support_followup['replyDate']} reply requests a short full-device log covering Test 3 launch and purchase restore. "
                    "The differently signed original and Test 3 cannot coexist. See `docs/AMAZON_LAT.md`."
                    if support_followup.get('replyDate') and support_followup.get('caseStatus') == 'In Process: pending Developer action' else '')
+production_current=verify_production_candidate() if (ROOT/'artifacts/production-candidate.json').exists() else False
+production_description=('A separately built production billing candidate now passes independent static verification. See '
+                        '`artifacts/production-candidate.json` and [PRODUCTION_BILLING_APK.md](PRODUCTION_BILLING_APK.md). '
+                        'Its exact packaged configuration enables production purchases with the distinct production key/endpoint. '
+                        'The normal development and QA outputs remain unchanged. Signature preparation is separate from actual '
+                        'hardware and purchase lifecycle approval; the candidate is not approved for submission.'
+                        if production_current else 'Production billing candidate evidence is absent or stale; do not substitute the billing-disabled default APK or private LAT APK.')
 report=f'''# DishNest submission-readiness report
 
 Status: **DEVELOPMENT PREVIEW — NOT READY TO SUBMIT**. Evidence refreshed: {datetime.now(timezone.utc).strftime('%d %B %Y')}. **App deployment is not authorized. Store submission is conditionally authorized only after every required readiness gate passes; the current build must not be submitted.** Source commits and GitHub pushes are authorized. The approved receipt verifier alone was deployed on Workers Free. No public app release or website deployment was performed; private LAT testing was explicitly authorized.
 
 The remaining release categories, their local work and the evidence needed to close them are tracked in [PENDING_RELEASE_GATES.md](PENDING_RELEASE_GATES.md).
+
+## Production billing preparation
+
+{production_description}
 
 ## Local-only continuation
 

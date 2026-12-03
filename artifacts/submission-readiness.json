@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:39:22.641310+00:00",
+  "generatedAt": "2026-12-03T17:11:45.134123+00:00",
   "submission_ready": false,
   "publishing_permitted": false,
   "git_push_permitted": true,
@@ -126,6 +126,12 @@
       "remaining": ""
     },
     {
+      "check": "Production billing APK preparation",
+      "status": "passed",
+      "evidence": "artifacts/production-candidate.json",
+      "remaining": ""
+    },
+    {
       "check": "Amazon catalog and live verification",
       "status": "pending",
       "evidence": "docs/AMAZON_LAT.md; artifacts/fire-test3-qa.json; artifacts/amazon-support-request.json; marketing/amazon-premium-console.json",
@@ -206,8 +212,8 @@
     {
       "check": "Publisher-signed release device test",
       "status": "pending",
-      "evidence": "artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json",
-      "remaining": "Publisher signature/payload/alignment verified. The genuine Amazon-delivered version 2 passed targeted Fire smoke and monthly purchase checks, followed by exact original-app/data restoration. Secure portable signing-key recovery and broader release hardware coverage remain pending."
+      "evidence": "artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json",
+      "remaining": "Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Secure portable signing-key recovery and exact production hardware coverage remain pending."
     },
     {
       "check": "Final store and website metadata",

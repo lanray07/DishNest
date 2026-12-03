@@ -1,10 +1,15 @@
 param(
     [string]$JavaHome = 'C:\Program Files\Microsoft\jdk-17.0.20.101-hotspot',
-    [string]$BuildToolsPath = "$env:LOCALAPPDATA\Android\Sdk\build-tools\35.0.0"
+    [string]$BuildToolsPath = "$env:LOCALAPPDATA\Android\Sdk\build-tools\35.0.0",
+    [string]$PublisherPrivatePath = (Join-Path $env:LOCALAPPDATA 'DishNest/publisher-private')
 )
 $ErrorActionPreference = 'Stop'
 $rootTask = Split-Path -Parent $PSScriptRoot
-$privateTask = Join-Path $env:LOCALAPPDATA 'DishNest\publisher-private\.local-signing'
+if (-not $PSBoundParameters.ContainsKey('PublisherPrivatePath') -and -not (Test-Path -LiteralPath $PublisherPrivatePath)) {
+    $redirectedTask = Join-Path $env:LOCALAPPDATA 'Packages/OpenAI.Codex_2p2nqsd0c76g0/LocalCache/Local/DishNest/publisher-private'
+    if (Test-Path -LiteralPath $redirectedTask) { $PublisherPrivatePath = $redirectedTask }
+}
+$privateTask = Join-Path $PublisherPrivatePath '.local-signing'
 $keyTask = Join-Path $privateTask 'dishnest-release.jks'
 $credentialTask = Join-Path $privateTask 'credentials.clixml'
 $certificateTask = Join-Path $privateTask 'publisher.der'
@@ -13,6 +18,12 @@ $signedTask = Join-Path $rootTask 'app/build/outputs/apk/release/app-release-pub
 $keytoolTask = Join-Path $JavaHome 'bin/keytool.exe'
 $signerTask = Join-Path $BuildToolsPath 'apksigner.bat'
 $alignerTask = Join-Path $BuildToolsPath 'zipalign.exe'
+$priorReportTask = Join-Path $rootTask 'artifacts/publisher-signing.json'
+# Once a publisher identity is recorded, missing files mean recovery, never creation.
+if ((Test-Path -LiteralPath $priorReportTask) -and
+    (-not (Test-Path -LiteralPath $keyTask) -or -not (Test-Path -LiteralPath $credentialTask))) {
+    throw 'Recorded publisher identity exists but its original key/credentials are unavailable. Restore them; do not create a replacement.'
+}
 foreach ($requiredTask in @($unsignedTask,$keytoolTask,$signerTask,$alignerTask)) {
     if (-not (Test-Path -LiteralPath $requiredTask)) { throw "Missing required input: $requiredTask" }
 }
@@ -61,7 +72,6 @@ try {
     & $keytoolTask -exportcert -keystore $keyTask -alias dishnest-release -storepass:env DISHNEST_STORE_PASSWORD -file $certificateTask
     if ($LASTEXITCODE -ne 0) { throw 'Cannot read publisher certificate.' }
     $certificateHashTask = (Get-FileHash -LiteralPath $certificateTask -Algorithm SHA256).Hash.ToLowerInvariant()
-    $priorReportTask = Join-Path $rootTask 'artifacts/publisher-signing.json'
     if (Test-Path -LiteralPath $priorReportTask) {
         $priorTask = Get-Content -LiteralPath $priorReportTask -Raw | ConvertFrom-Json
         if ($priorTask.certificateSha256 -ne $certificateHashTask) { throw 'Publisher identity changed. Restore the original key; never replace it silently.' }

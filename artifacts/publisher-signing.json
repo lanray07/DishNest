@@ -1,5 +1,5 @@
 ﻿{
-    "generatedAt":  "2026-10-30T08:09:09.0444465Z",
+    "generatedAt":  "2026-12-03T17:10:08.3524620Z",
     "publisher":  "O. Bankole",
     "alias":  "dishnest-release",
     "keyAlgorithm":  "RSA",
@@ -12,7 +12,7 @@
     "unsignedSha256":  "60e41660f2c08d33fd19b4055ab5681cdac6c05d769b22407b7f712321bababf",
     "signedApk":  "app/build/outputs/apk/release/app-release-publisher.apk",
     "signedSha256":  "5ebd157ec22da7594952b3972831a2d101bb7c35b0be6026d34df37036a8397a",
-    "scriptSha256":  "8aeed99fb045d337b2c1193fd51e5b0a184fb4dcd480e73dea85082b0e0acdb8",
+    "scriptSha256":  "cea61deb52b727ec18ae50b2e6aacc5c4e427cd8313e0ff9ea5bb41efa7867cb",
     "signatureVerified":  true,
     "certificateMatched":  true,
     "zipAlignment16k":  true,

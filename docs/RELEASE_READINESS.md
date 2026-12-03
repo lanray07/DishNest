@@ -1,8 +1,12 @@
 # DishNest submission-readiness report
 
-Status: **DEVELOPMENT PREVIEW — NOT READY TO SUBMIT**. Evidence refreshed: 12 November 2026. **App deployment is not authorized. Store submission is conditionally authorized only after every required readiness gate passes; the current build must not be submitted.** Source commits and GitHub pushes are authorized. The approved receipt verifier alone was deployed on Workers Free. No public app release or website deployment was performed; private LAT testing was explicitly authorized.
+Status: **DEVELOPMENT PREVIEW — NOT READY TO SUBMIT**. Evidence refreshed: 03 December 2026. **App deployment is not authorized. Store submission is conditionally authorized only after every required readiness gate passes; the current build must not be submitted.** Source commits and GitHub pushes are authorized. The approved receipt verifier alone was deployed on Workers Free. No public app release or website deployment was performed; private LAT testing was explicitly authorized.
 
 The remaining release categories, their local work and the evidence needed to close them are tracked in [PENDING_RELEASE_GATES.md](PENDING_RELEASE_GATES.md).
+
+## Production billing preparation
+
+A separately built production billing candidate now passes independent static verification. See `artifacts/production-candidate.json` and [PRODUCTION_BILLING_APK.md](PRODUCTION_BILLING_APK.md). Its exact packaged configuration enables production purchases with the distinct production key/endpoint. The normal development and QA outputs remain unchanged. Signature preparation is separate from actual hardware and purchase lifecycle approval; the candidate is not approved for submission.
 
 ## Local-only continuation
 

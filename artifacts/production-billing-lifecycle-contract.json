@@ -1,0 +1,92 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "case": "annual-active",
+      "environment": "production",
+      "active": true,
+      "passed": true
+    },
+    {
+      "case": "monthly-active",
+      "environment": "production",
+      "active": true,
+      "passed": true
+    },
+    {
+      "case": "renewal-rechecked",
+      "environment": "production",
+      "active": true,
+      "passed": true
+    },
+    {
+      "case": "autorenew-off-paid-period",
+      "environment": "production",
+      "active": true,
+      "passed": true
+    },
+    {
+      "case": "grace-period",
+      "environment": "production",
+      "active": true,
+      "passed": true
+    },
+    {
+      "case": "grace-ended",
+      "environment": "production",
+      "active": false,
+      "passed": true
+    },
+    {
+      "case": "expired",
+      "environment": "production",
+      "active": false,
+      "passed": true
+    },
+    {
+      "case": "refund-overrides-future-renewal",
+      "environment": "production",
+      "active": false,
+      "passed": true
+    },
+    {
+      "case": "lat-beta-active",
+      "environment": "lat",
+      "active": true,
+      "passed": true
+    },
+    {
+      "case": "lat-publishing-test-active",
+      "environment": "lat",
+      "active": true,
+      "passed": true
+    },
+    {
+      "case": "production-rejects-beta",
+      "environment": "production",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "production-rejects-test",
+      "environment": "production",
+      "rejected": true,
+      "passed": true
+    },
+    {
+      "case": "lat-rejects-customer-charge",
+      "environment": "lat",
+      "rejected": true,
+      "passed": true
+    }
+  ],
+  "fixtureOnly": true,
+  "amazonPurchaseTested": false,
+  "latTestExecuted": false,
+  "privateKeyWritten": false,
+  "sourceSha256": {
+    "tools/verify_billing_contract.mjs": "ec0b596926f1a47d0364b11057c8df19ae58a66f401d3cadf104bd753dc9dff1",
+    "billing-server/verification.mjs": "5ac5a3048bc52f2a503b26fdf5f5ed0dc5c9e119d1efe083ce14600c7cf7afae",
+    "build/production-candidate/app/tmp/kotlin-classes/release/com/dishnest/app/platform/EntitlementVerifier.class": "922d1ea0b02778aaa7b86f32a771b614f9232fd28b985ac1be9c4aaa987aa478"
+  }
+}

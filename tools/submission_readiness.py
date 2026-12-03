@@ -10,6 +10,7 @@ from fire_offline_evidence import verify as verify_offline
 from fire_layout_evidence import verify as verify_layout
 from fire_document_evidence import verify as verify_documents
 from fire_settings_evidence import verify as verify_fire_settings
+from production_candidate_evidence import verify as verify_production_candidate
 ROOT=Path(__file__).resolve().parents[1]
 checks=[]
 def check(name,passed,evidence,remaining=''):
@@ -70,6 +71,8 @@ native_current = (ROOT/apk_paths['release']).is_file() and native.get('apk_sha25
 check('APK signature and binary alignment',apk_current and native_current and apk.get('debug',{}).get('signatureVerified') is True and apk.get('release',{}).get('zipAlignment16k') is True and native.get('passed') is True and apk.get('qa',{}).get('signatureVerified') is True and apk.get('qa',{}).get('isolatedPackageVerified') is True and apk.get('qa',{}).get('billingDisabled') is True and apk.get('release',{}).get('qaFixtureAbsent') is True,'artifacts/apk-validation.json; artifacts/native-alignment.json','Validate exact output binaries; release signing remains a separate publisher gate')
 check('Unconfigured billing build rejection',read_json('artifacts/billing-configuration-guard.json').get('passed') is True,'artifacts/billing-configuration-guard.json','Verify enabled billing rejects missing console authentication key')
 check('Incomplete publisher signing rejection',read_json('artifacts/signing-configuration-guard.json').get('passed') is True,'artifacts/signing-configuration-guard.json','Verify partial environment signing configuration is rejected')
+production_candidate = read_json('artifacts/production-candidate.json')
+check('Production billing APK preparation',production_candidate.get('signed') is True and verify_production_candidate(),'artifacts/production-candidate.json','Build/lint in the isolated production tree, sign with the existing permanent key and independently verify exact production bindings, assets, payload and alignment; hardware/purchase approval remains separate')
 support=read_json('artifacts/amazon-support-request.json').get('latestFollowup', {})
 support_status=("The redacted launch and restore log was posted to Amazon on 12 November. Engineering findings on the annual receipt are pending. "
                 if support.get('delivery', {}).get('attachmentVerifiedInCase') is True else
@@ -112,7 +115,7 @@ check('Native notice source collection',verify_notices(read_json('artifacts/pack
 inventory=read_json('docs/dependencies/runtime-inventory.json')
 check('Resolved dependency inventory',bool(inventory.get('components')) and all(c.get('licenses') for c in inventory['components']),'docs/dependencies/runtime-inventory.json','Generate from exact releaseRuntimeClasspath and resolve missing licence declarations')
 check('Licensing/privacy approval',False,'THIRD_PARTY_NOTICES.md','Publisher O. Bankole confirmed; approval of distribution obligations, production service-operation details and privacy disclosures remains pending')
-check('Publisher-signed release device test',False,'artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json','Publisher signature/payload/alignment verified. The genuine Amazon-delivered version 2 passed targeted Fire smoke and monthly purchase checks, followed by exact original-app/data restoration. Secure portable signing-key recovery and broader release hardware coverage remain pending.')
+check('Publisher-signed release device test',False,'artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json','Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Secure portable signing-key recovery and exact production hardware coverage remain pending.')
 check('Final store and website metadata',False,'marketing/amazon-console-draft.json','Current artwork in all seven offered locales was reloaded and byte-matched to the local files; prior receipts remain versioned. Native/legal/commercial approval, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending')
 check('Remaining product scope',False,'docs/RELEASE_READINESS.md','Complete the explicitly listed outstanding app features and integration checks')
 result={'generatedAt':datetime.now(timezone.utc).isoformat(),'submission_ready':all(c['status']=='passed' for c in checks),

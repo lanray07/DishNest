@@ -9,6 +9,11 @@ import { spawnSync } from 'node:child_process';
 import { verifyPurchase } from '../billing-server/verification.mjs';
 
 const root = resolve(import.meta.dirname, '..');
+const productionCandidate = process.argv.includes('--production-candidate');
+const verifierPath = productionCandidate
+  ? 'build/production-candidate/app/tmp/kotlin-classes/release/com/dishnest/app/platform/EntitlementVerifier.class'
+  : 'app/build/tmp/kotlin-classes/debug/com/dishnest/app/platform/EntitlementVerifier.class';
+const reportPath = name => join(root, 'artifacts', (productionCandidate ? 'production-' : '') + name + '.json');
 const cache = join(process.env.GRADLE_USER_HOME ?? join(homedir(),'.gradle'),'caches/modules-2/files-2.1');
 const modules = JSON.parse(readFileSync(join(root,'artifacts/runtime-components.json'),'utf8'));
 function jar(group,name) {
@@ -21,7 +26,7 @@ function jar(group,name) {
   }
   throw new Error('Resolved JAR not cached: '+name);
 }
-const classes=join(root,'app/build/tmp/kotlin-classes/debug');
+const classes=join(root,productionCandidate ? 'build/production-candidate/app/tmp/kotlin-classes/release' : 'app/build/tmp/kotlin-classes/debug');
 if(!existsSync(join(classes,'com/dishnest/app/platform/EntitlementVerifier.class')))throw new Error('Compile Android Kotlin first');
 const {privateKey,publicKey}=generateKeyPairSync('ec',{namedCurve:'prime256v1'});
 const body={userId:'contract-user',receiptId:'contract-receipt',nonce:'12345678-1234-1234-1234-123456789abc'};
@@ -94,24 +99,25 @@ for(const scenario of [
   if(checked.status!==0)throw new Error(checked.stderr||'Lifecycle Kotlin rejection: '+scenario.name);
   lifecycle.push({case:scenario.name,environment,active:scenario.active,passed:true});
 }
-writeFileSync(join(root,'artifacts/billing-lifecycle-contract.json'),JSON.stringify({passed:true,
+writeFileSync(reportPath('billing-lifecycle-contract'),JSON.stringify({passed:true,
   checks:lifecycle,fixtureOnly:true,amazonPurchaseTested:false,latTestExecuted:false,privateKeyWritten:false,
   sourceSha256:Object.fromEntries(['tools/verify_billing_contract.mjs','billing-server/verification.mjs',
-    'app/build/tmp/kotlin-classes/debug/com/dishnest/app/platform/EntitlementVerifier.class'].map(p=>[p,createHash('sha256').update(readFileSync(join(root,p))).digest('hex')]))},null,2));
+    verifierPath].map(p=>[p,createHash('sha256').update(readFileSync(join(root,p))).digest('hex')]))},null,2));
 console.log(JSON.stringify({lifecycleContractCases:lifecycle.length,passed:true,fixtureOnly:true,latTestExecuted:false}));
 const report={passed:true,signer:'Actual Node receipt-service signing function',verifier:'Compiled Kotlin EntitlementVerifier',
   checks:['ECDSA DER signature','SPKI public key','Base64 UTF-8 payload','account/receipt/nonce binding','wrong-account rejection'],
   amazon_purchase_tested:false,private_key_written:false};
-writeFileSync(join(root,'artifacts/billing-contract.json'),JSON.stringify(report,null,2));
+writeFileSync(reportPath('billing-contract'),JSON.stringify(report,null,2));
 console.log(JSON.stringify(report));
 
 if(process.argv.includes('--live')) {
   const deployment=JSON.parse(readFileSync(join(root,'artifacts/billing-deployment.json'),'utf8'));
   if(!deployment.deployment_authorized || !deployment.free_plan_ui_verified)throw new Error('Approved Free deployment evidence required');
   const results=[];
-  const profiles=[...deployment.checks];
+  const profiles=deployment.checks.filter(service=>!productionCandidate || service.profile==='production');
+  if(productionCandidate && profiles.length!==1)throw new Error('Exactly one production service required');
   const latPath=join(root,'artifacts/billing-lat-deployment.json');
-  if(existsSync(latPath)) {
+  if(!productionCandidate && existsSync(latPath)) {
     const lat=JSON.parse(readFileSync(latPath,'utf8'));
     if(lat.deployed===true) {
       if(!lat.deploymentAuthorized||!lat.freePlanVerified||lat.profile!=='lat')throw new Error('Approved Free LAT deployment required');
@@ -135,7 +141,7 @@ if(process.argv.includes('--live')) {
   const liveReport={passed:true,checked_on:new Date().toISOString().slice(0,10),signer:'Deployed Cloudflare Worker with live Amazon RVS',
     verifier:'Compiled Kotlin EntitlementVerifier',checks:results,amazon_real_purchase_tested:false,private_key_written:false,
     sourceSha256:Object.fromEntries(['tools/verify_billing_contract.mjs','billing-server/worker.mjs','billing-server/verification.mjs',
-      'app/build/tmp/kotlin-classes/debug/com/dishnest/app/platform/EntitlementVerifier.class'].map(p=>[p,createHash('sha256').update(readFileSync(join(root,p))).digest('hex')]))};
-  writeFileSync(join(root,'artifacts/billing-live-contract.json'),JSON.stringify(liveReport,null,2));
+      verifierPath].map(p=>[p,createHash('sha256').update(readFileSync(join(root,p))).digest('hex')]))};
+  writeFileSync(reportPath('billing-live-contract'),JSON.stringify(liveReport,null,2));
   console.log(JSON.stringify(liveReport));
 }

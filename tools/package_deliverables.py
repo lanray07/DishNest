@@ -3,6 +3,7 @@ import hashlib,json,shutil,zipfile,xml.etree.ElementTree as ET
 from build_evidence import verify as verify_build, build_log_text
 from website_evidence import verify as verify_website
 from publisher_evidence import verify as verify_publisher
+from production_candidate_evidence import verify as verify_production_candidate
 from purchase_evidence import verify as verify_purchase
 from lat_evidence import verify as verify_lat
 from fire_offline_evidence import verify as verify_offline
@@ -23,12 +24,23 @@ for file in (ROOT/'app/build/test-results/testDebugUnitTest').glob('TEST-*.xml')
 manifest=[]
 for source,name in [(ROOT/'app/build/outputs/apk/debug/app-debug.apk','DishNest-0.1.0-debug.apk'),(ROOT/'app/build/outputs/apk/release/app-release-unsigned.apk','DishNest-0.1.0-release-unsigned.apk'),(ROOT/'app/build/outputs/apk/qa/app-qa.apk','DishNest-0.1.0-qa.apk')]:
     if source.exists():
-        target=OUT/name;shutil.copy2(source,target);manifest.append({'file':name,'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'signed':name.endswith(('-debug.apk','-qa.apk')),'production_ready':False})
+        target=OUT/name;shutil.copy2(source,target);manifest.append({'file':name,'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'signed':name.endswith(('-debug.apk','-qa.apk')),'billing_enabled':False,'kind':'Billing-disabled development/QA build','production_ready':False})
 publisher=verify_publisher()
 if publisher:
     target=OUT/'DishNest-0.1.0-release-publisher.apk'
     shutil.copy2(ROOT/publisher['signedApk'],target)
-    manifest.append({'file':target.name,'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'signed':True,'certificateSha256':publisher['certificateSha256'],'production_ready':False})
+    manifest.append({'file':target.name,'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),'signed':True,'certificateSha256':publisher['certificateSha256'],'billing_enabled':False,'kind':'Billing-disabled publisher build; use the separate production candidate for release QA','production_ready':False})
+production_path = ROOT/'artifacts/production-candidate.json'
+if production_path.is_file():
+    # Refuse stale production evidence rather than shipping a previous enabled APK.
+    if not verify_production_candidate():raise SystemExit('Production candidate evidence is stale; rebuild/revalidate before packaging.')
+    production = json.loads(production_path.read_text(encoding='utf-8'))
+    if production.get('signed') is True:
+        target=OUT/'DishNest-0.1.0-production.apk'
+        shutil.copy2(ROOT/production['apk'],target)
+        manifest.append({'file':target.name,'bytes':target.stat().st_size,'sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
+                         'signed':True,'environment':'production','billing_enabled':True,'certificateSha256':production['certificateSha256'],
+                         'kind':'Production billing candidate; hardware/purchase approval pending','production_ready':False})
 purchase_blocker = None
 try:
     purchase=verify_purchase()
@@ -72,6 +84,9 @@ def archive_source():
     evidence.update({'visual-localization.json','fire-blocked-notifications.json','fire-blocked-notifications-seed.txt','fire-blocked-notifications-verify.txt','fire-notification-appops-failure.txt','fire-notification-appops-diagnostic.json','fire-notification-helper-tests.json','fire-notification-helper-tests.txt'})
     source_zip=OUT/'DishNest-source.zip'
     evidence.add('billing-worker.json')
+    evidence.add('production-candidate.json')
+    evidence.update({'production-preparation-qa.json', 'production-billing-tests.xml'})
+    evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
     evidence.add('local-settings-qa.json')
@@ -121,6 +136,11 @@ summary['isolated_app_tester']={'current':purchase is not None,'production_purch
 summary['isolated_app_tester']['current_evidence_blocker']=purchase_blocker
 summary['lat_candidate']={'current':lat is not None,'evidence':'artifacts/lat-candidate.json','blocker':lat_blocker,
                           'actual_lat_purchase_pass_inferred':False,'production_ready':False}
+summary['production_billing_candidate']={'current':production_path.is_file(), 'evidence':'artifacts/production-candidate.json',
+                                         'production_ready':False, 'hardware_and_purchase_approval_inferred':False}
+if production_path.is_file():
+    summary['production_billing_candidate'].update(signed=production.get('signed') is True, apkSha256=production.get('apkSha256'),
+                                                   environment=production.get('environment'), billingEnabled=production.get('billingEnabled'))
 lat_device_path=ROOT/'artifacts/fire-amazon-lat-qa.json'
 if lat_device_path.is_file():
     # Explicit observations stay separate from full lifecycle/release approval.

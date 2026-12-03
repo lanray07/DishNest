@@ -231,6 +231,16 @@
     "actual_lat_purchase_pass_inferred": false,
     "production_ready": false
   },
+  "production_billing_candidate": {
+    "current": true,
+    "evidence": "artifacts/production-candidate.json",
+    "production_ready": false,
+    "hardware_and_purchase_approval_inferred": false,
+    "signed": true,
+    "apkSha256": "615501b251d807be0f5d731a80b1afde0077881176238879b3cc35051f234787",
+    "environment": "production",
+    "billingEnabled": true
+  },
   "amazon_delivered_fire_session": {
     "testedAt": "2026-10-19T15:53:49.414811+00:00",
     "packageId": "com.dishnest.app",
@@ -1459,7 +1469,7 @@
     "notificationSettingAfter": true
   },
   "submission-readiness": {
-    "generatedAt": "2026-11-12T16:08:24.076989+00:00",
+    "generatedAt": "2026-12-03T17:11:45.134123+00:00",
     "submission_ready": false,
     "publishing_permitted": false,
     "git_push_permitted": true,
@@ -1586,6 +1596,12 @@
         "remaining": ""
       },
       {
+        "check": "Production billing APK preparation",
+        "status": "passed",
+        "evidence": "artifacts/production-candidate.json",
+        "remaining": ""
+      },
+      {
         "check": "Amazon catalog and live verification",
         "status": "pending",
         "evidence": "docs/AMAZON_LAT.md; artifacts/fire-test3-qa.json; artifacts/amazon-support-request.json; marketing/amazon-premium-console.json",
@@ -1666,8 +1682,8 @@
       {
         "check": "Publisher-signed release device test",
         "status": "pending",
-        "evidence": "artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json",
-        "remaining": "Publisher signature/payload/alignment verified. The genuine Amazon-delivered version 2 passed targeted Fire smoke and monthly purchase checks, followed by exact original-app/data restoration. Secure portable signing-key recovery and broader release hardware coverage remain pending."
+        "evidence": "artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json",
+        "remaining": "Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Secure portable signing-key recovery and exact production hardware coverage remain pending."
       },
       {
         "check": "Final store and website metadata",
@@ -1770,7 +1786,7 @@
   },
   "billing-live-contract": {
     "passed": true,
-    "checked_on": "2026-10-21",
+    "checked_on": "2026-12-03",
     "signer": "Deployed Cloudflare Worker with live Amazon RVS",
     "verifier": "Compiled Kotlin EntitlementVerifier",
     "checks": [
@@ -1796,7 +1812,7 @@
     "amazon_real_purchase_tested": false,
     "private_key_written": false,
     "sourceSha256": {
-      "tools/verify_billing_contract.mjs": "ab29dab2ff47a62d9265894e2527e6d1bb532dbc6cc7e3dd795b46d19ea80601",
+      "tools/verify_billing_contract.mjs": "ec0b596926f1a47d0364b11057c8df19ae58a66f401d3cadf104bd753dc9dff1",
       "billing-server/worker.mjs": "ca4ec7410a0cfdb4939ea270c11c4627e59c78ace4493972edf86097c86908be",
       "billing-server/verification.mjs": "5ac5a3048bc52f2a503b26fdf5f5ed0dc5c9e119d1efe083ce14600c7cf7afae",
       "app/build/tmp/kotlin-classes/debug/com/dishnest/app/platform/EntitlementVerifier.class": "8bdc0399158c6e4a4302b0b68d7e1562d4c1b6642582e2af90c2ba29911ce292"
@@ -1818,7 +1834,7 @@
     "published": false
   },
   "publisher-signing": {
-    "generatedAt": "2026-10-30T08:09:09.0444465Z",
+    "generatedAt": "2026-12-03T17:10:08.3524620Z",
     "publisher": "O. Bankole",
     "alias": "dishnest-release",
     "keyAlgorithm": "RSA",
@@ -1831,7 +1847,7 @@
     "unsignedSha256": "60e41660f2c08d33fd19b4055ab5681cdac6c05d769b22407b7f712321bababf",
     "signedApk": "app/build/outputs/apk/release/app-release-publisher.apk",
     "signedSha256": "5ebd157ec22da7594952b3972831a2d101bb7c35b0be6026d34df37036a8397a",
-    "scriptSha256": "8aeed99fb045d337b2c1193fd51e5b0a184fb4dcd480e73dea85082b0e0acdb8",
+    "scriptSha256": "cea61deb52b727ec18ae50b2e6aacc5c4e427cd8313e0ff9ea5bb41efa7867cb",
     "signatureVerified": true,
     "certificateMatched": true,
     "zipAlignment16k": true,
@@ -2008,9 +2024,9 @@
     "test3FollowupSubmitted": true,
     "independentTest3RvsDatesCaptured": false,
     "latestFollowup": {
-      "checkedOn": "2026-11-12",
+      "checkedOn": "2026-12-03",
       "replyDate": "2026-11-06",
-      "caseStatus": "In Process: pending Developer action",
+      "caseStatus": "In Process: pending Amazon action",
       "requestedEvidence": "Unfiltered device log covering Test 3 launch and full-history purchase restore, with date, time and time zone. Amazon permits redacting unrelated personal data.",
       "receiptInvestigationPending": true,
       "connectedFireCompatibleWithTest3": true,
@@ -2062,7 +2078,9 @@
         "iapEventsRetained": 42,
         "purchaseUpdateSequencesSucceeded": 2,
         "rawLogShared": false
-      }
+      },
+      "latestCaseUpdateOn": "2026-11-12",
+      "newAmazonReplyObserved": false
     }
   },
   "fire-test3-qa": {

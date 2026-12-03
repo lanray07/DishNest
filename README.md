@@ -12,7 +12,7 @@ Open this folder in Android Studio, select Java 17, install Android SDK 35, and 
 .\gradlew.bat :app:assembleRelease :app:lintDebug
 ```
 
-The debug APK is installable. Build `:app:assembleQa :app:assembleQaAndroidTest` for the separate DishNest QA package used by [Fire QA](docs/DEVICE_QA.md). Release output is unsigned until the publisher configures their own signing credentials. No signing secrets or developer keys are committed. Core features require Android API 26 or later, no mandatory Google Play Services, and no account.
+The debug APK is installable. Build `:app:assembleQa :app:assembleQaAndroidTest` for the separate DishNest QA package used by [Fire QA](docs/DEVICE_QA.md). Ordinary release output is unsigned and billing-disabled. The separate [production billing build](docs/PRODUCTION_BILLING_APK.md) reuses the existing protected publisher key, targets the production verifier and preserves the ordinary/QA/LAT outputs. Its preparation does not approve submission or install it over your app. No signing secrets or developer keys are committed. Core features require Android API 26 or later, no mandatory Google Play Services, and no account.
 
 ## Try the app
 
@@ -35,15 +35,15 @@ The first launch is an empty kitchen backed by Room. Save your own recipe, or ex
 - `ui/`: adaptive navigation, dashboard, recipe CRUD, planner, shopping, pantry, cooking, import and settings.
 - `tools/`: localisation extraction/validation and optional translation-service client, asset rendering, screenshot composition, static website generation.
 - `marketing/`: original assets, source screenshot captions, listing draft and screenshot manifests.
-- `website/`: 12 crawlable static English pages; local-only, noindex until a real domain and approved release are configured.
+- `website/`: 24 static English/French draft pages; local-only, noindex until an approved origin and release are configured.
 
 ## Verification and limitations
 
 See [docs/RELEASE_READINESS.md](docs/RELEASE_READINESS.md) for the current scope, evidence and outstanding work. `artifacts/` contains logs, APK copies and real Compose screen renders. JVM screen renders are useful layout and interaction evidence. Physical Fire evidence is recorded in `artifacts/fire-device-qa.json`, with separate background-alarm probe evidence. QA uses `com.dishnest.app.qa` (DishNest QA) and leaves the ordinary app intact. Read [docs/DEVICE_QA.md](docs/DEVICE_QA.md) for the exact covered and pending cases.
 
-Billing uses Amazon Appstore SDK 3.0.9 with purchase initiation, restoration, account checks, pending approval handling, signed receipt verification, expiry/cancellation handling, bounded offline caching and acknowledgement after durable verification. The local server and sandbox configuration are prepared, but the delivered APK keeps purchases disabled because no catalog or trusted TLS verifier exists yet. See [docs/AMAZON_BILLING.md](docs/AMAZON_BILLING.md). Real store integration and device tests remain mandatory; local fixture tests are not purchase evidence. Further commercial feature scope remains in the readiness report.
+Billing uses Amazon Appstore SDK 3.0.9 with purchase initiation, restoration, account checks, pending approval handling, signed receipt verification, expiry/cancellation handling, bounded offline caching and acknowledgement after durable verification. The Amazon catalog and separate approved Workers Free verifiers are configured. The default development APK keeps purchases disabled; production and private LAT candidates have distinct verified bindings and filenames. See [production preparation](docs/PRODUCTION_BILLING_APK.md) and [Amazon billing](docs/AMAZON_BILLING.md). Actual annual expiry/lifetime LAT and broader release checks remain pending; local fixture tests are not purchase evidence. Further commercial feature scope remains in the readiness report.
 
-Twelve locale directories cover 330 translatable string resources and recipe-count plurals. `python tools/localize.py --strict` checks resource coverage, placeholders and plural categories; release approval is a separate field. Remaining domain errors, broader natural-language voice grammar, marketing translations and native-speaker review are tracked in [localisation/REVIEW.md](localisation/REVIEW.md). URL imports check robots policies on each destination with bounded responses and redirects; disallowed or unavailable policies stop automatic imports. Site access permission and copying rights still need individual review.
+Twelve locale directories cover 380 translatable string resources and recipe-count plurals. `python tools/localize.py --strict` checks resource coverage, placeholders and plural categories; release approval is a separate field. Native review, seven absent priority languages, broader natural-language voice grammar and remaining marketing localization are tracked in [localisation/REVIEW.md](localisation/REVIEW.md). URL imports check robots policies on each destination with bounded responses and redirects; disallowed or unavailable policies stop automatic imports. Site access permission and copying rights still need individual review.
 
 Public app copy alone was used for draft translation, never private recipes. The bootstrap navigation generator now preserves existing resource files.
 

@@ -1,6 +1,6 @@
 # Premium verification with no paid hosting
 
-Updated 19 October 2026. The publisher approved deployment of the reviewed verifier and protected signing/RVS credentials to the existing Workers Free account. Separate sandbox, production and LAT services are deployed. The LAT profile uses its own key and production Amazon RVS; see [AMAZON_LAT.md](AMAZON_LAT.md). No paid plan, paid binding or domain purchase was enabled. Premium remains customer-paid in scope and disabled in the APK until real purchase lifecycle QA and release checks pass.
+The publisher approved deployment of the reviewed verifier and protected signing/RVS credentials to the existing Workers Free account on 19 October 2026. Separate sandbox, production and LAT services are deployed. The LAT profile uses its own key and production Amazon RVS; see [AMAZON_LAT.md](AMAZON_LAT.md). No paid plan, paid binding or domain purchase was enabled. Default development APKs keep purchases disabled. A separately prepared [production billing candidate](PRODUCTION_BILLING_APK.md) enables the production profile without deploying another service; actual lifecycle and release approval remain pending. On 3 December, its compiled verifier passed the local lifecycle contracts and a live signed negative receipt with wrong-account rejection. These checks do not constitute a real purchase or a fresh account-plan audit.
 
 Production: https://dishnest-receipt-verifier.lanraybanks.workers.dev/v1/verify
 
