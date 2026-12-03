@@ -1,3 +1,6 @@
+test_every_locale_has_billing_context_without_court_trial_terms (test_authored_billing_terms.AuthoredBillingTermsTest) ... ok
+test_missing_or_duplicate_terms_are_rejected (test_authored_billing_terms.AuthoredBillingTermsTest) ... ok
+test_resource_overlay_preserves_other_copy_and_android_escaping (test_authored_billing_terms.AuthoredBillingTermsTest) ... ok
 test_failure_and_incomplete_logs_cannot_become_success (test_build_log_encoding.BuildLogEncodingTest) ... ok
 test_success_is_read_in_both_windows_shell_encodings (test_build_log_encoding.BuildLogEncodingTest) ... ok
 test_every_exported_table_and_field_affects_the_fingerprint (test_document_backup_state.DocumentBackupStateTest) ... ok
@@ -6,14 +9,14 @@ test_record_order_does_not_change_restore_result (test_document_backup_state.Doc
 test_empty_or_cache_only_directory_is_not_a_recovery_snapshot (test_fire_data_guard.OrdinaryDataGuardTest) ... ok
 test_real_owner_persistent_files_include_backup_exclusions (test_fire_data_guard.OrdinaryDataGuardTest) ... ok
 test_remote_error_cannot_look_like_empty_unchanged_data (test_fire_data_guard.OrdinaryDataGuardTest) ... ok
-test_observed_provider_report (test_fire_document_evidence.DocumentEvidenceTest) ... ok
+test_observed_provider_report (test_fire_document_evidence.DocumentEvidenceTest) ... FAIL
 test_reject_stale_incomplete_or_destructive_results (test_fire_document_evidence.DocumentEvidenceTest) ... ok
 test_full_refusal_survives_ocr_line_breaks_but_help_copy_is_not_a_pass (test_fire_document_null_root.DocumentBridgeErrorTest) ... ok
 test_observed_bridge_error_is_recognized_in_both_streams (test_fire_document_null_root.DocumentBridgeErrorTest) ... ok
 test_unrelated_adb_failures_are_not_classified_as_retryable (test_fire_document_null_root.DocumentBridgeErrorTest) ... ok
-test_exact_observed_report (test_fire_doze_evidence.DozeEvidenceTest) ... ok
+test_exact_observed_report (test_fire_doze_evidence.DozeEvidenceTest) ... FAIL
 test_reject_stale_or_incomplete_observations (test_fire_doze_evidence.DozeEvidenceTest) ... ok
-test_observed_matrix (test_fire_layout_evidence.LayoutEvidenceTest) ... ok
+test_observed_matrix (test_fire_layout_evidence.LayoutEvidenceTest) ... FAIL
 test_reject_stale_incomplete_or_unrestored_matrix (test_fire_layout_evidence.LayoutEvidenceTest) ... ok
 test_even_own_settings_recovery_is_bounded_when_the_root_stays_null (test_fire_notification_setting.FireNotificationSettingTest) ... ok
 test_lock_screen_never_starts_settings_or_changes_a_switch (test_fire_notification_setting.FireNotificationSettingTest) ... ok
@@ -23,7 +26,7 @@ test_post_tap_window_recovery_checks_state_without_toggling_it_again (test_fire_
 test_stuck_own_settings_is_recreated_once_before_the_verified_tap (test_fire_notification_setting.FireNotificationSettingTest) ... ok
 test_unexpected_package_title_never_changes_a_switch (test_fire_notification_setting.FireNotificationSettingTest) ... ok
 test_unrelated_foreground_is_never_restarted (test_fire_notification_setting.FireNotificationSettingTest) ... ok
-test_exact_observed_report (test_fire_offline_evidence.OfflineEvidenceTest) ... ok
+test_exact_observed_report (test_fire_offline_evidence.OfflineEvidenceTest) ... FAIL
 test_reject_stale_or_incomplete_observations (test_fire_offline_evidence.OfflineEvidenceTest) ... ok
 test_missing_global_package_installs_only_for_owner (test_fire_recovery_archive.ProfileRecoveryTests) ... ok
 test_other_active_profile_is_refused_before_inventory_or_mutation (test_fire_recovery_archive.ProfileRecoveryTests) ... ok
@@ -34,10 +37,10 @@ test_rejects_paths_outside_persistent_directories (test_fire_recovery_archive.Re
 test_rejects_symlinks_and_duplicate_database (test_fire_recovery_archive.RecoveryArchiveTests) ... ok
 test_rejects_total_size_limit_and_missing_database (test_fire_recovery_archive.RecoveryArchiveTests) ... ok
 test_incomplete_stale_or_unrestored_evidence_is_rejected (test_fire_settings_evidence.SettingsEvidenceTest) ... ok
-test_observed_settings_and_cleanup (test_fire_settings_evidence.SettingsEvidenceTest) ... ok
+test_observed_settings_and_cleanup (test_fire_settings_evidence.SettingsEvidenceTest) ... FAIL
 test_escaped_quotes_and_interpolations_remain_reviewable (test_localization_literals.LocalizationLiteralTest) ... ok
 test_visible_errors_are_included_but_header_names_and_resets_are_not (test_localization_literals.LocalizationLiteralTest) ... ok
-test_current_implementation_proof_does_not_approve_release (test_product_scope_evidence.CoreProductEvidenceTest) ... ok
+test_current_implementation_proof_does_not_approve_release (test_product_scope_evidence.CoreProductEvidenceTest) ... FAIL
 test_skipped_or_missing_cases_cannot_be_counted_as_executed (test_product_scope_evidence.CoreProductEvidenceTest) ... ok
 test_tampered_source_or_release_claim_is_rejected (test_product_scope_evidence.CoreProductEvidenceTest) ... ok
 test_actual_development_apk_cannot_be_approved_for_production (test_production_candidate_evidence.ProductionProfileTest) ... ok
@@ -45,15 +48,67 @@ test_actual_signed_production_artifact_can_be_inspected_without_release_approval
 test_recorded_identity_never_creates_replacement_in_an_empty_location (test_production_candidate_evidence.ProductionProfileTest) ... ok
 test_rejects_disabled_debug_and_misbound_build_configs (test_production_candidate_evidence.ProductionProfileTest) ... ok
 test_rejects_paid_unapproved_ambiguous_or_test_service (test_production_candidate_evidence.ProductionProfileTest) ... ok
+test_exact_observation_is_valid_but_changed_copy_is_stale (test_store_metadata_proof.StoreMetadataProofTest) ... ok
+test_missing_or_duplicate_observations_are_rejected (test_store_metadata_proof.StoreMetadataProofTest) ... ok
+test_unreloaded_observation_or_inferred_approval_is_rejected (test_store_metadata_proof.StoreMetadataProofTest) ... ok
 test_matching_receipt_has_no_pending_updates (test_visual_upload_receipts.UploadReceiptTest) ... ok
 test_new_local_art_is_pending_without_rewriting_historical_receipt (test_visual_upload_receipts.UploadReceiptTest) ... ok
 test_partial_or_reordered_browser_observations_are_rejected (test_visual_upload_receipts.UploadReceiptTest) ... ok
 test_reloaded_proof_binds_receipt_manifest_and_screenshot (test_visual_upload_receipts.UploadReceiptTest) ... ok
+test_rendered_asset_readback_binds_every_saved_file_and_locale (test_visual_upload_receipts.UploadReceiptTest) ... ok
 test_saved_amazon_bytes_must_match_the_recorded_upload (test_visual_upload_receipts.UploadReceiptTest) ... ok
 test_complete_report_rejects_source_change_partial_pages_and_errors (test_website_evidence.WebsiteEvidenceTest) ... ok
 test_legacy_and_malformed_evidence_is_not_a_pass (test_website_evidence.WebsiteEvidenceTest) ... ok
 
+======================================================================
+FAIL: test_observed_provider_report (test_fire_document_evidence.DocumentEvidenceTest)
 ----------------------------------------------------------------------
-Ran 54 tests in 14.848s
+Traceback (most recent call last):
+  File "D:\App Projects\DishNest\tools\test_fire_document_evidence.py", line 12, in test_observed_provider_report
+    self.assertTrue(verify(self.report))
+AssertionError: False is not true
 
-OK
+======================================================================
+FAIL: test_exact_observed_report (test_fire_doze_evidence.DozeEvidenceTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\App Projects\DishNest\tools\test_fire_doze_evidence.py", line 12, in test_exact_observed_report
+    self.assertTrue(verify(self.report))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_observed_matrix (test_fire_layout_evidence.LayoutEvidenceTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\App Projects\DishNest\tools\test_fire_layout_evidence.py", line 12, in test_observed_matrix
+    self.assertTrue(verify(self.report))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_exact_observed_report (test_fire_offline_evidence.OfflineEvidenceTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\App Projects\DishNest\tools\test_fire_offline_evidence.py", line 12, in test_exact_observed_report
+    self.assertTrue(verify(self.report))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_observed_settings_and_cleanup (test_fire_settings_evidence.SettingsEvidenceTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\App Projects\DishNest\tools\test_fire_settings_evidence.py", line 12, in test_observed_settings_and_cleanup
+    self.assertTrue(verify(self.report))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_current_implementation_proof_does_not_approve_release (test_product_scope_evidence.CoreProductEvidenceTest)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "D:\App Projects\DishNest\tools\test_product_scope_evidence.py", line 18, in test_current_implementation_proof_does_not_approve_release
+    self.assertTrue(verify(report))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 61 tests in 15.174s
+
+FAILED (failures=6)

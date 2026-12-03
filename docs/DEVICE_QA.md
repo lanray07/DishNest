@@ -2,6 +2,8 @@
 
 ## Current December revision
 
+The latest candidate is version code 4. The corrected subscription disclosures pass all 19 locale resource/runtime checks and the 123-test host suite. USB debugging currently reports unauthorized, so no installation, data access, settings change or device test was attempted for this candidate. The six current-evidence tool assertions reject retained version-3 reports. Those reports remain evidence only for their recorded hashes; later historical sections do not approve version 4. See `artifacts/fire-access-20261203.json` and `artifacts/product-localization-qa-20261203-v4.json`.
+
 Version code 3 has fresh Fire evidence for six native cases, the 15-test smoke suite, six language/consent checks, three cases at each of two physical orientations with 200% font scale, and offline smoke/selected-plan process recovery. Eleven actual local document-provider checks now pass. Read the current exact-hash reports before accepting any timer/idle result below; older dated paragraphs are historical.
 
 The document controller verifies both exports against their decoded payloads, then verifies each actual picker import against every field in recipes, meals, pantry, shopping, templates and plans. Row insertion order is ignored, but missing tables and any changed field fail. This avoids redundant re-export dialogs that repeatedly lost Fire's UI hierarchy. Fresh QA processes before deletion must preserve the existing logical kitchen. Three comparator regressions cover insertion order, changes in every exported table/field and missing-table refusal. All cleanup, settings and ordinary-data checks remain mandatory. Bundled demo photos are covered; real attached photos, provider failures and full private app migration are not.

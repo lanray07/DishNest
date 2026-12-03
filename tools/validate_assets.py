@@ -5,6 +5,7 @@ from urllib.parse import urlsplit,unquote
 import json,xml.etree.ElementTree as ET
 from export_store_listing import render as render_listing
 from verify_visual_localization import verify as verify_visual_localization
+from store_metadata_proof import matches as saved_copy_matches
 ROOT=Path(__file__).resolve().parents[1]
 checks=[];errors=[]
 class Page(HTMLParser):
@@ -30,8 +31,14 @@ for file in listing_files:
     assert file.with_suffix('.txt').read_text(encoding='utf-8') == render_listing(listing), f'{file.name}: run tools/export_store_listing.py'
     assert 0<len(listing['title'])<=200, file.name
     # Amazon appstore-details: short description is byte-limited; long description is character-limited.
-    assert 0<len(listing['short_description'].encode('utf-8'))<=2000, file.name
-    assert 0<len(listing['full_description'])<=4000, file.name
+    assert 0<len(listing['short_description'].encode('utf-8'))<=1200, file.name
+    assert 0<len(listing['full_description'])<=(1200 if listing['locale']=='ja-JP' else 4000), file.name
+    if listing['locale']=='ja-JP':
+        assert 0<len(listing.get('title_pronunciation',''))<=200, file.name
+    if listing['draft_notes'].get('console_verified_after_reload'):
+        proof_path=(ROOT/listing['draft_notes']['console_copy_proof']).resolve()
+        assert proof_path.is_relative_to(ROOT.resolve()), file.name
+        assert saved_copy_matches(listing,json.loads(proof_path.read_text(encoding='utf-8'))), f'{file.name}: saved console copy is stale'
     assert 3<=len(listing['feature_bullets'])<=5, file.name
     if listing.get('draft_notes', {}).get('copy_scope', '').startswith('Local production-copy draft'):
         assert listing['draft_notes'].get('console_entered') is False, file.name

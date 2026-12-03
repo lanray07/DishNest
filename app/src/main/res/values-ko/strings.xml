@@ -98,7 +98,7 @@
     <string name="ui_method_one_step_per_line_322349" formatted="false">조리법 · 한 줄에 한 단계</string>
     <string name="ui_minutes_1_1440_5357e2" formatted="false">분(1~1440)</string>
     <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">등록, 광고 또는 분석 전송이 없습니다. 레시피와 주방 데이터는 이 기기에 유지됩니다. 영어 사진 인식이 기기에서 실행됩니다. 웹사이트 가져오기는 요청한 사이트에 접속하여 리디렉션됩니다. 음성은 푸시 투 토크입니다. 음성 제공업체는 온라인으로 오디오를 처리할 수 있습니다. DishNest은 원시 오디오를 저장하지 않습니다. 구성된 경우 결제는 Amazon 사용자 및 영수증 식별자를 확인 서비스 및 Amazon으로 보냅니다. 서명된 영수증은 복원 및 오프라인 액세스를 위해 비공개로 저장됩니다. 클라우드 백업이 연결되지 않았습니다.</string>
-    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">구독은 Amazon 구독 설정에서 취소할 때까지 Amazon을 통해 갱신됩니다. Amazon은 귀하가 확인하기 전에 해당 가격, 청구 기간 및 제안을 표시합니다. 평생 구매는 단일 결제입니다. DishNest에서는 어떠한 평가판도 약속하지 않습니다.</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">구독은 Amazon 구독 설정에서 취소할 때까지 Amazon을 통해 갱신됩니다. Amazon은 구매 확정 전에 적용 가격, 결제 주기 및 이용 가능한 혜택을 표시합니다. 평생 이용권은 한 번만 결제합니다. DishNest는 무료 체험을 약속하지 않습니다.</string>
     <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">주방의 메모</string>
     <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">기본적으로 꺼져 있습니다. 개수에는 레시피 콘텐츠, 오디오, 이름 또는 식별자가 포함되어 있지 않습니다. 아무것도 전송되지 않습니다. 끄면 이러한 카운터가 삭제됩니다. 결제가 비활성화된 동안에는 구매 및 평가판 전환 횟수가 비활성화됩니다.</string>
     <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">하나의 목록, 더 가벼운 가게</string>
@@ -165,7 +165,7 @@
     <string name="billing_no_purchases">이 Amazon 계정에 대한 활성 프리미엄 구매가 없습니다.</string>
     <string name="premium_required">이 기능을 사용하려면 DishNest Premium이 필요합니다. 설정을 열어 사용 가능한 요금제를 확인하세요.</string>
     <string name="premium_features">무제한 레시피, 레시피 가져오기 및 재사용 가능한 식사 계획 템플릿.</string>
-    <string name="premium_terms">구독은 Amazon 구독 설정에서 취소할 때까지 Amazon을 통해 갱신됩니다. Amazon은 귀하가 확인하기 전에 해당 가격, 청구 기간 및 제안을 표시합니다. 평생 구매는 단일 결제입니다. DishNest에서는 어떠한 평가판도 약속하지 않습니다.</string>
+    <string name="premium_terms">구독은 Amazon 구독 설정에서 취소할 때까지 Amazon을 통해 갱신됩니다. Amazon은 구매 확정 전에 적용 가격, 결제 주기 및 이용 가능한 혜택을 표시합니다. 평생 이용권은 한 번만 결제합니다. DishNest는 무료 체험을 약속하지 않습니다.</string>
     <string name="premium_cache">확인된 액세스는 알려진 구독 만료에 따라 최대 24시간 동안 캐시됩니다. 확인이 만료되면 다시 연결하고 복원하세요. 저장된 레시피는 계속 사용할 수 있습니다.</string>
     <string name="edition_free">무료 버전 · 레시피 제한 25개</string>
     <string name="edition_premium">프리미엄</string>

@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "status": "DRAFT - saved console copy verified; final approvals pending",
   "locale": "en-US",
   "title": "DishNest - Recipe Keeper and Meal Planner",
   "short_description": "Recipe keeper, weekly meal planner and grocery list in one place. Save recipes, organize your pantry and cook step by step with timers and spoken instructions.",
@@ -40,8 +40,8 @@
   "updated_at": "2026-12-03",
   "draft_notes": {
     "publication_permitted": false,
-    "console_entered": false,
-    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "console_entered": true,
+    "copy_scope": "Saved Amazon draft copy verified after reload; native, legal and commercial approval remain pending.",
     "required_publisher_inputs": [
       "Native language and legal/privacy approval",
       "Verified data-preserving exact production APK hardware tests and signing-key recovery",
@@ -49,11 +49,14 @@
       "Final live store forms, terms and publisher export certification"
     ],
     "localized_artwork_prepared": true,
-    "localized_artwork_console_entered": false,
+    "localized_artwork_console_entered": true,
     "localized_artwork_approved": false,
-    "console_verified_after_reload": false,
+    "console_verified_after_reload": true,
     "previous_console_entry_retained": true,
     "native_language_approved": false,
-    "previous_artwork_console_entry_retained": true
+    "previous_artwork_console_entry_retained": true,
+    "console_copy_proof": "artifacts/amazon-metadata-sync-20261203.json",
+    "localized_artwork_console_verified_after_reload": true,
+    "localized_artwork_console_proof": "artifacts/amazon-artwork-sync-20261203.json"
   }
 }

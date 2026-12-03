@@ -6,7 +6,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:22:58.939Z"
+      "timestamp": "2026-12-03T20:51:20.538Z"
     },
     {
       "name": "com.dishnest.app.LocalMetricsTest",
@@ -14,7 +14,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:21:39.536Z"
+      "timestamp": "2026-12-03T20:49:33.530Z"
     },
     {
       "name": "com.dishnest.app.RecipeQueryTest",
@@ -22,7 +22,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:26.142Z"
+      "timestamp": "2026-12-03T20:51:57.781Z"
     },
     {
       "name": "com.dishnest.app.ThemeUiTest",
@@ -30,7 +30,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:24:24.755Z"
+      "timestamp": "2026-12-03T20:53:08.670Z"
     },
     {
       "name": "com.dishnest.app.ReadinessDataTest",
@@ -38,7 +38,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:03.483Z"
+      "timestamp": "2026-12-03T20:51:26.954Z"
     },
     {
       "name": "com.dishnest.app.RuntimeLocalizationTest",
@@ -46,7 +46,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:44.685Z"
+      "timestamp": "2026-12-03T20:52:19.437Z"
     },
     {
       "name": "com.dishnest.app.LocalizedRecipeImportTest",
@@ -54,7 +54,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:21:52.998Z"
+      "timestamp": "2026-12-03T20:49:50.139Z"
     },
     {
       "name": "com.dishnest.app.RecipeWebAccessTest",
@@ -62,7 +62,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:27.841Z"
+      "timestamp": "2026-12-03T20:52:00.120Z"
     },
     {
       "name": "com.dishnest.app.RecipeImagesTest",
@@ -70,7 +70,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:15.623Z"
+      "timestamp": "2026-12-03T20:51:45.548Z"
     },
     {
       "name": "com.dishnest.app.AppLanguagesSystemTest",
@@ -78,7 +78,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:20:13.966Z"
+      "timestamp": "2026-12-03T20:47:22.363Z"
     },
     {
       "name": "com.dishnest.app.RoomPersistenceTest",
@@ -86,7 +86,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:32.168Z"
+      "timestamp": "2026-12-03T20:52:05.870Z"
     },
     {
       "name": "com.dishnest.app.EntitlementsTest",
@@ -94,7 +94,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:20:53.533Z"
+      "timestamp": "2026-12-03T20:48:24.041Z"
     },
     {
       "name": "com.dishnest.app.EntitlementClockTest",
@@ -102,7 +102,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:20:50.623Z"
+      "timestamp": "2026-12-03T20:48:21.002Z"
     },
     {
       "name": "com.dishnest.app.QuantityNumbersTest",
@@ -110,7 +110,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:00.788Z"
+      "timestamp": "2026-12-03T20:51:23.097Z"
     },
     {
       "name": "com.dishnest.app.LanguagePickerUiTest",
@@ -118,7 +118,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:21:16.310Z"
+      "timestamp": "2026-12-03T20:48:52.031Z"
     },
     {
       "name": "com.dishnest.app.RestoreGuardTest",
@@ -126,7 +126,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:29.664Z"
+      "timestamp": "2026-12-03T20:52:02.950Z"
     },
     {
       "name": "com.dishnest.app.LocalizedScreenshotsTest",
@@ -134,7 +134,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:21:55.903Z"
+      "timestamp": "2026-12-03T20:49:53.953Z"
     },
     {
       "name": "com.dishnest.app.AppLanguagesTest",
@@ -142,7 +142,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:20:33.139Z"
+      "timestamp": "2026-12-03T20:47:49.169Z"
     },
     {
       "name": "com.dishnest.app.FeatureScopeTest",
@@ -150,7 +150,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:20:58.113Z"
+      "timestamp": "2026-12-03T20:48:29.381Z"
     },
     {
       "name": "com.dishnest.app.ScreenshotsTest",
@@ -158,7 +158,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:23:56.224Z"
+      "timestamp": "2026-12-03T20:52:32.580Z"
     },
     {
       "name": "com.dishnest.app.VoiceFallbackUiTest",
@@ -166,7 +166,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:24:43.553Z"
+      "timestamp": "2026-12-03T20:53:29.439Z"
     },
     {
       "name": "com.dishnest.app.VoiceLocalesTest",
@@ -174,7 +174,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:25:08.253Z"
+      "timestamp": "2026-12-03T20:54:00.062Z"
     },
     {
       "name": "com.dishnest.app.DomainTest",
@@ -182,7 +182,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:20:46.927Z"
+      "timestamp": "2026-12-03T20:48:16.488Z"
     },
     {
       "name": "com.dishnest.app.VoiceFocusTest",
@@ -190,7 +190,7 @@
       "failures": "0",
       "errors": "0",
       "skipped": "0",
-      "timestamp": "2026-12-03T18:24:58.159Z"
+      "timestamp": "2026-12-03T20:53:47.815Z"
     }
   ],
   "device_instrumentation": {
@@ -236,12 +236,12 @@
     "storeSubmission": false,
     "remoteDeployment": false
   },
-  "physical_fire_qa": "Partial smoke coverage only; full hardware matrix pending",
+  "physical_fire_qa": "Pending current APK rerun; retained device results are historical. Full hardware matrix also pending.",
   "billing_qa": "16 service tests pass; current App Tester evidence pending. Default release purchases remain disabled.",
-  "localisation_release_gate": "Resource coverage complete across 12 locales; native review and remaining interpolation/voice/marketing work pending. See localisation/validation.json.",
-  "store_submission": "Public release not performed; private LAT Test 1 submitted with publisher certification; actual LAT lifecycle QA pending",
+  "localisation_release_gate": "Resource coverage complete across 19 locale variants; contextual billing disclosures checked. Native approval and remaining interpolation/voice/marketing work pending. See localisation/validation.json.",
+  "store_submission": "Public release not performed; historical private LAT monthly/annual evidence does not approve the current binary or remaining annual expiry/lifetime tests",
   "website_deployment": "not performed; local checks only",
-  "core_product_implementation_verified": true,
+  "core_product_implementation_verified": false,
   "core_product_scope": "Implementation evidence only; language, provider/device, legal and purchase approval remain separate",
   "isolated_app_tester": {
     "current": false,
@@ -263,7 +263,7 @@
     "production_ready": false,
     "hardware_and_purchase_approval_inferred": false,
     "signed": true,
-    "apkSha256": "da807c5d8135b9468c58f39b22d72d0e9de1712226adc26f73c8e5ee898d142b",
+    "apkSha256": "5fa77a4d51e8a5b99c5f8b152ca8e90c2197169e6e270b84c3edeae9a78689d2",
     "environment": "production",
     "billingEnabled": true
   },
@@ -359,10 +359,10 @@
     "passedTests": 6,
     "ordinaryDataHashesUnchanged": true
   },
-  "fire_native_qa_current": true,
-  "device_instrumentation_current": true,
+  "fire_native_qa_current": false,
+  "device_instrumentation_current": false,
   "visual_localization": {
-    "passed": false,
+    "passed": true,
     "locales": [
       "en-GB",
       "en-US",
@@ -393,16 +393,16 @@
     "native_language_approved": false,
     "physical_device_verified": false,
     "release_approved": false,
-    "validator_sha256": "b8bdf96064effe2aab4e6d150aab0b1063a95c7d0c80dd2d7fe4ff0a57c26210",
-    "manifest_sha256": "4a0f04d6805716d684dec7f945dab1954265d2ec32f1671b7672000016d810df",
-    "upload_history_sha256": "fcfbdc29cb08de57d8020d5c53f2e8317fd234031648ac60ff566a7c575625e3",
+    "validator_sha256": "1c1b74c2c42edfab1d6a3e8c2379c4a863925f52aeb296a0cbe7d0b2a4ce618b",
+    "manifest_sha256": "86abdb3a11195cc0ef8088612bfcd0d63798151715a23fb4f2f76ca9ebcc489e",
+    "upload_history_sha256": "8cffbdfe7a3d6fceeb3ec4789bb4a6935b2740db9e67cb3d8b9a1107fcc001b4",
     "amazon_live_console_rechecked": false,
-    "amazon_verification_scope": "Historical saved upload receipts compared with current local artwork; no live console access",
-    "amazon_saved_console_proof_current": false,
-    "amazon_saved_console_checked_at": "2026-10-30T07:34:54.869609+00:00",
-    "amazon_saved_console_proof_sha256": "7ab98db3d1c5e685524d0c8986e157dc1dd0c58061f3b02c360d3fd06d2394d6",
+    "amazon_verification_scope": "Reloaded browser readback and exact saved bytes recorded at 2026-12-03T21:14:44.866534+00:00; this validator makes no live network requests",
+    "amazon_saved_console_proof_current": true,
+    "amazon_saved_console_checked_at": "2026-12-03T21:14:44.866534+00:00",
+    "amazon_saved_console_proof_sha256": "6b2c93bf5363e6def9b542fe459ed106a5141c01a56f3d375d8766b0676bc176",
     "local_assets_passed": true,
-    "amazon_uploads_match_current_assets": false,
+    "amazon_uploads_match_current_assets": true,
     "amazon_artwork_locales_historical_receipts": [
       "de-DE",
       "en-GB",
@@ -410,81 +410,20 @@
       "es-ES",
       "fr-FR",
       "it-IT",
+      "ja-JP",
       "pt-BR"
     ],
-    "amazon_artwork_locales_verified": [],
-    "amazon_artwork_updates_pending": {
-      "de-DE": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
-      ],
-      "en-GB": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
-      ],
-      "it-IT": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
-      ],
-      "pt-BR": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
-      ],
-      "en-US": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
-      ],
-      "fr-FR": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
-      ],
-      "es-ES": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08"
-      ]
-    }
+    "amazon_artwork_locales_verified": [
+      "de-DE",
+      "en-GB",
+      "en-US",
+      "es-ES",
+      "fr-FR",
+      "it-IT",
+      "ja-JP",
+      "pt-BR"
+    ],
+    "amazon_artwork_updates_pending": {}
   },
   "android_lint": {
     "errors": 0,
@@ -499,7 +438,6 @@
       "Required icon and promotional pixel dimensions valid",
       "16 screenshot drafts: dimensions and RGB output checked",
       "171 localized visual exports: dimensions, source/copy hashes and overflow checks pass; native and hardware approval pending",
-      "Amazon saved artwork differs from current local exports; console synchronization remains pending",
       "All Android string XML parses"
     ],
     "errors": [],
@@ -1251,7 +1189,7 @@
   },
   "native-alignment": {
     "apk": "app/build/outputs/apk/release/app-release-unsigned.apk",
-    "apk_sha256": "6f69105a7f1ed48ce7bb0021da4684de967ca39947783572464ce6e997dd95f3",
+    "apk_sha256": "d1e1e18d33c4dfdf8568e97322161c3aa82d71f44a4b236b7844f22aee7c7b26",
     "libraries": [
       {
         "path": "lib/arm64-v8a/libandroidx.graphics.path.so",
@@ -1567,7 +1505,7 @@
     "notificationSettingAfter": true
   },
   "submission-readiness": {
-    "generatedAt": "2026-12-03T19:39:59.809757+00:00",
+    "generatedAt": "2026-12-03T21:19:33.031931+00:00",
     "submission_ready": false,
     "publishing_permitted": false,
     "git_push_permitted": true,
@@ -1641,15 +1579,15 @@
       },
       {
         "check": "Fire language picker and privacy controls",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-settings-qa.json",
-        "remaining": ""
+        "remaining": "Verify French/Arabic cold language persistence, translated accessible usage labels, device-language reset and real QA deletion/consent UI; preserve ordinary app data and restore settings"
       },
       {
         "check": "Saved localized Amazon artwork matches selected exports",
-        "status": "pending",
-        "evidence": "artifacts/visual-localization.json; artifacts/amazon-artwork-sync-20261030.json",
-        "remaining": "Verify local assets, upload intended draft artwork and bind reloaded saved bytes/order to the exact manifest and screenshot proof; this does not approve final artwork"
+        "status": "passed",
+        "evidence": "artifacts/visual-localization.json; artifacts/amazon-artwork-sync-20261203.json",
+        "remaining": ""
       },
       {
         "check": "Evidence matches current build",
@@ -1679,7 +1617,7 @@
         "check": "Native language and full UI approval",
         "status": "pending",
         "evidence": "localisation/REVIEW.md",
-        "remaining": "Native review, remaining interpolations, voice/marketing copy and the seven missing priority locales listed in localisation/validation.json"
+        "remaining": "All 19 locale variants have technical resources; contextual billing wording is authored and checked. Complete native review of remaining interpolations, voice/marketing copy, accessibility announcements and rendered UI."
       },
       {
         "check": "Local receipt-service tests",
@@ -1725,51 +1663,51 @@
       },
       {
         "check": "Physical Fire native components",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-native-qa.json; artifacts/fire-device-qa.json",
-        "remaining": ""
+        "remaining": "Run native SQLite, image/archive, OCR fixture and resource tests on the current APK"
       },
       {
         "check": "Physical Fire instrumentation smoke",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-device-qa.json",
-        "remaining": ""
+        "remaining": "Run the native/UI smoke suite on the selected device with the current isolated QA APK"
       },
       {
         "check": "Background Fire timer after process termination",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-background-alarm.json",
-        "remaining": ""
+        "remaining": "Run the two-process kitchen/timer probe on the exact installed QA app and runner APKs"
       },
       {
         "check": "Forced-idle Fire timer",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-doze-qa.json",
-        "remaining": ""
+        "remaining": "Run the bounded forced-idle probe on the current QA app and runner; verify notification, kitchen persistence, idle restoration and unchanged ordinary data"
       },
       {
         "check": "Fire background timer with notifications blocked",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-blocked-notifications.json",
-        "remaining": ""
+        "remaining": "Verify the actual QA notification switch, persisted handled timer and absent notification; restore the switch. A missing Settings hierarchy is not a pass"
       },
       {
         "check": "Fire offline smoke and selected-plan process recovery",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-offline-qa.json",
-        "remaining": ""
+        "remaining": "Run the exact installed QA smoke suite without connectivity, verify named-plan/persisted preferences across process restart and restore settings and ordinary data"
       },
       {
         "check": "Fire portrait/landscape with system large text",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-layout-qa.json",
-        "remaining": ""
+        "remaining": "Run QA recipe, pantry and named-plan flows in portrait/landscape at real system font scale 2.0; restore settings and preserve ordinary data"
       },
       {
         "check": "Fire local document-provider backup flows",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/fire-document-qa.json",
-        "remaining": ""
+        "remaining": "Exercise actual JSON/ZIP picker cancellation, export, nonempty-kitchen rejection and restore round trips on QA; preserve ordinary data and remove only test exports"
       },
       {
         "check": "Physical device QA",
@@ -1804,14 +1742,14 @@
       {
         "check": "Final store and website metadata",
         "status": "pending",
-        "evidence": "marketing/amazon-console-draft.json",
-        "remaining": "Refreshed 19-language local listings and artwork require console synchronization; October upload receipts are historical. Native/legal/commercial approval, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending"
+        "evidence": "marketing/amazon-console-draft.json; artifacts/amazon-metadata-sync-20261203.json",
+        "remaining": "Twelve offered description locales and eight artwork sets are saved and reloaded; 19 local listing drafts exist. Native/legal/commercial approval, remaining website localization, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending"
       },
       {
         "check": "Core product implementation",
-        "status": "passed",
+        "status": "pending",
         "evidence": "artifacts/core-product-qa.json; docs/PRODUCT_ACCEPTANCE.md",
-        "remaining": ""
+        "remaining": "Verify executed core implementation tests and isolated Fire flows. Full provider/device, language and commercial approvals remain separate release gates."
       }
     ]
   },
@@ -1950,7 +1888,7 @@
     "published": false
   },
   "publisher-signing": {
-    "generatedAt": "2026-12-03T18:33:17.6354011Z",
+    "generatedAt": "2026-12-03T21:03:09.2403376Z",
     "publisher": "O. Bankole",
     "alias": "dishnest-release",
     "keyAlgorithm": "RSA",
@@ -1960,9 +1898,9 @@
     "certificateNotBefore": "2026-10-19T06:16:55.0000000Z",
     "certificateNotAfter": "2054-03-06T06:16:55.0000000Z",
     "unsignedApk": "app/build/outputs/apk/release/app-release-unsigned.apk",
-    "unsignedSha256": "6f69105a7f1ed48ce7bb0021da4684de967ca39947783572464ce6e997dd95f3",
+    "unsignedSha256": "d1e1e18d33c4dfdf8568e97322161c3aa82d71f44a4b236b7844f22aee7c7b26",
     "signedApk": "app/build/outputs/apk/release/app-release-publisher.apk",
-    "signedSha256": "07f46f935a912ed8b2b19e2faf3d0ba6133810066536f181cec0752d3bf07cb8",
+    "signedSha256": "f2a5e6412f5dea5f67dfb507561ad4c655a917ead45998511748cf165c90b346",
     "scriptSha256": "cea61deb52b727ec18ae50b2e6aacc5c4e427cd8313e0ff9ea5bb41efa7867cb",
     "signatureVerified": true,
     "certificateMatched": true,
@@ -2395,16 +2333,16 @@
       ]
     },
     "testReportsSha256": {
-      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "3c41b90611c6e07454b963c663dcb74e93cb54207a33e3029427afcbe132dd76",
-      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesSystemTest.xml": "99af0244282a79ee1a79502e4db1c3744f6ee1be7d0abbd19e0c548300a04389",
-      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LocalMetricsTest.xml": "743520705cf84676189e4d13beafe65a07b04d2212e306a62e6a4e2a84e26778",
-      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LanguagePickerUiTest.xml": "692c6efa548ed53e49816c1c4ad25f2c2686d727548aace3ab96931b4983474f"
+      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "b4be663b726e0a5174c2f2cfd7874f9d0779a4aae8b27736cf68e2b284597cc2",
+      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesSystemTest.xml": "9c813c4855bc767c11fe17b7aa83e7009d9f4a076e672a77bc51e78769c83023",
+      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LocalMetricsTest.xml": "11800cccc9fcec0b63fb47d4b4bd06656046d78bbf54363531f8f4b8b2e5651b",
+      "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LanguagePickerUiTest.xml": "b63277cba88a5dc13d25ab0808c5d996e87c3936255bfb79cb835fcd78ca12f9"
     },
     "screenshotsSha256": {
       "artifacts/screens/host-language-picker-fr.png": "bf8d3cff4516ee50957cfa7ddd94699d1d8071686545cd554f11268bc787c941",
       "artifacts/screens/host-language-picker-ar.png": "f90ac89a0954d73492a0652a63b15c668eb48d37b2e5827857f1be6be07740c6"
     },
-    "buildProvenanceSha256": "6e601597c829941d26064a1e92af13ab3604a7798ab370296015b14ea2f2cb55",
+    "buildProvenanceSha256": "7971ab2f80317d33ee35bccc28ad592291825f4d73b48e2b2e9afede2219cf64",
     "controllerSha256": "7c508b3fc902e818670705bf0661d651a7099114e68e253427ca4184671035e2",
     "physicalDeviceVerified": false,
     "nativeLanguageApproved": false,
@@ -2412,7 +2350,7 @@
     "paidServicesEnabled": false,
     "publicSubmissionPerformed": false
   },
-  "blocked_notifications_current": true,
+  "blocked_notifications_current": false,
   "fire_offline_qa": {
     "testedAt": "2026-12-03T18:47:59.614193+00:00",
     "model": "KFTRWI",
@@ -2459,7 +2397,7 @@
       "Other devices"
     ]
   },
-  "fire_offline_qa_current": true,
+  "fire_offline_qa_current": false,
   "fire_layout_qa": {
     "testedAt": "2026-12-03T18:46:41.915011+00:00",
     "model": "KFTRWI",
@@ -2505,7 +2443,7 @@
       "Publisher-signed release"
     ]
   },
-  "fire_layout_qa_current": true,
+  "fire_layout_qa_current": false,
   "fire_document_qa": {
     "testedAt": "2026-12-03T19:16:25.706062+00:00",
     "packageId": "com.dishnest.app.qa",
@@ -2569,7 +2507,7 @@
       "Publisher-signed release"
     ]
   },
-  "fire_document_qa_current": true,
+  "fire_document_qa_current": false,
   "fire_settings_qa": {
     "testedAt": "2026-12-03T18:40:36.057784+00:00",
     "model": "KFTRWI",
@@ -2616,5 +2554,5 @@
       "Production purchase analytics"
     ]
   },
-  "fire_settings_qa_current": true
+  "fire_settings_qa_current": false
 }

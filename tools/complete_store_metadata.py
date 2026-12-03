@@ -126,6 +126,8 @@ if __name__=='__main__':
         paragraphs += [resources['ui_no_registration_advertising_or_a_00a2f4'],free,resources['premium_terms']]
         listing['full_description']='\n\n'.join(paragraphs)
         listing['feature_bullets']=[copy_data['headlines'][i]+': '+copy_data['subheadlines'][i] for i in [0,1,2,5,3]]
+        if locale == 'ja-JP':
+            listing['title_pronunciation']='ディッシュネスト レシピチョウ コンダテ カイモノ'
         listing['draft_notes']['store_locale_availability_verified']=False
         listing['draft_notes']['keyword_basis']='Intent-based copy; search volume and ranking are not verified'
         write(locale,draft(listing))

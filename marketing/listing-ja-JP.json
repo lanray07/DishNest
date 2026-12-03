@@ -1,9 +1,9 @@
 {
-  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "status": "DRAFT - saved console copy verified; final approvals pending",
   "locale": "ja-JP",
   "title": "DishNest - レシピ帳・献立・買い物",
   "short_description": "レシピを保存し、1週間の献立と買い物リストをまとめて管理。食材の在庫を把握して、保存したレシピをオフラインでも読めます。",
-  "full_description": "お気に入りのレシピ、写真、メモをひとつに。DishNestは献立、買い物リスト、食材の在庫をまとめるキッチンアプリです。キッチンのデータは端末内に保存されます。\n\n自分だけのレシピ帳\nレシピ、写真、メモをひとつに。\n\n1週間の献立をまとめて\n人数に合わせて分量を調整し、献立を整理。\n\n買い物リストを自動作成\n食材をまとめ、在庫の分量を差し引きます。\n\n手順を見ながら料理\nタッチ操作、読み上げ、複数のタイマーに対応。\n\n取り込み前に確認\n取り込みはPremium機能。写真の文字認識は英語のみ対応。\n\n食材の在庫を把握\n分量と確認日を記録。リマインダーは任意で設定。\n\n保存したレシピはオフラインでも\n保存したレシピはインターネットなしで読めます。\n\n毎日の食事をもっと気軽に\n献立テンプレートと追加の献立表にはPremiumが必要です。\n\n登録、広告、分析の送信はありません。レシピとキッチンデータはこのデバイスに残ります。英語の写真認識がデバイス上で実行されます。 Web サイトのインポートは、要求されたサイトに接続してリダイレクトします。音声はプッシュトゥトークです。音声プロバイダーは音声をオンラインで処理する場合があります。 DishNest には生の音声は保存されません。構成すると、請求では Amazon ユーザーとレシート ID が検証サービスと Amazon に送信されます。署名された領収書は、復元とオフライン アクセスのために非公開で保存されます。クラウドバックアップが接続されていません。\n\n無料版では25件までのレシピと1つの献立表を利用できます。Premiumではレシピ件数の上限解除、取り込み、テンプレート、追加の献立表、複数の献立をまとめた買い物リストを利用できます。買い切りのライフタイムアクセス、月額、年額から選択。確定前にAmazonの価格と条件を確認してください。\n\n定期購入は、Amazon の定期購入設定でキャンセルされるまで、Amazon を通じて更新されます。 Amazon は、お客様が確認する前に、該当する価格、請求期間、オファーを表示します。生涯にわたる購入は 1 回の支払いで済みます。 DishNest ではトライアルは約束されていません。",
+  "full_description": "お気に入りのレシピ、写真、メモをひとつに。DishNestは献立、買い物リスト、食材の在庫をまとめるキッチンアプリです。キッチンのデータは端末内に保存されます。\n\n自分だけのレシピ帳\nレシピ、写真、メモをひとつに。\n\n1週間の献立をまとめて\n人数に合わせて分量を調整し、献立を整理。\n\n買い物リストを自動作成\n食材をまとめ、在庫の分量を差し引きます。\n\n手順を見ながら料理\nタッチ操作、読み上げ、複数のタイマーに対応。\n\n取り込み前に確認\n取り込みはPremium機能。写真の文字認識は英語のみ対応。\n\n食材の在庫を把握\n分量と確認日を記録。リマインダーは任意で設定。\n\n保存したレシピはオフラインでも\n保存したレシピはインターネットなしで読めます。\n\n毎日の食事をもっと気軽に\n献立テンプレートと追加の献立表にはPremiumが必要です。\n\n登録、広告、分析の送信はありません。レシピとキッチンデータはこのデバイスに残ります。英語の写真認識がデバイス上で実行されます。 Web サイトのインポートは、要求されたサイトに接続してリダイレクトします。音声はプッシュトゥトークです。音声プロバイダーは音声をオンラインで処理する場合があります。 DishNest には生の音声は保存されません。構成すると、請求では Amazon ユーザーとレシート ID が検証サービスと Amazon に送信されます。署名された領収書は、復元とオフライン アクセスのために非公開で保存されます。クラウドバックアップが接続されていません。\n\n無料版では25件までのレシピと1つの献立表を利用できます。Premiumではレシピ件数の上限解除、取り込み、テンプレート、追加の献立表、複数の献立をまとめた買い物リストを利用できます。買い切りのライフタイムアクセス、月額、年額から選択。確定前にAmazonの価格と条件を確認してください。\n\n定期購入は、Amazonの定期購入設定で解約するまでAmazonを通じて更新されます。確定前に、Amazonが適用価格、請求期間、利用可能なオファーを表示します。ライフタイムアクセスは1回の支払いで購入できます。DishNestは無料体験期間の提供を約束していません。",
   "feature_bullets": [
     "自分だけのレシピ帳: レシピ、写真、メモをひとつに。",
     "1週間の献立をまとめて: 人数に合わせて分量を調整し、献立を整理。",
@@ -30,8 +30,8 @@
   "updated_at": "2026-12-03",
   "draft_notes": {
     "publication_permitted": false,
-    "console_entered": false,
-    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "console_entered": true,
+    "copy_scope": "Saved Amazon draft copy verified after reload; native, legal and commercial approval remain pending.",
     "required_publisher_inputs": [
       "Native language and legal/privacy approval",
       "Verified data-preserving exact production APK hardware tests and signing-key recovery",
@@ -40,12 +40,16 @@
     ],
     "native_language_approved": false,
     "localized_artwork_approved": false,
-    "console_verified_after_reload": false,
+    "console_verified_after_reload": true,
     "localized_artwork_prepared": true,
-    "localized_artwork_console_entered": false,
+    "localized_artwork_console_entered": true,
     "previous_console_entry_retained": false,
+    "previous_artwork_console_entry_retained": false,
     "store_locale_availability_verified": false,
     "keyword_basis": "Intent-based copy; search volume and ranking are not verified",
-    "previous_artwork_console_entry_retained": false
-  }
+    "console_copy_proof": "artifacts/amazon-metadata-sync-20261203.json",
+    "localized_artwork_console_verified_after_reload": true,
+    "localized_artwork_console_proof": "artifacts/amazon-artwork-sync-20261203.json"
+  },
+  "title_pronunciation": "ディッシュネスト レシピチョウ コンダテ カイモノ"
 }

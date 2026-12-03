@@ -5,7 +5,6 @@
     "Required icon and promotional pixel dimensions valid",
     "16 screenshot drafts: dimensions and RGB output checked",
     "171 localized visual exports: dimensions, source/copy hashes and overflow checks pass; native and hardware approval pending",
-    "Amazon saved artwork differs from current local exports; console synchronization remains pending",
     "All Android string XML parses"
   ],
   "errors": [],

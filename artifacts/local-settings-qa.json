@@ -23,16 +23,16 @@
     ]
   },
   "testReportsSha256": {
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "3c41b90611c6e07454b963c663dcb74e93cb54207a33e3029427afcbe132dd76",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesSystemTest.xml": "99af0244282a79ee1a79502e4db1c3744f6ee1be7d0abbd19e0c548300a04389",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LocalMetricsTest.xml": "743520705cf84676189e4d13beafe65a07b04d2212e306a62e6a4e2a84e26778",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LanguagePickerUiTest.xml": "692c6efa548ed53e49816c1c4ad25f2c2686d727548aace3ab96931b4983474f"
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "b4be663b726e0a5174c2f2cfd7874f9d0779a4aae8b27736cf68e2b284597cc2",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesSystemTest.xml": "9c813c4855bc767c11fe17b7aa83e7009d9f4a076e672a77bc51e78769c83023",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LocalMetricsTest.xml": "11800cccc9fcec0b63fb47d4b4bd06656046d78bbf54363531f8f4b8b2e5651b",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LanguagePickerUiTest.xml": "b63277cba88a5dc13d25ab0808c5d996e87c3936255bfb79cb835fcd78ca12f9"
   },
   "screenshotsSha256": {
     "artifacts/screens/host-language-picker-fr.png": "bf8d3cff4516ee50957cfa7ddd94699d1d8071686545cd554f11268bc787c941",
     "artifacts/screens/host-language-picker-ar.png": "f90ac89a0954d73492a0652a63b15c668eb48d37b2e5827857f1be6be07740c6"
   },
-  "buildProvenanceSha256": "6e601597c829941d26064a1e92af13ab3604a7798ab370296015b14ea2f2cb55",
+  "buildProvenanceSha256": "7971ab2f80317d33ee35bccc28ad592291825f4d73b48e2b2e9afede2219cf64",
   "controllerSha256": "7c508b3fc902e818670705bf0661d651a7099114e68e253427ca4184671035e2",
   "physicalDeviceVerified": false,
   "nativeLanguageApproved": false,

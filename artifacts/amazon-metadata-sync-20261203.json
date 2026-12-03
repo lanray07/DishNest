@@ -1,0 +1,213 @@
+{
+  "checkedOn": "2026-12-03",
+  "timezone": "Europe/London",
+  "method": "Signed-in Amazon app-setup UI; actual text controls compared with visible local review-sheet copy, then all locales revisited after page reload",
+  "locales": [
+    {
+      "locale": "en-US",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "8d969c8a866c3cbaba637b6219b0d51ea3a74bcdf58280f13972d587565682b1",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "en-GB",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "2fb19fe418383fa1b8b274d241b10ef914ba46c11c07c3c0404a40e3c4e76d5c",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "de-DE",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "b5c30c496ad7d52ae542f7d8cd4f4becdfbc2bdd6edfd8cde871875fa89dc604",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "es-ES",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "4673d3fe7e71e8ad1b88e433ccd89525a27adf025f19ea64782819f21beb999b",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "fr-FR",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "8966c39adef55b1f00c98562f7eb9094eacb972aa98117bb9ea334d63dee4921",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "it-IT",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "df152416b461a88b38a4dd42ef39cb4ddec0c40bca3a7f9b8563c7f53906cca4",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "nl-NL",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "6d848858704aa99b9bb65de87d5506f99046b8aec2a44f075beda1c01893b775",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "pl-PL",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "30a48ece9ea901340d37ac2acb16a58b74e6d26116df796a029cc4b67e2978ac",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "pt-BR",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "68ba605ec68ea50465a10e82e6e790b022642f58c93a7f6d98d26dd71f4e99fe",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "pt-PT",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "6e078dd6ad769f35a96207c720a8b612145a0eb61556fcc381301b9182655718",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "ja-JP",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords",
+        "title_pronunciation"
+      ],
+      "copySha256": "b23611e0330edba5dca24a8d51bee26779a08ff76655f2e4e8537ded6d0a832c",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    },
+    {
+      "locale": "sv-SE",
+      "fieldsCompared": [
+        "title",
+        "short_description",
+        "full_description",
+        "feature_bullets",
+        "keywords"
+      ],
+      "copySha256": "a2b027d8f910f73613c095ed7b8dec44da1c7fab998ce4c43ba948ad87a5a293",
+      "matchedAfterReload": true,
+      "keywordComparison": "Whitespace/comma-separated tokens, ignoring Amazon ordering",
+      "nativeLanguageApproved": false
+    }
+  ],
+  "supportedLanguageFamiliesSavedAfterReload": [
+    "Arabic",
+    "Chinese",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Polish",
+    "Portuguese",
+    "Spanish"
+  ],
+  "languageFamiliesNotOfferedInConsole": [
+    "Turkish",
+    "Indonesian",
+    "Swedish"
+  ],
+  "shortDescriptionByteLimitObserved": 1200,
+  "japaneseLongDescriptionCharacterLimitObserved": 1200,
+  "japaneseLongDescriptionCharactersObserved": 940,
+  "artworkLocalesSelected": [
+    "en-US",
+    "en-GB",
+    "de-DE",
+    "es-ES",
+    "fr-FR",
+    "it-IT",
+    "pt-BR",
+    "ja-JP"
+  ],
+  "artworkBytesVerified": false,
+  "publicSubmission": false,
+  "nativeLanguageApproval": false,
+  "legalApproval": false
+}

@@ -17,6 +17,25 @@ object RuntimeLocalizationChecks {
             val resources = context.createConfigurationContext(Configuration(context.resources.configuration).apply {
                 setLocale(Locale.forLanguageTag(tag))
             }).resources
+            val trialWords = mapOf(
+                "en-GB" to "free trial", "en-US" to "free trial", "de" to "kostenlose Testphase",
+                "es" to "periodo de prueba gratuito", "fr" to "période d’essai gratuite",
+                "it" to "periodo di prova gratuito", "nl" to "gratis proefperiode",
+                "pl" to "bezpłatnego okresu próbnego", "pt-BR" to "período de teste gratuito",
+                "pt-PT" to "período experimental gratuito", "ar" to "فترة تجربة مجانية",
+                "hi" to "मुफ़्त परीक्षण अवधि", "ja" to "無料体験期間", "ko" to "무료 체험",
+                "zh-Hans" to "免费试用期", "zh-Hant" to "免費試用期", "tr" to "ücretsiz deneme süresi",
+                "id" to "masa uji coba gratis", "sv" to "kostnadsfri provperiod",
+            )
+            for (resourceId in listOf(R.string.premium_terms, R.string.ui_no_store_prices_free_trials_or_p_dbbbec)) {
+                val billingTerms = resources.getString(resourceId)
+                assertTrue("$tag trial-period context", billingTerms.contains(trialWords.getValue(tag)))
+                assertTrue("$tag store name", billingTerms.contains("Amazon"))
+                assertTrue("$tag app name", billingTerms.contains("DishNest"))
+                for (courtWord in listOf("Gerichtsverhandlung", "processo", "proces beloofd", "duruşma", "rättegång")) {
+                    assertFalse("$tag mistranslated trial", billingTerms.contains(courtWord, ignoreCase = true))
+                }
+            }
             for (problem in KitchenProblem.entries) {
                 val message = resources.kitchenFailure(KitchenFailure(problem))
                 assertTrue("$tag/$problem", message.isNotBlank())

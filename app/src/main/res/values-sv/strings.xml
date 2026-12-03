@@ -98,7 +98,7 @@
     <string name="ui_method_one_step_per_line_322349" formatted="false">Gör så här · ett steg per rad</string>
     <string name="ui_minutes_1_1440_5357e2" formatted="false">minuter (1–1440)</string>
     <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">Ingen registrering, reklam eller analysöverföring. Recept och köksdata finns kvar på den här enheten. Engelsk fotoigenkänning körs på enheten. Webbplatsimport kontaktar den begärda webbplatsen och omdirigerar. Rösten är push-to-talk; din talleverantör kan bearbeta ljud online. DishNest lagrar inget råljud. När den är konfigurerad skickar fakturering Amazon användar- och kvittoidentifierare till verifieringstjänsten och Amazon; signerade kvitton lagras privat för återställning och offlineåtkomst. Cloud backup är inte ansluten.</string>
-    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">Prenumerationer förnyas via Amazon tills de avslutas i dina Amazon-prenumerationsinställningar. Amazon visar gällande pris, faktureringsperiod och eventuella erbjudanden innan du bekräftar. Ett livstidsköp är en engångsbetalning. Ingen rättegång utlovas av DishNest.</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">Prenumerationer förnyas via Amazon tills du säger upp dem i dina prenumerationsinställningar hos Amazon. Amazon visar gällande pris, betalningsperiod och eventuella erbjudanden innan du bekräftar. Ett köp med livslång åtkomst är en engångsbetalning. DishNest utlovar ingen kostnadsfri provperiod.</string>
     <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">Anteckningar från ditt kök</string>
     <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">Av som standard. Antalet innehåller inget receptinnehåll, ljud, namn eller identifierare. Ingenting överförs. Att stänga av raderar dessa räknare. Antalet köp och provomvandlingar är inaktiva medan fakturering är inaktiverat.</string>
     <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">En lista, en lättare butik</string>
@@ -165,7 +165,7 @@
     <string name="billing_no_purchases">Inget aktivt Premium-köp hittades för detta Amazon-konto.</string>
     <string name="premium_required">Denna funktion kräver DishNest Premium. Öppna Inställningar för att se tillgängliga planer.</string>
     <string name="premium_features">Obegränsade recept, receptimport och återanvändbara mallar för måltidsplaner.</string>
-    <string name="premium_terms">Prenumerationer förnyas via Amazon tills de avslutas i dina Amazon-prenumerationsinställningar. Amazon visar gällande pris, faktureringsperiod och eventuella erbjudanden innan du bekräftar. Ett livstidsköp är en engångsbetalning. Ingen rättegång utlovas av DishNest.</string>
+    <string name="premium_terms">Prenumerationer förnyas via Amazon tills du säger upp dem i dina prenumerationsinställningar hos Amazon. Amazon visar gällande pris, betalningsperiod och eventuella erbjudanden innan du bekräftar. Ett köp med livslång åtkomst är en engångsbetalning. DishNest utlovar ingen kostnadsfri provperiod.</string>
     <string name="premium_cache">Verifierad åtkomst cachelagras i upp till 24 timmar, begränsat av alla kända prenumerationer som löper ut. Återanslut och återställ om verifieringen löper ut. Sparade recept finns kvar.</string>
     <string name="edition_free">Gratis upplaga · 25 receptgräns</string>
     <string name="edition_premium">Premium</string>

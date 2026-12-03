@@ -37,7 +37,7 @@ def current():
         raise ValueError('All priority resource bundles required')
     resource_inputs = list((ROOT/'app/src/main/res').glob('values*/strings.xml')) + [
         ROOT/'app/src/main/res/xml/app_locales.xml', ROOT/'app/src/main/java/com/dishnest/app/platform/AppLanguages.kt',
-        ROOT/'tools/localize.py']
+        ROOT/'tools/localize.py', ROOT/'localisation/authored/billing-terms.json']
     if set(locales['source_sha256']) != {p.relative_to(ROOT).as_posix() for p in resource_inputs}:
         raise ValueError('Incomplete localization source binding')
     if any(row.get('status') != 'resource-complete' for row in locales['locales']):

@@ -1,5 +1,5 @@
 DISHNEST - LOCAL STORE LISTING DRAFT
-Not entered in the console; not approved for submission.
+Saved in Amazon console as a draft; not approved for submission.
 Updated 2026-12-03.
 
 Display title
@@ -39,7 +39,7 @@ Ingen registrering, reklam eller analysöverföring. Recept och köksdata finns 
 
 Gratisversionen innehåller upp till 25 recept och en matplan. Premium ger fler recept, import, mallar, extra planer och gemensamma inköpslistor. Välj ett engångsköp med livslång åtkomst eller en månads- eller årsprenumeration. Kontrollera pris och villkor hos Amazon innan du bekräftar.
 
-Prenumerationer förnyas via Amazon tills de avslutas i dina Amazon-prenumerationsinställningar. Amazon visar gällande pris, faktureringsperiod och eventuella erbjudanden innan du bekräftar. Ett livstidsköp är en engångsbetalning. Ingen rättegång utlovas av DishNest.
+Prenumerationer förnyas via Amazon tills du säger upp dem i dina prenumerationsinställningar hos Amazon. Amazon visar gällande pris, betalningsperiod och eventuella erbjudanden innan du bekräftar. Ett köp med livslång åtkomst är en engångsbetalning. DishNest utlovar ingen kostnadsfri provperiod.
 
 Product feature bullets
 Din personliga receptbok: Recept, bilder och anteckningar på samma plats.

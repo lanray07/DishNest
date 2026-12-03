@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2026-12-03T21:19:04.978025+00:00",
+  "versionCode": 4,
+  "hostTests": 123,
+  "hostFailures": 0,
+  "normalBuildEvidence": "artifacts/build-provenance.json",
+  "productionApkSha256": "5fa77a4d51e8a5b99c5f8b152ca8e90c2197169e6e270b84c3edeae9a78689d2",
+  "productionCandidateVerified": true,
+  "productionReady": false,
+  "appLocaleVariants": 19,
+  "billingDisclosureKeys": 2,
+  "savedDescriptionLocales": 12,
+  "savedArtworkLocales": 8,
+  "savedArtworkFiles": 88,
+  "savedArtworkProof": "artifacts/amazon-artwork-sync-20261203.json",
+  "caseObservation": "artifacts/amazon-case-check-20261203.json",
+  "nativeLanguageApproved": false,
+  "deviceQaCurrent": false,
+  "deviceAccess": "artifacts/fire-access-20261203.json",
+  "ordinaryAppOrDataModified": false,
+  "paidServiceEnabled": false,
+  "publicSubmission": false,
+  "localToolTests": {
+    "tests": 61,
+    "failures": 6,
+    "errors": 0,
+    "skipped": 0
+  },
+  "remaining": "Fresh exact-version Fire checks; annual expiry/lifetime and remaining Amazon lifecycle evidence; production APK hardware/recovery, native-language, legal/privacy/licensing and final release approvals."
+}

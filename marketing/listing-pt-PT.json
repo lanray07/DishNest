@@ -1,5 +1,5 @@
 {
-  "status": "DRAFT - local production-copy update; native review and console synchronization pending",
+  "status": "DRAFT - saved console copy verified; final approvals pending",
   "locale": "pt-PT",
   "title": "DishNest - Receitas, ementas e lista de compras",
   "short_description": "Guarde receitas, planeie as refeições da semana e crie a lista de compras. Organize a despensa e cozinhe com instruções faladas e temporizadores.",
@@ -32,8 +32,8 @@
   "updated_at": "2026-12-03",
   "draft_notes": {
     "publication_permitted": false,
-    "console_entered": false,
-    "copy_scope": "Local production-copy draft. No upload, submission or language approval inferred.",
+    "console_entered": true,
+    "copy_scope": "Saved Amazon draft copy verified after reload; native, legal and commercial approval remain pending.",
     "required_publisher_inputs": [
       "Native language and legal/privacy approval",
       "Verified data-preserving exact production APK hardware tests and signing-key recovery",
@@ -42,10 +42,11 @@
     ],
     "native_language_approved": false,
     "localized_artwork_approved": false,
-    "console_verified_after_reload": false,
+    "console_verified_after_reload": true,
     "localized_artwork_prepared": true,
     "localized_artwork_console_entered": false,
     "previous_console_entry_retained": true,
-    "previous_artwork_console_entry_retained": false
+    "previous_artwork_console_entry_retained": false,
+    "console_copy_proof": "artifacts/amazon-metadata-sync-20261203.json"
   }
 }

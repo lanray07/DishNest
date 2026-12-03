@@ -39,7 +39,7 @@ Kayıt, reklam veya analiz aktarımı yok. Tarifler ve mutfak verileri bu cihazd
 
 Ücretsiz sürümde en fazla 25 tarif ve bir yemek planı bulunur. Premium daha fazla tarif, içe aktarma, şablonlar, ek planlar ve birleştirilmiş alışveriş listeleri sunar. Tek seferlik ömür boyu erişim satın alımını veya aylık ya da yıllık aboneliği seçin. Onaylamadan önce Amazon’daki fiyatı ve koşulları kontrol edin.
 
-Abonelikler, Amazon abonelik ayarlarınızda iptal edilene kadar Amazon aracılığıyla yenilenir. Amazon, siz onaylamadan önce geçerli fiyatı, fatura dönemini ve tüm teklifleri gösterir. Ömür boyu satın alma tek bir ödemedir. DishNest tarafından herhangi bir duruşma sözü verilmemektedir.
+Abonelikler, Amazon abonelik ayarlarınızdan iptal edene kadar Amazon üzerinden yenilenir. Amazon, onaylamanızdan önce geçerli fiyatı, faturalandırma dönemini ve varsa teklifleri gösterir. Ömür boyu erişim satın alımı tek seferlik bir ödemedir. DishNest ücretsiz deneme süresi vadetmez.
 
 Product feature bullets
 Kendi tarif defteriniz: Tarifler, fotoğraflar ve notlar bir arada.

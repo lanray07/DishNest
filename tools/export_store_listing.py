@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def render(listing):
     sections = [
         ('Display title', listing['title']),
+        *([('Japanese title pronunciation', listing['title_pronunciation'])] if listing.get('title_pronunciation') else []),
         ('Short description', listing['short_description']),
         ('Long description', listing['full_description']),
         ('Product feature bullets', '\n'.join(listing['feature_bullets'])),

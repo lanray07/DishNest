@@ -54,4 +54,26 @@ class UploadReceiptTest(unittest.TestCase):
             self.assertFalse(console_proof_matches(changed, uploads, 'receipt', 'manifest', 'screen'))
         self.assertFalse(console_proof_matches({}, uploads, 'receipt', 'manifest', 'screen'))
 
+    def test_rendered_asset_readback_binds_every_saved_file_and_locale(self):
+        proof, uploads = self.proof()
+        proof.update(schemaVersion=2, renderedReadback={'sha256': 'readback'})
+        del proof['screenshot']
+        assets = {row['id']: row['sha256'] for row in uploads['locales'][0]['saved_asset_sha256']}
+        order = ['tablet_large_icon', 'tablet_small_icon', *[f'{i:02}' for i in range(1, 9)], 'tablet_promotional_image']
+        observed = dict(selectedLocale='fr-FR', afterPageReload=True,
+            screenshots=uploads['locales'][0]['screenshots'], orderedAssets=[
+                dict(id=key, inventoryAssetId='observed-'+key, savedSha256=assets[key]) for key in order])
+        readback = dict(checkedAt='2026-12-03', privateDataIncluded=False, locales={'fr-FR': observed})
+        self.assertTrue(console_proof_matches(proof, uploads, 'receipt', 'manifest', 'readback', readback))
+        self.assertFalse(console_proof_matches(proof, uploads, 'receipt', 'manifest', 'changed', readback))
+        self.assertFalse(console_proof_matches(proof, uploads, 'receipt', 'manifest', 'readback'))
+        for key, value in [('selectedLocale', 'en-US'), ('afterPageReload', False),
+                           ('orderedAssets', list(reversed(observed['orderedAssets'])))]:
+            changed = copy.deepcopy(readback)
+            changed['locales']['fr-FR'][key] = value
+            self.assertFalse(console_proof_matches(proof, uploads, 'receipt', 'manifest', 'readback', changed))
+        changed = copy.deepcopy(readback)
+        changed['locales']['fr-FR']['orderedAssets'][0]['savedSha256'] = 'changed'
+        self.assertFalse(console_proof_matches(proof, uploads, 'receipt', 'manifest', 'readback', changed))
+
 if __name__ == "__main__": unittest.main()

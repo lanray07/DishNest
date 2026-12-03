@@ -98,7 +98,7 @@
     <string name="ui_method_one_step_per_line_322349" formatted="false">作り方 · 1行に1手順</string>
     <string name="ui_minutes_1_1440_5357e2" formatted="false">分 (1–1440)</string>
     <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">登録、広告、分析の送信はありません。レシピとキッチンデータはこのデバイスに残ります。英語の写真認識がデバイス上で実行されます。 Web サイトのインポートは、要求されたサイトに接続してリダイレクトします。音声はプッシュトゥトークです。音声プロバイダーは音声をオンラインで処理する場合があります。 DishNest には生の音声は保存されません。構成すると、請求では Amazon ユーザーとレシート ID が検証サービスと Amazon に送信されます。署名された領収書は、復元とオフライン アクセスのために非公開で保存されます。クラウドバックアップが接続されていません。</string>
-    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">定期購入は、Amazon の定期購入設定でキャンセルされるまで、Amazon を通じて更新されます。 Amazon は、お客様が確認する前に、該当する価格、請求期間、オファーを表示します。生涯にわたる購入は 1 回の支払いで済みます。 DishNest ではトライアルは約束されていません。</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">定期購入は、Amazonの定期購入設定で解約するまでAmazonを通じて更新されます。確定前に、Amazonが適用価格、請求期間、利用可能なオファーを表示します。ライフタイムアクセスは1回の支払いで購入できます。DishNestは無料体験期間の提供を約束していません。</string>
     <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">キッチンからのメモ</string>
     <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">デフォルトではオフです。カウントには、レシピのコンテンツ、音声、名前、識別子は含まれません。何も伝わりません。スイッチをオフにすると、これらのカウンタが削除されます。課金が無効になっている間、購入およびトライアルのコンバージョン数は非アクティブになります。</string>
     <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">リスト 1 つ、ライター ショップ</string>
@@ -165,7 +165,7 @@
     <string name="billing_no_purchases">この Amazon アカウントではアクティブなプレミアム購入が見つかりませんでした。</string>
     <string name="premium_required">この機能には DishNest Premium が必要です。 [設定] を開いて、利用可能なプランを表示します。</string>
     <string name="premium_features">無制限のレシピ、レシピのインポート、再利用可能な食事計画テンプレート。</string>
-    <string name="premium_terms">定期購入は、Amazon の定期購入設定でキャンセルされるまで、Amazon を通じて更新されます。 Amazon は、お客様が確認する前に、該当する価格、請求期間、オファーを表示します。生涯にわたる購入は 1 回の支払いで済みます。 DishNest ではトライアルは約束されていません。</string>
+    <string name="premium_terms">定期購入は、Amazonの定期購入設定で解約するまでAmazonを通じて更新されます。確定前に、Amazonが適用価格、請求期間、利用可能なオファーを表示します。ライフタイムアクセスは1回の支払いで購入できます。DishNestは無料体験期間の提供を約束していません。</string>
     <string name="premium_cache">確認済みのアクセスは、既知のサブスクリプションの有効期限に制限されて、最大 24 時間キャッシュされます。検証の有効期限が切れた場合は、再接続して復元します。保存したレシピは引き続き利用できます。</string>
     <string name="edition_free">無料版・レシピ数制限25</string>
     <string name="edition_premium">プレミアム</string>

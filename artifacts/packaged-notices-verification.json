@@ -15,9 +15,9 @@
     "Mozilla-Public-License-2.0.txt"
   ],
   "apkSha256": {
-    "app/build/outputs/apk/debug/app-debug.apk": "c8bc0838d368b8b05d3fb6a03ea4f20a81141fcc49423307a3d70406c1c19ca7",
-    "app/build/outputs/apk/qa/app-qa.apk": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "app/build/outputs/apk/release/app-release-unsigned.apk": "6f69105a7f1ed48ce7bb0021da4684de967ca39947783572464ce6e997dd95f3"
+    "app/build/outputs/apk/debug/app-debug.apk": "6a3e8b53d612d0c48f202dc62e10c1042b832323d68f60c1a389b20c9f5b914c",
+    "app/build/outputs/apk/qa/app-qa.apk": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "app/build/outputs/apk/release/app-release-unsigned.apk": "d1e1e18d33c4dfdf8568e97322161c3aa82d71f44a4b236b7844f22aee7c7b26"
   },
   "noticeAssetSha256": "92dce8ea0fe0ca9158a170ae2142fd9b7bc416995fd95bfb8e2b70525f74bfd8",
   "manifestSha256": "379dc11d84c3d9b73d55bcabaff078e1c4ea5b911be4b13c989074a404183ff1",

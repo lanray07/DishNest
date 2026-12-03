@@ -1,5 +1,5 @@
 {
-  "passed": false,
+  "passed": true,
   "locales": [
     "en-GB",
     "en-US",
@@ -30,16 +30,16 @@
   "native_language_approved": false,
   "physical_device_verified": false,
   "release_approved": false,
-  "validator_sha256": "b8bdf96064effe2aab4e6d150aab0b1063a95c7d0c80dd2d7fe4ff0a57c26210",
-  "manifest_sha256": "4a0f04d6805716d684dec7f945dab1954265d2ec32f1671b7672000016d810df",
-  "upload_history_sha256": "fcfbdc29cb08de57d8020d5c53f2e8317fd234031648ac60ff566a7c575625e3",
+  "validator_sha256": "1c1b74c2c42edfab1d6a3e8c2379c4a863925f52aeb296a0cbe7d0b2a4ce618b",
+  "manifest_sha256": "86abdb3a11195cc0ef8088612bfcd0d63798151715a23fb4f2f76ca9ebcc489e",
+  "upload_history_sha256": "8cffbdfe7a3d6fceeb3ec4789bb4a6935b2740db9e67cb3d8b9a1107fcc001b4",
   "amazon_live_console_rechecked": false,
-  "amazon_verification_scope": "Historical saved upload receipts compared with current local artwork; no live console access",
-  "amazon_saved_console_proof_current": false,
-  "amazon_saved_console_checked_at": "2026-10-30T07:34:54.869609+00:00",
-  "amazon_saved_console_proof_sha256": "7ab98db3d1c5e685524d0c8986e157dc1dd0c58061f3b02c360d3fd06d2394d6",
+  "amazon_verification_scope": "Reloaded browser readback and exact saved bytes recorded at 2026-12-03T21:14:44.866534+00:00; this validator makes no live network requests",
+  "amazon_saved_console_proof_current": true,
+  "amazon_saved_console_checked_at": "2026-12-03T21:14:44.866534+00:00",
+  "amazon_saved_console_proof_sha256": "6b2c93bf5363e6def9b542fe459ed106a5141c01a56f3d375d8766b0676bc176",
   "local_assets_passed": true,
-  "amazon_uploads_match_current_assets": false,
+  "amazon_uploads_match_current_assets": true,
   "amazon_artwork_locales_historical_receipts": [
     "de-DE",
     "en-GB",
@@ -47,79 +47,18 @@
     "es-ES",
     "fr-FR",
     "it-IT",
+    "ja-JP",
     "pt-BR"
   ],
-  "amazon_artwork_locales_verified": [],
-  "amazon_artwork_updates_pending": {
-    "de-DE": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08"
-    ],
-    "en-GB": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08"
-    ],
-    "it-IT": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08"
-    ],
-    "pt-BR": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08"
-    ],
-    "en-US": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08"
-    ],
-    "fr-FR": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08"
-    ],
-    "es-ES": [
-      "01",
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08"
-    ]
-  }
+  "amazon_artwork_locales_verified": [
+    "de-DE",
+    "en-GB",
+    "en-US",
+    "es-ES",
+    "fr-FR",
+    "it-IT",
+    "ja-JP",
+    "pt-BR"
+  ],
+  "amazon_artwork_updates_pending": {}
 }

@@ -21,16 +21,23 @@ def upload_changes(upload, current, icons):
     return sorted(key for key in current if recorded[key] != current[key])
 
 
-def console_proof_matches(proof, uploads, receipt_sha, manifest_sha, screenshot_sha):
+def console_proof_matches(proof, uploads, receipt_sha, manifest_sha, observation_sha, readback=None):
     """A saved browser observation is evidence for its exact files, not a live query."""
     try:
+        if proof.get('schemaVersion', 1) not in (1, 2):
+            return False
+        observation = proof['renderedReadback'] if proof.get('schemaVersion') == 2 else proof['screenshot']
         if (proof['receiptSha256'] != receipt_sha or proof['manifestSha256'] != manifest_sha or
-                proof['screenshot']['sha256'] != screenshot_sha or not proof.get('checkedAt') or
+                observation['sha256'] != observation_sha or not proof.get('checkedAt') or
                 proof.get('localFileMatchVerified') is not True or
                 any(proof.get(k) is not False for k in ('nativeLanguageApproved', 'appDataAccessed',
                     'paidServicesEnabled', 'publicSubmissionPerformed', 'deploymentPerformed'))):
             return False
         if set(proof['locales']) != {row['locale'] for row in uploads['locales']}:
+            return False
+        if proof.get('schemaVersion') == 2 and (not isinstance(readback, dict) or
+                readback.get('privateDataIncluded') is not False or not readback.get('checkedAt') or
+                set(readback.get('locales', {})) != set(proof['locales'])):
             return False
         for row in uploads['locales']:
             saved = proof['locales'][row['locale']]
@@ -42,6 +49,15 @@ def console_proof_matches(proof, uploads, receipt_sha, manifest_sha, screenshot_
             if len(assets) != len(saved['assets']) or assets != {
                     item['id']: item['sha256'] for item in row['saved_asset_sha256']}:
                 return False
+            if proof.get('schemaVersion') == 2:
+                observed = readback['locales'][row['locale']]
+                order = ['tablet_large_icon', 'tablet_small_icon', *[f'{i:02}' for i in range(1, 9)], 'tablet_promotional_image']
+                if (observed['selectedLocale'] != row['locale'] or observed['afterPageReload'] is not True or
+                        observed['screenshots'] != row['screenshots'] or
+                        [item['id'] for item in observed['orderedAssets']] != order or
+                        len({item['inventoryAssetId'] for item in observed['orderedAssets']}) != 11 or
+                        {item['id']: item['savedSha256'] for item in observed['orderedAssets']} != assets):
+                    return False
         return True
     except (KeyError, TypeError, AttributeError):
         return False
@@ -76,7 +92,7 @@ def verify():
               'artwork_renderer': 'Local Chromium canvas with native script shaping',
               'native_language_approved': False, 'physical_device_verified': False, 'release_approved': False}
     uploads = json.loads((ROOT/'marketing/amazon-artwork-uploads.json').read_text(encoding='utf-8'))
-    offered = {'en-US', 'en-GB', 'de-DE', 'es-ES', 'fr-FR', 'it-IT', 'pt-BR'}
+    offered = {'en-US', 'en-GB', 'de-DE', 'es-ES', 'fr-FR', 'it-IT', 'pt-BR', 'ja-JP'}
     assert {row['locale'] for row in uploads['locales']} == offered
     assert uploads.get('verified_after_reload') is True
     assert {row['locale'] for row in uploads['verification'] if row.get('persisted_after_reload')} == offered
@@ -86,7 +102,8 @@ def verify():
         assert not row.get('problems'), row['locale']
     changed = {}
     for upload in uploads['locales']:
-        current = {row['id']: row['sha256'] for row in manifest if row['locale'] == upload['locale']}
+        source_locale = 'ja' if upload['locale'] == 'ja-JP' else upload['locale']
+        current = {row['id']: row['sha256'] for row in manifest if row['locale'] == source_locale}
         changes = upload_changes(upload, current, {
             'tablet_large_icon': sha(ROOT/'marketing/assets/icon-512.png'),
             'tablet_small_icon': sha(ROOT/'marketing/assets/icon-114.png'),
@@ -103,10 +120,12 @@ def verify():
         proof_path = (ROOT / proof_name).resolve()
         assert proof_path.is_relative_to(ROOT.resolve()) and proof_path.is_file(), 'Console proof outside workspace or missing'
         proof = json.loads(proof_path.read_text(encoding='utf-8'))
-        screenshot = (ROOT / proof['screenshot']['path']).resolve()
-        assert screenshot.is_relative_to(ROOT.resolve()) and screenshot.is_file(), 'Console screenshot outside workspace or missing'
+        observation = proof['renderedReadback'] if proof.get('schemaVersion') == 2 else proof['screenshot']
+        observation_path = (ROOT / observation['path']).resolve()
+        assert observation_path.is_relative_to(ROOT.resolve()) and observation_path.is_file(), 'Console observation outside workspace or missing'
+        readback = json.loads(observation_path.read_text(encoding='utf-8')) if proof.get('schemaVersion') == 2 else None
         result['amazon_saved_console_proof_current'] = console_proof_matches(
-            proof, uploads, result['upload_history_sha256'], result['manifest_sha256'], sha(screenshot))
+            proof, uploads, result['upload_history_sha256'], result['manifest_sha256'], sha(observation_path), readback)
         result['amazon_saved_console_checked_at'] = proof['checkedAt']
         result['amazon_saved_console_proof_sha256'] = sha(proof_path)
         if result['amazon_saved_console_proof_current']:

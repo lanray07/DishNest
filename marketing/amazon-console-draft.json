@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-10-19",
+  "updated_at": "2026-12-03",
   "app_id": "amzn1.devportal.mobileapp.1bbe80d1ddbc41fc93ff86b564f17f07",
   "release_id": "amzn1.devportal.apprelease.22589c786046463387ac9edcee9d38e0",
   "console_review_url": "https://developer.amazon.com/apps-and-games/console/app/amzn1.devportal.mobileapp.1bbe80d1ddbc41fc93ff86b564f17f07/release/amzn1.devportal.apprelease.22589c786046463387ac9edcee9d38e0/submission/review-and-submit",
@@ -11,7 +11,19 @@
   "target_audience": "18+",
   "target_audience_basis": "Recommended adult household audience; user asked for a suggestion.",
   "language_support": [
-    "English"
+    "Arabic",
+    "Chinese",
+    "Dutch",
+    "English",
+    "French",
+    "German",
+    "Hindi",
+    "Italian",
+    "Japanese",
+    "Korean",
+    "Polish",
+    "Portuguese",
+    "Spanish"
   ],
   "description_status": "Complete",
   "image_status": "Complete",
@@ -39,15 +51,17 @@
   "submission_authorization": "User permits submission only if complete. Required readiness gates remain pending; no submission performed.",
   "description_locales": [
     "en-US",
-    "de-DE",
     "en-GB",
+    "de-DE",
     "es-ES",
     "fr-FR",
     "it-IT",
     "nl-NL",
     "pl-PL",
     "pt-BR",
-    "pt-PT"
+    "pt-PT",
+    "ja-JP",
+    "sv-SE"
   ],
   "localization": {
     "status": "10 description locales complete; verified after reload against local source",
@@ -194,5 +208,18 @@
   "receipt_verifier_plan": "Workers Free",
   "app_purchases_enabled": false,
   "real_purchase_lifecycle_tested": false,
-  "amazon_public_authentication_key_installed": true
+  "amazon_public_authentication_key_installed": true,
+  "metadata_sync_proof": "artifacts/amazon-metadata-sync-20261203.json",
+  "artwork_sync_current": true,
+  "artwork_sync_proof": "artifacts/amazon-artwork-sync-20261203.json",
+  "artwork_locales": [
+    "en-US",
+    "en-GB",
+    "de-DE",
+    "es-ES",
+    "fr-FR",
+    "it-IT",
+    "ja-JP",
+    "pt-BR"
+  ]
 }

@@ -98,7 +98,7 @@
     <string name="ui_method_one_step_per_line_322349" formatted="false">做法 · 每行一个步骤</string>
     <string name="ui_minutes_1_1440_5357e2" formatted="false">分钟 (1–1440)</string>
     <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">没有注册、广告或分析传输。食谱和厨房数据保留在此设备上。设备上运行英文照片识别。网站导入联系所请求的网站并重定向。语音为一键通；您的语音提供商可能会在线处理音频。 DishNest 不存储原始音频。配置后，账单会将亚马逊用户和收据标识符发送到验证服务和亚马逊；签名的收据将被私下存储以供恢复和离线访问。云备份未连接。</string>
-    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">订阅可通过亚马逊续订，直至在您的亚马逊订阅设置中取消。在您确认之前，亚马逊会显示适用的价格、计费周期和任何报价。终身购买是一次付款。 DishNest 不承诺试用。</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">订阅会通过Amazon续订，直到您在Amazon订阅设置中取消。确认前，Amazon会显示适用价格、计费周期和可用优惠。终身访问权限只需支付一次。DishNest不承诺提供免费试用期。</string>
     <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">厨房笔记</string>
     <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">默认关闭。计数不包含食谱内容、音频、名称或标识符。没有任何内容被传送。关闭会删除这些计数器。禁用计费时，购买和试用转化计数处于非活动状态。</string>
     <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">一张清单，一家打火机店</string>
@@ -165,7 +165,7 @@
     <string name="billing_no_purchases">未找到此亚马逊帐户的有效高级购买。</string>
     <string name="premium_required">此功能需要 DishNest Premium。打开“设置”以查看可用计划。</string>
     <string name="premium_features">无限食谱、食谱导入和可重复使用的膳食计划模板。</string>
-    <string name="premium_terms">订阅可通过亚马逊续订，直至在您的亚马逊订阅设置中取消。在您确认之前，亚马逊会显示适用的价格、计费周期和任何报价。终身购买是一次付款。 DishNest 不承诺试用。</string>
+    <string name="premium_terms">订阅会通过Amazon续订，直到您在Amazon订阅设置中取消。确认前，Amazon会显示适用价格、计费周期和可用优惠。终身访问权限只需支付一次。DishNest不承诺提供免费试用期。</string>
     <string name="premium_cache">已验证的访问最多可缓存 24 小时，以任何已知的订阅到期时间为限。如果验证过期，请重新连接并恢复。保存的食谱仍然可用。</string>
     <string name="edition_free">免费版·25个配方限制</string>
     <string name="edition_premium">高级版</string>

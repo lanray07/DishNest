@@ -98,7 +98,7 @@
     <string name="ui_method_one_step_per_line_322349" formatted="false">做法 · 每行一個步驟</string>
     <string name="ui_minutes_1_1440_5357e2" formatted="false">分 (1–1440)</string>
     <string name="ui_no_registration_advertising_or_a_00a2f4" formatted="false">沒有註冊、廣告或分析傳輸。食譜和廚房數據保留在此設備上。設備上運行英文照片識別。網站匯入聯繫所請求的網站並重新導向。語音為一鍵通；您的語音提供者可能會在線上處理音訊。 DishNest 不儲存原始音訊。配置後，帳單會將亞馬遜用戶和收據識別碼發送到驗證服務和亞馬遜；簽署的收據將私下儲存以供恢復和離線存取。雲端備份未連線。</string>
-    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">訂閱可透過亞馬遜續訂，直至在您的亞馬遜訂閱設定中取消。在您確認之前，亞馬遜會顯示適用的價格、計費週期和任何報價。終身購買是一次付款。 DishNest 不承諾試用。</string>
+    <string name="ui_no_store_prices_free_trials_or_p_dbbbec" formatted="false">訂閱會透過Amazon續訂，直到您在Amazon訂閱設定中取消。確認前，Amazon會顯示適用價格、計費週期和可用優惠。終身使用權限只需付款一次。DishNest不承諾提供免費試用期。</string>
     <string name="ui_notes_from_your_kitchen_043bc7" formatted="false">廚房筆記</string>
     <string name="ui_off_by_default_counts_contain_no_6ec589" formatted="false">預設為關閉。計數不包含食譜內容、音訊、名稱或識別碼。沒有任何內容被傳送。關閉會刪除這些計數器。停用計費時，購買和試用轉換計數處於非活動狀態。</string>
     <string name="ui_one_list_a_lighter_shop_ba8c84" formatted="false">一張清單，一家打火機店</string>
@@ -165,7 +165,7 @@
     <string name="billing_no_purchases">未找到此亞馬遜帳戶的有效高級購買。</string>
     <string name="premium_required">此功能需要 DishNest Premium。開啟“設定”以查看可用計劃。</string>
     <string name="premium_features">無限食譜、食譜匯入和可重複使用的飲食規劃範本。</string>
-    <string name="premium_terms">訂閱可透過亞馬遜續訂，直至在您的亞馬遜訂閱設定中取消。在您確認之前，亞馬遜會顯示適用的價格、計費週期和任何報價。終身購買是一次付款。 DishNest 不承諾試用。</string>
+    <string name="premium_terms">訂閱會透過Amazon續訂，直到您在Amazon訂閱設定中取消。確認前，Amazon會顯示適用價格、計費週期和可用優惠。終身使用權限只需付款一次。DishNest不承諾提供免費試用期。</string>
     <string name="premium_cache">已驗證的存取最多可快取 24 小時，以任何已知的訂閱到期時間為限。如果驗證過期，請重新連線並恢復。保存的食譜仍然可用。</string>
     <string name="edition_free">免費版·25個配方限制</string>
     <string name="edition_premium">高級版</string>

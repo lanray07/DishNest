@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 2,
+  "checkedAt": "2026-12-03T21:14:44.866534+00:00",
+  "receiptSha256": "8cffbdfe7a3d6fceeb3ec4789bb4a6935b2740db9e67cb3d8b9a1107fcc001b4",
+  "manifestSha256": "86abdb3a11195cc0ef8088612bfcd0d63798151715a23fb4f2f76ca9ebcc489e",
+  "renderedReadback": {
+    "path": "artifacts/amazon-artwork-readback-20261203.json",
+    "sha256": "63a7c465bceb5341993f07f5d4c96581da6c58cfce468ec0ecbabbe2f66a9852"
+  },
+  "localFileMatchVerified": true,
+  "locales": {
+    "en-US": {
+      "locale": "en-US",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.38636c16d44a4fc0ab7e96445d265e5f",
+        "screenshot_amzn1.dex.asset.711a8cc2a3e24fe3b08584406bcb267c",
+        "screenshot_amzn1.dex.asset.5ef7e68fa51a4b79b3281ac47f3e4366",
+        "screenshot_amzn1.dex.asset.03f4376c40d243a8acb7db492fa94213",
+        "screenshot_amzn1.dex.asset.2c61834c016145bab76adc8baf44b31c",
+        "screenshot_amzn1.dex.asset.c462843e88904946895d14d2dfb58ec8",
+        "screenshot_amzn1.dex.asset.30e0ad45bae94677ab13f1707d63341b",
+        "screenshot_amzn1.dex.asset.172db13dfbdc44f383d09e27017d8a3e"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "806b2a63359b2b671766e16933d37091bf34e612d9f1828e99a5d0d6c44818ff"
+        },
+        {
+          "id": "02",
+          "sha256": "f4f774af9e15ad289b28c0a68b5f6ffceaafd549f470f8f8400aeb0776cbe5f3"
+        },
+        {
+          "id": "03",
+          "sha256": "e31372e8f93fe71ea5c043bdde2336244be52abd887688ec96066e37744b3106"
+        },
+        {
+          "id": "04",
+          "sha256": "386b7acfc908b53e4fa2f7ef57c8dddc3735319889e523cd868f876b96cfa544"
+        },
+        {
+          "id": "05",
+          "sha256": "b739e08c7a51c9842fd6fd0e7f373265ac9ac6fd2caeb823ae7f8cfce8cba8b9"
+        },
+        {
+          "id": "06",
+          "sha256": "40b26ff1e2d98fb4a1fe06d5dce6cc2ddde5662946481e2fee99aa8a2dae776a"
+        },
+        {
+          "id": "07",
+          "sha256": "fa58abfcbfa10c86d1ec6299aebe8ca8c334a509172866dde81f8e525f503d93"
+        },
+        {
+          "id": "08",
+          "sha256": "d399d93580acb6a8328f481ee9edd80d551ea6ea683bb0085ad9d999cabd8675"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "617405d69ac6f2ff0ae07acd688cde3e55b7494b5cc1cc538d55382ae49df1ae"
+        }
+      ]
+    },
+    "de-DE": {
+      "locale": "de-DE",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.5a58c19e491d4958af137453a704783b",
+        "screenshot_amzn1.dex.asset.19560265978140a39230daf52f94fa4c",
+        "screenshot_amzn1.dex.asset.a1366a4a8f524093be700fe5f01fd96f",
+        "screenshot_amzn1.dex.asset.dde5267da6c146d2828c235e0b7b4302",
+        "screenshot_amzn1.dex.asset.986db18ebe5c4e95a2fd7e2700e52fda",
+        "screenshot_amzn1.dex.asset.39e6530f5bc244ee98fc99475bc6d9a1",
+        "screenshot_amzn1.dex.asset.d20c6fb0e7664ad28cc5992b0201964a",
+        "screenshot_amzn1.dex.asset.cb3bc07c3de14797a77ce90202b73077"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "d22ac947ee781ee37ee4f6de01eb26775563283996acb289ca7f54e912e3d5c1"
+        },
+        {
+          "id": "02",
+          "sha256": "c26285ada0e1b77892328db0fbe5c9cadb959a3a6e17a384f39a4948a02c2f9f"
+        },
+        {
+          "id": "03",
+          "sha256": "64799afd7f0307883b811878ca32df893c61cf456ae5db10135d39fc3d9df376"
+        },
+        {
+          "id": "04",
+          "sha256": "98031dce922d262a3c878c137a74002ddd1766b76051a79e3bbc5a5c6dc3ea95"
+        },
+        {
+          "id": "05",
+          "sha256": "0b2db42a7b0ff95ac2f3cc38a7061e194e3692546b5f8ca0fe113472fecd05b0"
+        },
+        {
+          "id": "06",
+          "sha256": "a84f197b7b0afa80d12fc37816194cc81151617cd748255bd5585c5bf3122bae"
+        },
+        {
+          "id": "07",
+          "sha256": "312c0cf749ec90d76be7a6093668a3e308124ac2bd0edf3fabcf307783b74d92"
+        },
+        {
+          "id": "08",
+          "sha256": "8685c448a228062cd0091c97ea495d6cbe7c2a998e9b1919018b23ef57e94034"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "6837c87eaf332130d06276b7c3dd700dcb3f8104fcc3ed84aa331ac8c4af0669"
+        }
+      ]
+    },
+    "en-GB": {
+      "locale": "en-GB",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.29172caaa7704247b4f831376fb5ab8d",
+        "screenshot_amzn1.dex.asset.75b3fb55429e4884b060124123674d9f",
+        "screenshot_amzn1.dex.asset.144ac1f22c9b486dab7ed3a08655b7e2",
+        "screenshot_amzn1.dex.asset.7a37380575cc4f6388203a646b6e3b24",
+        "screenshot_amzn1.dex.asset.0327dd5dc16b4d6189d3c8c51a8cdf78",
+        "screenshot_amzn1.dex.asset.66fe052337a24eafa7e439b6e52f29e2",
+        "screenshot_amzn1.dex.asset.ab81f358dca24d6d8db442d679b11de9",
+        "screenshot_amzn1.dex.asset.81af2214bd564d9f85a98cf341c89eb0"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "fcb0242737908845a08c7f3342e6a2461af1a1947a7ec3e89fd4eb424b3dbbb5"
+        },
+        {
+          "id": "02",
+          "sha256": "008cab4dc738999dd2e01a41b3271e80641f309c4b359c782f3edc2ade991ed6"
+        },
+        {
+          "id": "03",
+          "sha256": "03cc1559e35b40f81a368ee269b8b70cb74fb15032c10eac026bcfd82cb9986a"
+        },
+        {
+          "id": "04",
+          "sha256": "306c756edcd3bb22ff16c4ae80b69e540e15809a38dd2d63ee885bbaf130a46a"
+        },
+        {
+          "id": "05",
+          "sha256": "b739e08c7a51c9842fd6fd0e7f373265ac9ac6fd2caeb823ae7f8cfce8cba8b9"
+        },
+        {
+          "id": "06",
+          "sha256": "35c50506f003a8724edddf964f98bebc63360bd86f3141be2e400de091788f99"
+        },
+        {
+          "id": "07",
+          "sha256": "a042fe1b9fe8bf360320b2cc19ec2c12fec54c21438dd074e710a37478f6d39d"
+        },
+        {
+          "id": "08",
+          "sha256": "d399d93580acb6a8328f481ee9edd80d551ea6ea683bb0085ad9d999cabd8675"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "617405d69ac6f2ff0ae07acd688cde3e55b7494b5cc1cc538d55382ae49df1ae"
+        }
+      ]
+    },
+    "es-ES": {
+      "locale": "es-ES",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.e0e54190e36c4c45bbb639ea3d504bb2",
+        "screenshot_amzn1.dex.asset.e33bfc8ae9f5484590f1cee152970c14",
+        "screenshot_amzn1.dex.asset.d4aece9ab3f1436c89438acac55fcaf5",
+        "screenshot_amzn1.dex.asset.c0ce9142e1644142bce4ffcfb68beb8a",
+        "screenshot_amzn1.dex.asset.722fbce76d854212b0c2f2c127c89602",
+        "screenshot_amzn1.dex.asset.9a1852824ab0420c83e6a75969238b95",
+        "screenshot_amzn1.dex.asset.07be0c34a88146b7a706150cb70269ff",
+        "screenshot_amzn1.dex.asset.496f6b3b4be647c19be98a4bd44d683a"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "603bd161ce5aadf82e0d6476c445610502147df97aeac307ead1a7e8ee1deebd"
+        },
+        {
+          "id": "02",
+          "sha256": "efa1f6c6856fbccc56c120b2ad7d26845d3c0188c0b80f372c21791856d02f62"
+        },
+        {
+          "id": "03",
+          "sha256": "5e679660e7293a4bdbe9ac3bce8445e4e52dc479164a766db05ec8f9615e1236"
+        },
+        {
+          "id": "04",
+          "sha256": "5f3728ce84bc8322438a2c2db5d0e2f1dab5d5e28a1d3278817a2b7f1618c5a1"
+        },
+        {
+          "id": "05",
+          "sha256": "7786f30fef4241ccb232451729785c6374104dc8f3c940d7cad032657eec9f6e"
+        },
+        {
+          "id": "06",
+          "sha256": "b0727e8e1c66441dd318bbc4aa64f31128b1c773a9adb81b846639358a4f56fc"
+        },
+        {
+          "id": "07",
+          "sha256": "c1644f1a94218ec4c82008791036ccd88c305d3bb802c15d8d8af38065222ff1"
+        },
+        {
+          "id": "08",
+          "sha256": "05d69876c1d1ccd003b7ae798e98f50f3e9157b5330880ee0cca0f0dd69446e6"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "86cadc661346352f5fb7785e61fd9a4f013621a8d1703af089ad7c9dd708f58d"
+        }
+      ]
+    },
+    "fr-FR": {
+      "locale": "fr-FR",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.5e3778c26fd64e819a5672e45d3b0648",
+        "screenshot_amzn1.dex.asset.8cdce1f857aa4114a86925d5b2bb8009",
+        "screenshot_amzn1.dex.asset.088dca49632c43bda0743ae0bd531df6",
+        "screenshot_amzn1.dex.asset.6332a2bcff6d487195e5ee5bea877fc2",
+        "screenshot_amzn1.dex.asset.3e3bcfbba3cd4b0d9e969bae1718ac38",
+        "screenshot_amzn1.dex.asset.f8bee450b410470999f414e4a32d98b1",
+        "screenshot_amzn1.dex.asset.8c6a0cf32da54399aa1ffa85b86c494b",
+        "screenshot_amzn1.dex.asset.2ee3417440f24b298402e7dfe91cf4c9"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "cd92ca54e1f473bcf6ce1a98a846b52f5b9a39bbfcf7d587d00f157e60917753"
+        },
+        {
+          "id": "02",
+          "sha256": "bcf210282897e30f6c3f6e673bddd1d657ce1486977d72ce71c7c297e58a61e1"
+        },
+        {
+          "id": "03",
+          "sha256": "84e53cc551d3f13cf23e97f4400ed840e2cde82fac05b5c67a1dd24fcddb7138"
+        },
+        {
+          "id": "04",
+          "sha256": "345140e98514a366836dc080175061ffd9c852017aabf6a11d356d0eed422301"
+        },
+        {
+          "id": "05",
+          "sha256": "d1e971b42f3620af14ac14d15157e0a969dd8015c0b76ad9c10c3ad6e40ec393"
+        },
+        {
+          "id": "06",
+          "sha256": "3bee2632edd194b41e6abc8ff8e0804065d28460c4ab75f29fc3a10b06ae5ce0"
+        },
+        {
+          "id": "07",
+          "sha256": "6759fa35e2d0c063bb3fc23c929aee44a7d1d0a4f09338f28ea69aa82f91b52e"
+        },
+        {
+          "id": "08",
+          "sha256": "34802f3c1fa09bbf130069560bc25ed39aa9d180af9b048ff6b6b2a473b9ca87"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "e57cb0fd76c71db8034102328c7d58ee0a71b653fdaa76a22c2f70d496aa2a8e"
+        }
+      ]
+    },
+    "it-IT": {
+      "locale": "it-IT",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.b27cd260d6454006b96fd6b953af06cd",
+        "screenshot_amzn1.dex.asset.7a76daf3beed43cfa07fc5f5811626d2",
+        "screenshot_amzn1.dex.asset.5831b00f30b943ef9e29d30fe3e8ceaa",
+        "screenshot_amzn1.dex.asset.914a46f5adfe4b92815e5dd1e44d5796",
+        "screenshot_amzn1.dex.asset.4f87082d83794329bba15f2fa426b7cf",
+        "screenshot_amzn1.dex.asset.93f58c3411804af0a4588fbaf50707e6",
+        "screenshot_amzn1.dex.asset.f05402dfbeac4c769c90006932555eb0",
+        "screenshot_amzn1.dex.asset.663b3e3f24d2462b9280d5a837fad9b7"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "7e48137ca04d17e73df972a4424dd89c0e4cd6ad1317673f44e8104b175d20ac"
+        },
+        {
+          "id": "02",
+          "sha256": "40674e1660396c1209e2401d2f4f89fec7119d65dbb5ea76568133f4fc2777bb"
+        },
+        {
+          "id": "03",
+          "sha256": "2b323b39aafe1efed358f87f0f394e916c0494f3f4656492ba1da4b363a874a3"
+        },
+        {
+          "id": "04",
+          "sha256": "282ce48d11c8e65c2c218b5f7d9ec20c0f598c3b4c952b69cce9fbc140bfa08b"
+        },
+        {
+          "id": "05",
+          "sha256": "2bb3d48cd324f8492ba8b95a96ded32c1bb7ce14fb2a725843cdc337a857ff35"
+        },
+        {
+          "id": "06",
+          "sha256": "56218a15e36484e3198c576819150f80013a8cca89a15e1114af693188324359"
+        },
+        {
+          "id": "07",
+          "sha256": "366e9cb846514726e6a7da2731d52ca7c234bea6e9aadeb28507ef8e798143cf"
+        },
+        {
+          "id": "08",
+          "sha256": "6dc170624ad0f1c17840305419a2c2660c493c59aec3ad7fe41bd22d33cfa2f9"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "4920b2035cec799d14085cf43ed5c28cf5f042ed40f280e8053ed5b12f657caf"
+        }
+      ]
+    },
+    "ja-JP": {
+      "locale": "ja-JP",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.2d03b7b0d1a34a16ab3aafc97f0855d8",
+        "screenshot_amzn1.dex.asset.b7fece5d946c424285840c2f900964c8",
+        "screenshot_amzn1.dex.asset.36450905e6bd47df91fc97fd0b3adddc",
+        "screenshot_amzn1.dex.asset.c13af88093bd46a384043be2e0db3098",
+        "screenshot_amzn1.dex.asset.8acc8a592f02489b8db437c9081508c4",
+        "screenshot_amzn1.dex.asset.a9033d49bd9d43feb6f5ece35c5d3478",
+        "screenshot_amzn1.dex.asset.d8cbbc91df7d490db3cfb0a314192844",
+        "screenshot_amzn1.dex.asset.8f5aaa3689904ff1b44422ebfe346de9"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "d18be62c74b1993105ac0f50119c46bb36bd3adcb8bcc40d7f7ac8852b0e0c7c"
+        },
+        {
+          "id": "02",
+          "sha256": "7dafbde7b451d0d32e5276d3c2c94101b9572fd95fd96b532f0b9a2facfe3e15"
+        },
+        {
+          "id": "03",
+          "sha256": "f556fd318d3911e878041c91714067b6b271753cc106ee568d4fb9e25318c435"
+        },
+        {
+          "id": "04",
+          "sha256": "d40c6c63f0118575c2d10cc65ef7bf72ab88ea5dc4c231123bb495c0c9d979ca"
+        },
+        {
+          "id": "05",
+          "sha256": "c206f0d14d240a1857691e4b207592565f4a51ffc8e2bc48be23d7c6dea96135"
+        },
+        {
+          "id": "06",
+          "sha256": "ee171ec2104162a0a832121cae3fd7fa8056738c7628e892ef9f8b04c3486991"
+        },
+        {
+          "id": "07",
+          "sha256": "cb2220c3b63982d4ad4427b515e209090575f49d4bbe12178573be037ea460dd"
+        },
+        {
+          "id": "08",
+          "sha256": "61c59256594d61b9b8e191d329aca016be900092f8eb48a09e879d1b15f3bc50"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "159c890895b53398696b5f0bcbbb218b0bb01feb67d8edbc05dc2dc51e05cdb1"
+        }
+      ]
+    },
+    "pt-BR": {
+      "locale": "pt-BR",
+      "screenshots": [
+        "screenshot_amzn1.dex.asset.8e85edf947374dfcbf906db412cfe643",
+        "screenshot_amzn1.dex.asset.a802da2bb93d4515a11d000337ae468d",
+        "screenshot_amzn1.dex.asset.958f7c3b264449dfb960662048aadf1a",
+        "screenshot_amzn1.dex.asset.51f93f2ca3c4472dbce3b0a80c85d2da",
+        "screenshot_amzn1.dex.asset.8af935da53544731aad1c3d6e9a83dd3",
+        "screenshot_amzn1.dex.asset.630150c33def41469f2718553f1b4b65",
+        "screenshot_amzn1.dex.asset.c1f5fedb9428410cb9d85c00468c5c84",
+        "screenshot_amzn1.dex.asset.257925e84b2142d6a9c0653ad3585abe"
+      ],
+      "promo": true,
+      "persisted_after_reload": true,
+      "saved_files_match": true,
+      "screenshot_order": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "problems": [],
+      "assets": [
+        {
+          "id": "tablet_large_icon",
+          "sha256": "8dc0888514df038414054daca5f567854d6734797430b12d7fc34e0b3ae60529"
+        },
+        {
+          "id": "tablet_small_icon",
+          "sha256": "26884479a2d55089e5a32cc1234a32be8b7171526725b6f7101f06f6bf87e370"
+        },
+        {
+          "id": "01",
+          "sha256": "2a20bc0a72288abe9f2fae173e92ab3b71a1c92a20ea53b7a89d2eff19aedd7c"
+        },
+        {
+          "id": "02",
+          "sha256": "d625a5a051bc208046a14058b15afdebf1921791a15bf3bd94eb30ef7ea517b9"
+        },
+        {
+          "id": "03",
+          "sha256": "ccfb5e66d29c6d16428a0637adfae741f6d31eb27320c7501151ddc25f4775ce"
+        },
+        {
+          "id": "04",
+          "sha256": "b159b4ba91315bf1b2913afe9b88306d938e6a23504158b361b48d570914b7f2"
+        },
+        {
+          "id": "05",
+          "sha256": "4175a402f3cf7d18c9a3dd59dfc20a68939f7def85ea99f5a71d0ac04e74f5df"
+        },
+        {
+          "id": "06",
+          "sha256": "ea02bbcba89117b43563210a591469312ba0a165f6a45ffdebaac60a3f0a3406"
+        },
+        {
+          "id": "07",
+          "sha256": "035c7803d060b1eb81f5ec4bee51e8a457f7a8f918d5f3d08257fddd1f9054c7"
+        },
+        {
+          "id": "08",
+          "sha256": "99d1bccd5b6c66c7103e37f5548e83c1f3006a026fd168b3dad493a367244543"
+        },
+        {
+          "id": "tablet_promotional_image",
+          "sha256": "c615257bc3f2debf775838f84ca524d0c8cc2efab86a23345a9ca27a3eef450c"
+        }
+      ]
+    }
+  },
+  "nativeLanguageApproved": false,
+  "appDataAccessed": false,
+  "paidServicesEnabled": false,
+  "publicSubmissionPerformed": false,
+  "deploymentPerformed": false,
+  "observationMethod": "Rendered DOM readback with exact saved-image bundles; no screenshot used as a substitute for saved-byte verification"
+}
