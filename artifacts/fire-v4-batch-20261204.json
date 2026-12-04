@@ -1,0 +1,61 @@
+{
+  "startedAt": "2026-12-04T06:30:57.555129+00:00",
+  "versionCode": 4,
+  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+  "ordinaryFilesCompared": 5,
+  "individualPrivateHashesStored": false,
+  "ordinaryAppUninstalled": false,
+  "paidServiceEnabled": false,
+  "publicSubmission": false,
+  "steps": [
+    {
+      "check": "native",
+      "exitCode": 0,
+      "elapsedSeconds": 24.1
+    },
+    {
+      "check": "smoke",
+      "exitCode": 0,
+      "elapsedSeconds": 48.6
+    },
+    {
+      "check": "settings",
+      "exitCode": 0,
+      "elapsedSeconds": 324.3
+    },
+    {
+      "check": "layout",
+      "exitCode": 0,
+      "elapsedSeconds": 78.6
+    },
+    {
+      "check": "offline",
+      "exitCode": 0,
+      "elapsedSeconds": 85.8
+    },
+    {
+      "check": "documents",
+      "exitCode": 0,
+      "elapsedSeconds": 580.1
+    },
+    {
+      "check": "normal_timer",
+      "exitCode": 0,
+      "elapsedSeconds": 52.6
+    },
+    {
+      "check": "blocked_notifications",
+      "exitCode": 0,
+      "elapsedSeconds": 69.6
+    },
+    {
+      "check": "forced_idle",
+      "exitCode": 0,
+      "elapsedSeconds": 532.3
+    }
+  ],
+  "keepAwakeRestored": true,
+  "ordinaryApkAndPersistentFilesUnchanged": true,
+  "finishedAt": "2026-12-04T07:00:59.527146+00:00",
+  "passed": true
+}

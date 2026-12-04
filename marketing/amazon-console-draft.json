@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "app_id": "amzn1.devportal.mobileapp.1bbe80d1ddbc41fc93ff86b564f17f07",
   "release_id": "amzn1.devportal.apprelease.22589c786046463387ac9edcee9d38e0",
   "console_review_url": "https://developer.amazon.com/apps-and-games/console/app/amzn1.devportal.mobileapp.1bbe80d1ddbc41fc93ff86b564f17f07/release/amzn1.devportal.apprelease.22589c786046463387ac9edcee9d38e0/submission/review-and-submit",
@@ -33,21 +33,22 @@
   "local_data_deletion_instructions_url": "https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt",
   "asset_approval": false,
   "tablet_screenshot_drafts_uploaded": 8,
-  "app_file_uploaded": false,
+  "app_file_uploaded": true,
   "export_compliance_certified": false,
   "submitted": false,
   "remaining": [
-    "Publisher-signed release APK",
-    "Device compatibility selection after APK upload",
-    "Publisher export-compliance certification",
-    "All outstanding product, billing, legal, localization and hardware readiness gates"
+    "Exact publisher-signed production APK hardware and purchase acceptance with data-preserving recovery",
+    "Review the 12 selected tablet models and API-36 exclusions",
+    "Verify testing-instructions persistence before final submission",
+    "Publisher export-compliance certification at final submission",
+    "All outstanding billing, legal, native-language and hardware readiness gates"
   ],
   "promotional_image_uploaded": true,
   "privacy_draft_basis": "Conservative technical draft: on-device photos, notes, backup files and optional local counters are disclosed as collected; optional voice/provider processing and import network identifiers are disclosed for functionality. Provider-specific, production billing and legal review remain mandatory.",
   "privacy_reference": "https://developer.amazon.com/docs/app-submission/appstore-privacy-labels.html",
   "proof_screenshot": "artifacts/screens/amazon-console-draft.png",
   "testing_instructions_local_copy": "marketing/amazon-testing-instructions.txt",
-  "testing_instructions_status": "Entry did not persist after reload in three prior UI attempts. Local copy retained; final console save/submission must verify this field.",
+  "testing_instructions_status": "Correct local text remains entered in the live form. Reload/navigation and a later reload after a long save interval all returned an empty field. No standalone save control was offered; do not submit to force saving while release gates remain pending.",
   "submission_authorization": "User permits submission only if complete. Required readiness gates remain pending; no submission performed.",
   "description_locales": [
     "en-US",
@@ -221,5 +222,11 @@
     "it-IT",
     "ja-JP",
     "pt-BR"
-  ]
+  ],
+  "production_apk_version_code": 4,
+  "production_apk_sha256": "5fa77a4d51e8a5b99c5f8b152ca8e90c2197169e6e270b84c3edeae9a78689d2",
+  "production_draft_proof": "artifacts/amazon-production-draft-20261204.json",
+  "production_release_status": "Not Submitted",
+  "device_compatibility_selection_approved": false,
+  "testing_instructions_local_sha256": "8e7ab827e7f527a22576e427fecbd714e0e493eedb80323581c8b5e1c63db1e9"
 }

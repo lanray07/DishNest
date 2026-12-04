@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:19:33.031931+00:00",
+  "generatedAt": "2026-12-04T07:08:09.537811+00:00",
   "submission_ready": false,
   "publishing_permitted": false,
   "git_push_permitted": true,
@@ -73,9 +73,9 @@
     },
     {
       "check": "Fire language picker and privacy controls",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-settings-qa.json",
-      "remaining": "Verify French/Arabic cold language persistence, translated accessible usage labels, device-language reset and real QA deletion/consent UI; preserve ordinary app data and restore settings"
+      "remaining": ""
     },
     {
       "check": "Saved localized Amazon artwork matches selected exports",
@@ -157,51 +157,51 @@
     },
     {
       "check": "Physical Fire native components",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-native-qa.json; artifacts/fire-device-qa.json",
-      "remaining": "Run native SQLite, image/archive, OCR fixture and resource tests on the current APK"
+      "remaining": ""
     },
     {
       "check": "Physical Fire instrumentation smoke",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-device-qa.json",
-      "remaining": "Run the native/UI smoke suite on the selected device with the current isolated QA APK"
+      "remaining": ""
     },
     {
       "check": "Background Fire timer after process termination",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-background-alarm.json",
-      "remaining": "Run the two-process kitchen/timer probe on the exact installed QA app and runner APKs"
+      "remaining": ""
     },
     {
       "check": "Forced-idle Fire timer",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-doze-qa.json",
-      "remaining": "Run the bounded forced-idle probe on the current QA app and runner; verify notification, kitchen persistence, idle restoration and unchanged ordinary data"
+      "remaining": ""
     },
     {
       "check": "Fire background timer with notifications blocked",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-blocked-notifications.json",
-      "remaining": "Verify the actual QA notification switch, persisted handled timer and absent notification; restore the switch. A missing Settings hierarchy is not a pass"
+      "remaining": ""
     },
     {
       "check": "Fire offline smoke and selected-plan process recovery",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-offline-qa.json",
-      "remaining": "Run the exact installed QA smoke suite without connectivity, verify named-plan/persisted preferences across process restart and restore settings and ordinary data"
+      "remaining": ""
     },
     {
       "check": "Fire portrait/landscape with system large text",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-layout-qa.json",
-      "remaining": "Run QA recipe, pantry and named-plan flows in portrait/landscape at real system font scale 2.0; restore settings and preserve ordinary data"
+      "remaining": ""
     },
     {
       "check": "Fire local document-provider backup flows",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/fire-document-qa.json",
-      "remaining": "Exercise actual JSON/ZIP picker cancellation, export, nonempty-kitchen rejection and restore round trips on QA; preserve ordinary data and remove only test exports"
+      "remaining": ""
     },
     {
       "check": "Physical device QA",
@@ -236,14 +236,14 @@
     {
       "check": "Final store and website metadata",
       "status": "pending",
-      "evidence": "marketing/amazon-console-draft.json; artifacts/amazon-metadata-sync-20261203.json",
-      "remaining": "Twelve offered description locales and eight artwork sets are saved and reloaded; 19 local listing drafts exist. Native/legal/commercial approval, remaining website localization, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending"
+      "evidence": "marketing/amazon-console-draft.json; artifacts/amazon-metadata-sync-20261203.json; artifacts/amazon-production-draft-20261204.json",
+      "remaining": "Twelve descriptions and eight artwork sets are saved. The 4 December production-v4 draft upload was byte-matched after download and remains Not Submitted; it does not approve later binaries. Review device selection/API-36 exclusions, testing-instruction persistence, native/legal/commercial approval, website localization, final store URL and approved hardware screenshots before submission"
     },
     {
       "check": "Core product implementation",
-      "status": "pending",
+      "status": "passed",
       "evidence": "artifacts/core-product-qa.json; docs/PRODUCT_ACCEPTANCE.md",
-      "remaining": "Verify executed core implementation tests and isolated Fire flows. Full provider/device, language and commercial approvals remain separate release gates."
+      "remaining": ""
     }
   ]
 }

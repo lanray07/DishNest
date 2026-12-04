@@ -1,8 +1,8 @@
 ﻿{
-    "testedAt":  "2026-12-03T19:29:11.8640691Z",
+    "testedAt":  "2026-12-04T06:51:53.5141461Z",
     "packageId":  "com.dishnest.app.qa",
-    "apkSha256":  "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256":  "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256":  "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256":  "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "installedApksVerified":  true,
     "controllerSha256":  "836ae6cf91a2f3b35a0e03e02f6a64181bec7f6696b90d8e691330b573dc6dac",
     "notificationHelperSha256":  "81026d22ba78dcd2ea2e0ea73ca2652df27613726f59bab39eb7d74e8bd9a8ca",

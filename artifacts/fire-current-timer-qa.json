@@ -1,22 +1,30 @@
 {
-  "testedAt": "2026-12-03T19:27:12.171576+00:00",
+  "testedAt": "2026-12-04T07:00:59.527146+00:00",
+  "versionCode": 4,
   "passed": true,
   "stages": [
     {
       "name": "alarm",
-      "passed": true
+      "passed": true,
+      "report": "artifacts/fire-background-alarm.json",
+      "reportSha256": "5aded916538cb0a06baf98e1ab7bff83622c4d769a006f448788d024158e3620"
     },
     {
       "name": "blocked-notifications",
-      "passed": true
+      "passed": true,
+      "report": "artifacts/fire-blocked-notifications.json",
+      "reportSha256": "1395574014d3baca925513d86b62846ba97a17c63fbe1321d78b63436581ce41"
     },
     {
       "name": "forced-idle",
-      "passed": true
+      "passed": true,
+      "report": "artifacts/fire-doze-qa.json",
+      "reportSha256": "7512ea15dc7e087ebdc7d942d21a00e71504a6aecff5a816f1799be5e70f4376"
     }
   ],
   "paidServicesEnabled": false,
   "publicSubmissionPerformed": false,
   "keepAwakeRestored": true,
-  "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c"
+  "ordinaryApkAndPersistentFilesUnchanged": true,
+  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb"
 }

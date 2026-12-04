@@ -1,13 +1,18 @@
 No DishNest account, login, or access code is required.
 
-This is an incomplete development-preview draft. No publisher-signed release APK has been uploaded. Amazon purchases are disabled in current local builds; do not interpret this draft as successful IAP or production-release testing.
+This is an unsubmitted pre-release candidate: version 0.1.0, version code 4. The publisher-signed production APK enables Amazon IAP with receipt verification. The separate disposable QA APK disables purchases. Uploading this candidate does not establish completed purchase lifecycle or production-device approval.
 
-Core review flow for the preview:
+Core review flow:
 1. Launch into an empty private kitchen. Add a recipe with a title, serving size, ingredient and cooking step. Save, reopen and edit it.
 2. Assign the recipe to a day and meal slot in Meal planner. Adjust servings and generate a shopping list. Compatible quantities consolidate and compatible pantry quantities are deducted.
 3. Add a pantry item and optional check date. Pantry reminders are off by default and require opt-in; device settings can delay notifications.
 4. Start cooking. Check touch navigation, spoken instructions where a supported TTS provider exists, and independent timers. Denying the microphone must leave touch controls usable. Speech recognition depends on the installed provider and may use its network service.
-5. Review recipe text, permitted HTTPS Recipe JSON-LD or cropped English photo OCR before saving. Check recognized text for errors. Imports and additional commercial features require Premium access. Explicit demo exploration is limited to billing-disabled development builds and is not evidence of a purchase entitlement.
+5. Review recipe text, permitted HTTPS Recipe JSON-LD or cropped English photo OCR before saving. Check recognized text for errors. Imports, additional plans, templates and combined-plan shopping require Premium access. The production candidate does not offer the billing-disabled development demo.
 6. Export a JSON or photo-inclusive ZIP backup. Restore requires an empty kitchen. Settings can delete kitchen data locally; exported files remain under user control, and kitchen-data deletion preserves purchase records.
 
-Before release: complete live Amazon catalog/verifier testing, publisher signing and exact signed-APK device testing, privacy/legal approval, native-language review and the remaining hardware/accessibility matrix. Prepared store images are drafts pending final hardware and market approval.
+7. Change the app language in Settings or return to the device language. Nineteen locale variants are implemented, including Arabic RTL. System light/dark appearance is supported. User recipe text remains unchanged. Local usage counts are optional and off by default; opting out clears those counts.
+8. Check the Premium screen: lifetime is the main offer, with monthly and annual subscriptions also available. Amazon supplies local prices and billing periods before confirmation. No free trial is promised. Restore purchases and Amazon subscription management are available. The free edition permits up to 25 recipes and one meal plan; the free backup recovery path remains available after Premium expires.
+
+Use only Amazon-authorized review/test transactions for purchase QA. The production verification profile rejects test/beta receipts; the private LAT candidate uses its separate LAT verification profile. Do not count the billing-disabled QA demo or compiled receipt fixtures as genuine purchase approval.
+
+Public submission remains on hold. Required remaining checks include genuine annual expiry/lifetime and the remaining Amazon purchase lifecycle, exact production-signed hardware testing with a verified recovery path, portable publisher-key recovery, native-language review, publisher privacy/licensing approval and the broader speech/accessibility/hardware matrix. Amazon case 22703564641 is still pending Amazon action as checked on 4 December 2026. Store artwork is synchronized to the saved host compositions, with native-language and final hardware/market approval pending.

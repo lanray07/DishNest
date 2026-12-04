@@ -16,6 +16,6 @@ Tap assignment satisfies the planner's drag-or-tap interaction requirement. Clou
 - Actual microphone/provider, real-photo OCR, TalkBack and the broader physical-device/reboot/clock/idle matrix.
 - Amazon's genuine annual expiry and lifetime purchase lifecycle checks; support case 22703564641 remains the external dependency.
 - Exact production-signed APK installation and end-to-end purchases. The ordinary app has a different certificate and exists in two Fire profiles. Only the owner profile is accessible for a verified backup, so neither installation may be removed for this session.
-- Portable recovery of the original publisher key, publisher legal/privacy/licensing approval, final console copy/artwork synchronization and upload verification.
+- Portable recovery of the original publisher key, publisher legal/privacy/licensing approval, supported-device approval and final review submission. The production v4 APK was uploaded only to an unpublished draft and downloaded back byte-for-byte on 4 December; testing-instruction persistence remains unverified. Six newer Alexa tablets require API 36 and remain excluded from the API-35 candidate. Twelve descriptions and eight artwork sets were synchronized on 3 December; native and commercial/legal approval remain separate.
 
 Local resource completeness, successful host tests, a signed production candidate and Free-plan verifier operation are narrow checks. They do not establish release approval. Public submission remains on hold until every required gate passes.

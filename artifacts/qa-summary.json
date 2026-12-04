@@ -196,13 +196,13 @@
   "device_instrumentation": {
     "packageId": "com.dishnest.app.qa",
     "ordinaryAppModified": false,
-    "testedAt": "2026-12-03T18:40:25.3804871Z",
+    "testedAt": "2026-12-04T06:32:10.2707795Z",
     "model": "KFTRWI",
     "androidVersion": "9",
     "api": "28",
     "locale": "en-GB",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "tests": 15,
     "passedTests": 15,
     "failedTests": 0,
@@ -236,12 +236,12 @@
     "storeSubmission": false,
     "remoteDeployment": false
   },
-  "physical_fire_qa": "Pending current APK rerun; retained device results are historical. Full hardware matrix also pending.",
+  "physical_fire_qa": "Isolated device observations apply only to their exact APK hashes; the broader hardware matrix and production-signed acceptance remain pending",
   "billing_qa": "16 service tests pass; current App Tester evidence pending. Default release purchases remain disabled.",
   "localisation_release_gate": "Resource coverage complete across 19 locale variants; contextual billing disclosures checked. Native approval and remaining interpolation/voice/marketing work pending. See localisation/validation.json.",
   "store_submission": "Public release not performed; historical private LAT monthly/annual evidence does not approve the current binary or remaining annual expiry/lifetime tests",
   "website_deployment": "not performed; local checks only",
-  "core_product_implementation_verified": false,
+  "core_product_implementation_verified": true,
   "core_product_scope": "Implementation evidence only; language, provider/device, legal and purchase approval remain separate",
   "isolated_app_tester": {
     "current": false,
@@ -339,12 +339,12 @@
     "uploadedCandidateSha256": "ad8b317d8088ee16a2999751d2a300775d5663621fbaf327d2dbf4abd19155bc"
   },
   "fire_native_qa": {
-    "testedAt": "2026-12-03T18:39:19.800791+00:00",
+    "testedAt": "2026-12-04T06:31:00.582189+00:00",
     "model": "KFTRWI",
     "api": "28",
     "packageId": "com.dishnest.app.qa",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "controllerSha256": "ebb4d3f51fa6e181bbdb2d437d0e0d53db835c59cb716b81acf4a77c02f90cc2",
     "dataGuardSha256": "f3ca8ffcc90304f4423ff49e6c6159aad7d482e8c76f64c496e1196a97641ba9",
     "passed": true,
@@ -359,8 +359,8 @@
     "passedTests": 6,
     "ordinaryDataHashesUnchanged": true
   },
-  "fire_native_qa_current": false,
-  "device_instrumentation_current": false,
+  "fire_native_qa_current": true,
+  "device_instrumentation_current": true,
   "visual_localization": {
     "passed": true,
     "locales": [
@@ -1434,13 +1434,13 @@
   "fire-device-qa": {
     "packageId": "com.dishnest.app.qa",
     "ordinaryAppModified": false,
-    "testedAt": "2026-12-03T18:40:25.3804871Z",
+    "testedAt": "2026-12-04T06:32:10.2707795Z",
     "model": "KFTRWI",
     "androidVersion": "9",
     "api": "28",
     "locale": "en-GB",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "tests": 15,
     "passedTests": 15,
     "failedTests": 0,
@@ -1475,10 +1475,10 @@
     "remoteDeployment": false
   },
   "fire-blocked-notifications": {
-    "testedAt": "2026-12-03T19:29:11.8640691Z",
+    "testedAt": "2026-12-04T06:51:53.5141461Z",
     "packageId": "com.dishnest.app.qa",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "installedApksVerified": true,
     "controllerSha256": "836ae6cf91a2f3b35a0e03e02f6a64181bec7f6696b90d8e691330b573dc6dac",
     "notificationHelperSha256": "81026d22ba78dcd2ea2e0ea73ca2652df27613726f59bab39eb7d74e8bd9a8ca",
@@ -1505,7 +1505,7 @@
     "notificationSettingAfter": true
   },
   "submission-readiness": {
-    "generatedAt": "2026-12-03T21:19:33.031931+00:00",
+    "generatedAt": "2026-12-04T07:08:09.537811+00:00",
     "submission_ready": false,
     "publishing_permitted": false,
     "git_push_permitted": true,
@@ -1579,9 +1579,9 @@
       },
       {
         "check": "Fire language picker and privacy controls",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-settings-qa.json",
-        "remaining": "Verify French/Arabic cold language persistence, translated accessible usage labels, device-language reset and real QA deletion/consent UI; preserve ordinary app data and restore settings"
+        "remaining": ""
       },
       {
         "check": "Saved localized Amazon artwork matches selected exports",
@@ -1663,51 +1663,51 @@
       },
       {
         "check": "Physical Fire native components",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-native-qa.json; artifacts/fire-device-qa.json",
-        "remaining": "Run native SQLite, image/archive, OCR fixture and resource tests on the current APK"
+        "remaining": ""
       },
       {
         "check": "Physical Fire instrumentation smoke",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-device-qa.json",
-        "remaining": "Run the native/UI smoke suite on the selected device with the current isolated QA APK"
+        "remaining": ""
       },
       {
         "check": "Background Fire timer after process termination",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-background-alarm.json",
-        "remaining": "Run the two-process kitchen/timer probe on the exact installed QA app and runner APKs"
+        "remaining": ""
       },
       {
         "check": "Forced-idle Fire timer",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-doze-qa.json",
-        "remaining": "Run the bounded forced-idle probe on the current QA app and runner; verify notification, kitchen persistence, idle restoration and unchanged ordinary data"
+        "remaining": ""
       },
       {
         "check": "Fire background timer with notifications blocked",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-blocked-notifications.json",
-        "remaining": "Verify the actual QA notification switch, persisted handled timer and absent notification; restore the switch. A missing Settings hierarchy is not a pass"
+        "remaining": ""
       },
       {
         "check": "Fire offline smoke and selected-plan process recovery",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-offline-qa.json",
-        "remaining": "Run the exact installed QA smoke suite without connectivity, verify named-plan/persisted preferences across process restart and restore settings and ordinary data"
+        "remaining": ""
       },
       {
         "check": "Fire portrait/landscape with system large text",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-layout-qa.json",
-        "remaining": "Run QA recipe, pantry and named-plan flows in portrait/landscape at real system font scale 2.0; restore settings and preserve ordinary data"
+        "remaining": ""
       },
       {
         "check": "Fire local document-provider backup flows",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/fire-document-qa.json",
-        "remaining": "Exercise actual JSON/ZIP picker cancellation, export, nonempty-kitchen rejection and restore round trips on QA; preserve ordinary data and remove only test exports"
+        "remaining": ""
       },
       {
         "check": "Physical device QA",
@@ -1742,14 +1742,14 @@
       {
         "check": "Final store and website metadata",
         "status": "pending",
-        "evidence": "marketing/amazon-console-draft.json; artifacts/amazon-metadata-sync-20261203.json",
-        "remaining": "Twelve offered description locales and eight artwork sets are saved and reloaded; 19 local listing drafts exist. Native/legal/commercial approval, remaining website localization, final store URL, approved hardware screenshots and the final publisher-signed app upload remain pending"
+        "evidence": "marketing/amazon-console-draft.json; artifacts/amazon-metadata-sync-20261203.json; artifacts/amazon-production-draft-20261204.json",
+        "remaining": "Twelve descriptions and eight artwork sets are saved. The 4 December production-v4 draft upload was byte-matched after download and remains Not Submitted; it does not approve later binaries. Review device selection/API-36 exclusions, testing-instruction persistence, native/legal/commercial approval, website localization, final store URL and approved hardware screenshots before submission"
       },
       {
         "check": "Core product implementation",
-        "status": "pending",
+        "status": "passed",
         "evidence": "artifacts/core-product-qa.json; docs/PRODUCT_ACCEPTANCE.md",
-        "remaining": "Verify executed core implementation tests and isolated Fire flows. Full provider/device, language and commercial approvals remain separate release gates."
+        "remaining": ""
       }
     ]
   },
@@ -1840,7 +1840,7 @@
   },
   "billing-live-contract": {
     "passed": true,
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "signer": "Deployed Cloudflare Worker with live Amazon RVS",
     "verifier": "Compiled Kotlin EntitlementVerifier",
     "checks": [
@@ -2350,14 +2350,14 @@
     "paidServicesEnabled": false,
     "publicSubmissionPerformed": false
   },
-  "blocked_notifications_current": false,
+  "blocked_notifications_current": true,
   "fire_offline_qa": {
-    "testedAt": "2026-12-03T18:47:59.614193+00:00",
+    "testedAt": "2026-12-04T06:39:04.428949+00:00",
     "model": "KFTRWI",
     "packageId": "com.dishnest.app.qa",
     "controllerSha256": "bb95ba7037db13f27afe1997d521df8abe6f665b3ab3973b9e63c35d7a10f528",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "installedApksVerified": true,
     "passed": true,
     "privateIdentifiersStored": false,
@@ -2369,14 +2369,14 @@
         "tests": 15,
         "disconnectedBeforeAndAfter": true,
         "trace": "artifacts/fire-offline-suite.txt",
-        "traceSha256": "5ee5eca2fa87363b67a22e6a570d3ecd140b50697abe9c2e3e75c42e9b61e4a4"
+        "traceSha256": "61b74a4c081a14520d2fc52920c3f1fbfa2a51e480259088bf8fc54b1e1a015f"
       },
       "selected-plan": {
         "passed": true,
         "tests": 1,
         "disconnectedBeforeAndAfter": true,
         "trace": "artifacts/fire-offline-selected-plan.txt",
-        "traceSha256": "7e50342b64a5092dab87cfedfaff14c02851d5b264b34a5a48817c6dfcafbe3d"
+        "traceSha256": "35e11e0d53009b4b5a587ac5173695232d779ef9d60858e4e4e88e497b838430"
       }
     },
     "processAbsentBeforeRelaunch": true,
@@ -2397,15 +2397,15 @@
       "Other devices"
     ]
   },
-  "fire_offline_qa_current": false,
+  "fire_offline_qa_current": true,
   "fire_layout_qa": {
-    "testedAt": "2026-12-03T18:46:41.915011+00:00",
+    "testedAt": "2026-12-04T06:37:46.044250+00:00",
     "model": "KFTRWI",
     "packageId": "com.dishnest.app.qa",
     "controllerSha256": "c2ae855977add9c9065db99d88de3277067003de6883c1a5c883d7a1bbfd7614",
     "helperSha256": "bb95ba7037db13f27afe1997d521df8abe6f665b3ab3973b9e63c35d7a10f528",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "installedApksVerified": true,
     "passed": true,
     "phases": {
@@ -2416,7 +2416,7 @@
         "systemFontScale": 2.0,
         "settingsObservedBeforeAndAfter": true,
         "trace": "artifacts/fire-layout-portrait-large-text.txt",
-        "traceSha256": "a301c6b592b41135390fc9e98cfaf9307bb62a14bc6f64b3ef68f9df40b823ae"
+        "traceSha256": "dedd1c7b7a78027497c75992bfad9fbfb1267b86419ca452dfb1fbcd83a109c0"
       },
       "landscape-large-text": {
         "passed": true,
@@ -2425,7 +2425,7 @@
         "systemFontScale": 2.0,
         "settingsObservedBeforeAndAfter": true,
         "trace": "artifacts/fire-layout-landscape-large-text.txt",
-        "traceSha256": "fbc4fdcc1d73f280f0cefbe14c1a707e0a59d4789a30c022b7885da924edcf09"
+        "traceSha256": "2bd7c762a6fd9b0867c57a64e681a39cf30489745bde46a8b281f77e635f1ab7"
       }
     },
     "privateIdentifiersStored": false,
@@ -2443,9 +2443,9 @@
       "Publisher-signed release"
     ]
   },
-  "fire_layout_qa_current": false,
+  "fire_layout_qa_current": true,
   "fire_document_qa": {
-    "testedAt": "2026-12-03T19:16:25.706062+00:00",
+    "testedAt": "2026-12-04T06:40:20.015418+00:00",
     "packageId": "com.dishnest.app.qa",
     "passed": true,
     "controllerSha256": "65f8a3f8b16acfbfe8366f370f93baea2157224bca154f091f7efa7833fb8353",
@@ -2466,10 +2466,10 @@
       "jsonProviderRoundTrip": true,
       "zipProviderRoundTrip": true
     },
-    "nullRootRetries": 106,
+    "nullRootRetries": 93,
     "refusalFramesSha256": {
-      "artifacts/screens/fire-document-nonempty-json-refusal.png": "c8af229057d0fee72e0e3f33ff20d705f1c200fb03c8409b628a1fde65070c94",
-      "artifacts/screens/fire-document-nonempty-zip-refusal.png": "c8af229057d0fee72e0e3f33ff20d705f1c200fb03c8409b628a1fde65070c94"
+      "artifacts/screens/fire-document-nonempty-json-refusal.png": "4b4f434e530a0ec9038bebc8117474780c37938de26ed28421490834de4daf1d",
+      "artifacts/screens/fire-document-nonempty-zip-refusal.png": "4b4f434e530a0ec9038bebc8117474780c37938de26ed28421490834de4daf1d"
     },
     "roundTripVerification": "All exported SQLite tables and fields, insertion-order independent",
     "roundTripTables": [
@@ -2483,10 +2483,10 @@
     "backupStateHelperSha256": "68866f22d9b90b30a10ecdeec3546c9d24995fd80e7dc37c55f4436a80573802",
     "ocrHelperSha256": "111643dcbdeff434402466280f740dc8c7ffedac599d5d029f1de29efd4c4eb6",
     "model": "KFTRWI",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-    "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
     "installedApksVerified": true,
-    "seedTraceSha256": "7eb5562f64ad52c82fa8a0d1cf03b355f1bac4e2ea22b311d0795df1fc1dd41b",
+    "seedTraceSha256": "db05e69f405c50362ad6a8e12a4b6361e76f68452d5f1b151dce2ef29c568d49",
     "qaColdRestartsBeforeDeletion": 2,
     "backupCoverage": {
       "recipes": 4,
@@ -2507,12 +2507,12 @@
       "Publisher-signed release"
     ]
   },
-  "fire_document_qa_current": false,
+  "fire_document_qa_current": true,
   "fire_settings_qa": {
-    "testedAt": "2026-12-03T18:40:36.057784+00:00",
+    "testedAt": "2026-12-04T06:32:21.253892+00:00",
     "model": "KFTRWI",
     "packageId": "com.dishnest.app.qa",
-    "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
+    "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
     "controllerSha256": "156e18b66b3a905d15b7c17a07697ef616d5c17aee98c5eff4551abe1deac6bf",
     "sourceHelperSha256": "bb95ba7037db13f27afe1997d521df8abe6f665b3ab3973b9e63c35d7a10f528",
     "installedApkVerified": true,
@@ -2526,9 +2526,9 @@
       "qaKitchenDeletionOptsOutAndUpdatesSwitch": true
     },
     "screenshotsSha256": {
-      "artifacts/screens/fire-language-picker-fr.png": "4a33958a839d30c68e10537a33a6eccfea6893a029534820ce31b4fdff60289b",
-      "artifacts/screens/fire-language-picker-ar.png": "9d52465fc1bde57693d8baa2220aa7c7a526419dec2092a7a85c3c78c4692c7d",
-      "artifacts/screens/fire-settings-usage-after-delete.png": "5b03ec2f1a1e20f63486e95efd2ab6e2d004a21cc6f6e4ec317ec63f889a2c8c"
+      "artifacts/screens/fire-language-picker-fr.png": "ee541b1648c7a7dbfe667e82bfb8372a035d95ada3cddae38b82324bac42e811",
+      "artifacts/screens/fire-language-picker-ar.png": "94a27c82007b44a3528ded3708d04df8c99ab70e4ffccb5073f95861b0bb1607",
+      "artifacts/screens/fire-settings-usage-after-delete.png": "aea91a0d004a7733460dfec8c3141aa187e75ab14e7e37a3bcdaa8bb2c1a301a"
     },
     "accessibleLabelLocales": [
       "fr",
@@ -2554,5 +2554,5 @@
       "Production purchase analytics"
     ]
   },
-  "fire_settings_qa_current": false
+  "fire_settings_qa_current": true
 }

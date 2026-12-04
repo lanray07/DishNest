@@ -1,4 +1,4 @@
-# Current localization review — 3 December 2026
+# Current localization review — 4 December 2026
 
 All 19 locale variants have 380 string resources and validated plural categories: en-US, en-GB, de-DE, es-ES, fr-FR, it-IT, pt-BR, pt-PT, nl-NL, pl-PL, ar, hi, ja, ko, zh-Hans, zh-Hant, tr, id and sv. Android API 28 requires the legacy `values-in` Indonesian qualifier; the user-facing language tag remains `id`. Runtime resource tests caught and corrected that fallback. Brand names, placeholders and canonical units are validated; user recipes remain unchanged.
 
@@ -6,7 +6,9 @@ The seven added bundles combine public-copy machine drafts with authored navigat
 
 System light/dark, CJK timer parsing, fullwidth numeric quantities, Turkish casing, inaccessible speech-provider fallback and large-font cooking navigation have automated regression tests. Real provider pronunciation, microphone behavior, screen-reader announcements and native terminology review remain separate checks.
 
-Nineteen local store listing drafts and genuine localized Compose frames are available. Current screenshot compositions require a fresh Amazon draft synchronization. Saved October upload receipts apply only to their original bytes. Local art exports do not establish native or physical-device approval. Amazon may offer fewer description or artwork slots than the app supports.
+Nineteen local store listing drafts and genuine localized Compose frames are available. On 3 December, 12 offered Amazon description locales were verified after reload and all 88 saved images across eight selected artwork locales matched their current local bytes and order. Japanese artwork and Japanese/Swedish descriptions are included. See `artifacts/amazon-metadata-sync-20261203.json` and `artifacts/amazon-artwork-sync-20261203.json`. The older October receipts remain historical. Saved host compositions do not establish native or physical-device approval. Amazon offers fewer description or artwork slots than the app supports.
+
+Version 4 uses `authored/billing-terms.json` for both subscription-disclosure keys in all 19 locale variants. It corrects courtroom meanings of “trial” to a free-trial period. The overlay, strict resource validation and shared host/Fire regressions preserve the intended context, Amazon/DishNest names and the absence of a promised trial. Technical checks do not grant native terminology or legal approval.
 
 ## Historical implementation notes
 

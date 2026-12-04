@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-03T18:40:13.933736+00:00",
+  "checkedAt": "2026-12-04T07:01:56.761630+00:00",
   "controllerSha256": "8b4c44749ffd56b59c89780e640e5aa67e20507d60ae57d5d294d2391a4dc2d5",
-  "candidateApkSha256": "da807c5d8135b9468c58f39b22d72d0e9de1712226adc26f73c8e5ee898d142b",
-  "candidateVersionCode": 3,
+  "candidateApkSha256": "5fa77a4d51e8a5b99c5f8b152ca8e90c2197169e6e270b84c3edeae9a78689d2",
+  "candidateVersionCode": 4,
   "installedApkSha256": "17e8c39df050a4be7594d2e0e384b3dfcadabcfa5fea1a877052b0091275145b",
   "installedCertificateSha256": "244bac5b8be909f92d6254219f1cb4c0a9ddc79151f313f784e6e3712063de5e",
   "candidateCertificateSha256": "c2c7dcb307420a1605c48a06a50d0893af1f606c2db45a95669735f2834e1012",

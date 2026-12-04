@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "checked_on": "2026-12-03",
+  "checked_on": "2026-12-04",
   "signer": "Deployed Cloudflare Worker with live Amazon RVS",
   "verifier": "Compiled Kotlin EntitlementVerifier",
   "checks": [

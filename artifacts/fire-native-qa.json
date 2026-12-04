@@ -1,10 +1,10 @@
 {
-  "testedAt": "2026-12-03T18:39:19.800791+00:00",
+  "testedAt": "2026-12-04T06:31:00.582189+00:00",
   "model": "KFTRWI",
   "api": "28",
   "packageId": "com.dishnest.app.qa",
-  "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-  "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+  "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
   "controllerSha256": "ebb4d3f51fa6e181bbdb2d437d0e0d53db835c59cb716b81acf4a77c02f90cc2",
   "dataGuardSha256": "f3ca8ffcc90304f4423ff49e6c6159aad7d482e8c76f64c496e1196a97641ba9",
   "passed": true,

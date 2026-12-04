@@ -1,11 +1,11 @@
 {
-  "testedAt": "2026-12-03T18:46:41.915011+00:00",
+  "testedAt": "2026-12-04T06:37:46.044250+00:00",
   "model": "KFTRWI",
   "packageId": "com.dishnest.app.qa",
   "controllerSha256": "c2ae855977add9c9065db99d88de3277067003de6883c1a5c883d7a1bbfd7614",
   "helperSha256": "bb95ba7037db13f27afe1997d521df8abe6f665b3ab3973b9e63c35d7a10f528",
-  "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
-  "instrumentationApkSha256": "ea8e3aef0f3661c0ac8e3b2b7af0c07bcbd202162daee50dce34cea586ce6407",
+  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+  "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
   "installedApksVerified": true,
   "passed": true,
   "phases": {
@@ -16,7 +16,7 @@
       "systemFontScale": 2.0,
       "settingsObservedBeforeAndAfter": true,
       "trace": "artifacts/fire-layout-portrait-large-text.txt",
-      "traceSha256": "a301c6b592b41135390fc9e98cfaf9307bb62a14bc6f64b3ef68f9df40b823ae"
+      "traceSha256": "dedd1c7b7a78027497c75992bfad9fbfb1267b86419ca452dfb1fbcd83a109c0"
     },
     "landscape-large-text": {
       "passed": true,
@@ -25,7 +25,7 @@
       "systemFontScale": 2.0,
       "settingsObservedBeforeAndAfter": true,
       "trace": "artifacts/fire-layout-landscape-large-text.txt",
-      "traceSha256": "fbc4fdcc1d73f280f0cefbe14c1a707e0a59d4789a30c022b7885da924edcf09"
+      "traceSha256": "2bd7c762a6fd9b0867c57a64e681a39cf30489745bde46a8b281f77e635f1ab7"
     }
   },
   "privateIdentifiersStored": false,

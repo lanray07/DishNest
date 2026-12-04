@@ -1,8 +1,8 @@
 {
-  "testedAt": "2026-12-03T18:40:36.057784+00:00",
+  "testedAt": "2026-12-04T06:32:21.253892+00:00",
   "model": "KFTRWI",
   "packageId": "com.dishnest.app.qa",
-  "apkSha256": "952fefdc0715c2b1a8c20bc35262c20a90f421ade688d98e198153f39caf7b0c",
+  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
   "controllerSha256": "156e18b66b3a905d15b7c17a07697ef616d5c17aee98c5eff4551abe1deac6bf",
   "sourceHelperSha256": "bb95ba7037db13f27afe1997d521df8abe6f665b3ab3973b9e63c35d7a10f528",
   "installedApkVerified": true,
@@ -16,9 +16,9 @@
     "qaKitchenDeletionOptsOutAndUpdatesSwitch": true
   },
   "screenshotsSha256": {
-    "artifacts/screens/fire-language-picker-fr.png": "4a33958a839d30c68e10537a33a6eccfea6893a029534820ce31b4fdff60289b",
-    "artifacts/screens/fire-language-picker-ar.png": "9d52465fc1bde57693d8baa2220aa7c7a526419dec2092a7a85c3c78c4692c7d",
-    "artifacts/screens/fire-settings-usage-after-delete.png": "5b03ec2f1a1e20f63486e95efd2ab6e2d004a21cc6f6e4ec317ec63f889a2c8c"
+    "artifacts/screens/fire-language-picker-fr.png": "ee541b1648c7a7dbfe667e82bfb8372a035d95ada3cddae38b82324bac42e811",
+    "artifacts/screens/fire-language-picker-ar.png": "94a27c82007b44a3528ded3708d04df8c99ab70e4ffccb5073f95861b0bb1607",
+    "artifacts/screens/fire-settings-usage-after-delete.png": "aea91a0d004a7733460dfec8c3141aa187e75ab14e7e37a3bcdaa8bb2c1a301a"
   },
   "accessibleLabelLocales": [
     "fr",

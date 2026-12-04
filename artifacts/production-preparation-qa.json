@@ -1,7 +1,7 @@
 {
-  "checkedOn": "2026-12-03",
+  "checkedOn": "2026-12-04",
   "toolTests": 61,
-  "toolFailures": 6,
+  "toolFailures": 0,
   "toolTestsSkipped": 0,
   "receiptServiceTests": 16,
   "receiptServiceFailures": 0,
@@ -24,16 +24,16 @@
     "tools/export_store_listing.py": "339498d623e44465443600f06f324146d0ea6df0d6cc8d1b1a99099f3c91097f",
     "tools/fire_data_guard.py": "f3ca8ffcc90304f4423ff49e6c6159aad7d482e8c76f64c496e1196a97641ba9",
     "tools/fire_document_evidence.py": "31982fff3ad0f56a73fdf6e2b734f4b3ca7feee54aa555ff4d3bcea8313204eb",
-    "tools/package_deliverables.py": "2d1ff1502cb99923b0b3cd74501fdb7bcf2b9578b603595444e0c9d1215c999f",
+    "tools/package_deliverables.py": "dec1a9cc702fe002eb8bbaf7d5dff344b1101c8cbcb1a1431fb79370b87ccdb0",
     "tools/prepare_production_candidate.ps1": "c7b1c95dc1409ea1395b468cad434a0fa8796bc0d266240a27bd20d15cb85a5c",
     "tools/prepare_store_review.py": "d1d4d434c58ff04ff114093bd9c7d6218df2b084e28c8df0977550b1805dbbe4",
     "tools/product_scope_evidence.py": "3a16dab03ea6323ad0f9b6e8be23669635f92ce7fd4b89ce616eb677a245ed6a",
     "tools/production_candidate_evidence.py": "cce53e443895961b8e3e2e30379bcc772b61f88be983dd445e9a89101c356e5f",
-    "tools/readiness_report.py": "103043c9479178080e20302c8ab0c58ce30254c0ed0e919d98d198ecaa2db112",
+    "tools/readiness_report.py": "00338ef6e887f066717769af452357320905e9be24cd80838f1d4343c3d0c2e7",
     "tools/run_fire_document_checks.py": "65f8a3f8b16acfbfe8366f370f93baea2157224bca154f091f7efa7833fb8353",
     "tools/sign_publisher_release.ps1": "cea61deb52b727ec18ae50b2e6aacc5c4e427cd8313e0ff9ea5bb41efa7867cb",
     "tools/store_metadata_proof.py": "417b516e5f2566456ae26a6c0636a491a3780e8cec9ae6d7d4a6421490a8c258",
-    "tools/submission_readiness.py": "8dd9d63f690861d115d5ab3ba8bf21f8fde0e3cf56f3965d78d0578221efba83",
+    "tools/submission_readiness.py": "eb6f8ccd671e65bf5d62be34b5ef39df1e1833d46a302612e92b5852407c8725",
     "tools/test_authored_billing_terms.py": "3ed7e876129d8f0e17c9beb8576284f53876aa030286a07c6046d3dabc3de650",
     "tools/test_build_log_encoding.py": "272bdedf97adfd74006e44ec88b6ff3a777802de308b75cf274f86bd189d6339",
     "tools/test_document_backup_state.py": "7b0fda72d29cbde3fd6c2b3a4a7f3cf7399116797ec369cba981926955dad943",
@@ -62,22 +62,17 @@
   "actualPurchaseApproval": false,
   "deviceDataModified": false,
   "paidServiceEnabled": false,
-  "toolTestXmlSha256": "de87d98b835bc734e4232e7f86cae268bd2a04ed9c5e6dcd0f4845b40fce87d8",
-  "toolTestTextSha256": "2959809fd06c9cfc6242278fa1a858511a55f04f129695ac4554b6509ab03255",
-  "checkedAt": "2026-12-03T21:19:04.978025+00:00",
+  "toolTestXmlSha256": "809c3afe0e9e112c94b99f36926558db5eced173e2d7d198a05347293e084395",
+  "toolTestTextSha256": "82cb6946e4ea7d9e7f2e6880f4189aa20397370e22936c572b1c18855270e278",
+  "checkedAt": "2026-12-04T07:07:32.900373+00:00",
   "toolErrors": 0,
-  "toolPassed": 55,
-  "allToolTestsPassed": false,
-  "knownToolFailures": [
-    "test_fire_document_evidence.DocumentEvidenceTest.test_observed_provider_report",
-    "test_fire_doze_evidence.DozeEvidenceTest.test_exact_observed_report",
-    "test_fire_layout_evidence.LayoutEvidenceTest.test_observed_matrix",
-    "test_fire_offline_evidence.OfflineEvidenceTest.test_exact_observed_report",
-    "test_fire_settings_evidence.SettingsEvidenceTest.test_observed_settings_and_cleanup",
-    "test_product_scope_evidence.CoreProductEvidenceTest.test_current_implementation_proof_does_not_approve_release"
-  ],
-  "toolFailureReason": "Retained version-3 Fire/core observations do not match rebuilt version-4 sources/APKs; no fresh Fire execution while ADB is unauthorized.",
+  "toolPassed": 61,
+  "allToolTestsPassed": true,
+  "knownToolFailures": [],
   "changesAfterToolTests": [
-    "Release-report wording and source-archive evidence whitelist; checked by subsequent package creation and CRC verification"
-  ]
+    "Evidence/metadata reports and source-archive evidence whitelist refreshed; no app, test or device-controller source changed. Archive CRC/content checks run afterward."
+  ],
+  "receiptServiceTestsLastExecutedOn": "2026-12-03",
+  "receiptServiceSourcesUnchanged": true,
+  "currentLiveVerifierCheckedOn": "2026-12-04"
 }

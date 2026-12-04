@@ -95,6 +95,9 @@ def archive_source():
     evidence.update({'amazon-case-check-20261203.json', 'amazon-metadata-sync-20261203.json',
                      'amazon-artwork-sync-20261203.json', 'amazon-artwork-readback-20261203.json',
                      'fire-access-20261203.json', 'product-localization-qa-20261203-v4.json'})
+    evidence.update({'amazon-case-check-20261204.json', 'fire-v4-batch-20261204.json',
+                     'amazon-production-draft-20261204.json', 'fire-recovery-verification-20261204.json',
+                     'product-localization-qa-20261204-v4.json'})
     evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
@@ -137,7 +140,7 @@ for file in (ROOT/'app/build/test-results/testDebugUnitTest').glob('TEST-*.xml')
 server_xml=ET.parse(ROOT/'artifacts/billing-server-tests.xml').getroot()
 server_tests=len(server_xml.findall('.//testcase'))
 if server_xml.findall('.//failure') or server_xml.findall('.//error'):raise SystemExit('Receipt-service test failures remain.')
-(ROOT/'artifacts/qa-summary.json').write_text(json.dumps({'jvm_suites':suites,'device_instrumentation':fire,'physical_fire_qa':'Retained device evidence is bound to its original APK; fresh version 4 Fire checks and the full hardware matrix remain pending','billing_qa':f'Local SDK integration and signed-verification service prepared; {server_tests} server fixture/HTTP tests pass. Current candidate App Tester/LAT lifecycle checks remain pending; default APK purchases disabled.','localisation_release_gate':'Resource coverage complete across 19 locale variants; contextual billing disclosures checked. Native approval and remaining interpolation/voice/marketing work pending. See localisation/validation.json.','store_submission':'Public release not performed; historical private LAT monthly/annual evidence does not approve the current binary or remaining annual expiry/lifetime tests','website_deployment':'not performed; local checks only'},indent=2),encoding='utf-8')
+(ROOT/'artifacts/qa-summary.json').write_text(json.dumps({'jvm_suites':suites,'device_instrumentation':fire,'physical_fire_qa':'Isolated device observations apply only to their exact APK hashes; the broader hardware matrix and production-signed acceptance remain pending','billing_qa':f'Local SDK integration and signed-verification service prepared; {server_tests} server fixture/HTTP tests pass. Current candidate App Tester/LAT lifecycle checks remain pending; default APK purchases disabled.','localisation_release_gate':'Resource coverage complete across 19 locale variants; contextual billing disclosures checked. Native approval and remaining interpolation/voice/marketing work pending. See localisation/validation.json.','store_submission':'Public release not performed; historical private LAT monthly/annual evidence does not approve the current binary or remaining annual expiry/lifetime tests','website_deployment':'not performed; local checks only'},indent=2),encoding='utf-8')
 summary_path=ROOT/'artifacts/qa-summary.json'
 summary=json.loads(summary_path.read_text(encoding='utf-8'))
 summary['core_product_implementation_verified']=verify_core_product()
