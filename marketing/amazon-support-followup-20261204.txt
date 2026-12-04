@@ -1,0 +1,11 @@
+Please provide an update from IAP engineering on this unresolved Test 3 annual subscription investigation.
+
+Our reviewed, redacted launch-and-restore log was attached on 12 November. The case still shows "In Process: pending Amazon action" on 4 December 2026, with no later Amazon response visible.
+
+This request concerns the original DishNest Test 3 annual LAT purchase on 24 October 2026 at approximately 09:12:27 UTC, SKU dishnest.premium.annual, using the existing tester assignment already recorded in this case (United Kingdom / Amazon.co.uk). It does not concern a new production transaction. The last captured Test 3 restore still granted access; no subsequent genuine accelerated-expiry or lifetime-purchase pass has been recorded.
+
+Please confirm whether engineering has located that receipt and can provide its cancelDate, renewalDate, testTransaction and betaProduct values. Please advise a supported way to observe actual accelerated annual expiry and then test lifetime safely. A console reset must not be counted as natural expiry.
+
+The current version-4 production candidate is retained only as an unpublished draft. Its separate QA tests do not resolve this LAT receipt investigation or establish a successful production purchase. Public submission remains on hold.
+
+Please restrict all investigation or any necessary reset to LAT test transactions only. Do not change real customer purchases, the public catalog or device registration. Existing app data must be preserved.
