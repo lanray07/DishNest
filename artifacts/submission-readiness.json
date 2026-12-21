@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:12:39.592721+00:00",
+  "generatedAt": "2026-12-21T16:33:10.834969+00:00",
   "submission_ready": false,
   "publishing_permitted": false,
   "git_push_permitted": true,
@@ -152,8 +152,8 @@
     {
       "check": "Amazon catalog and live verification",
       "status": "pending",
-      "evidence": "docs/AMAZON_LAT.md; artifacts/fire-test3-qa.json; artifacts/amazon-support-request.json; marketing/amazon-premium-console.json",
-      "remaining": "Test 3 annual purchase, zero-cost billing, restart, full-history restore and offline recovery passed. Annual access was still active after more than 24 hours; natural expiry and lifetime purchase remain unverified. The redacted launch and restore log was posted to Amazon on 12 November. Engineering findings on the annual receipt are pending. Complete real renewal/expiry/lifetime/refund/fulfilment and quota recovery before release."
+      "evidence": "docs/AMAZON_LAT.md; artifacts/fire-test3-qa.json; artifacts/amazon-support-request.json; artifacts/amazon-case-check-20261221.json; marketing/amazon-premium-console.json",
+      "remaining": "Test 3 annual purchase, zero-cost billing, restart, full-history restore and offline recovery passed. Annual access was still active after more than 24 hours; natural expiry and lifetime purchase remain unverified. The redacted launch and restore log was posted to Amazon on 12 November. The 21 December case check found no Amazon response after our 4 December follow-up. Complete real renewal/expiry/lifetime/refund/fulfilment and quota recovery before release."
     },
     {
       "check": "Physical Fire native components",
@@ -237,7 +237,7 @@
       "check": "Final store and website metadata",
       "status": "pending",
       "evidence": "marketing/amazon-console-draft.json; artifacts/amazon-metadata-sync-20261203.json; artifacts/amazon-production-draft-20261204.json",
-      "remaining": "Twelve descriptions and eight artwork sets are saved. The 4 December production-v4 draft upload was byte-matched after download and remains Not Submitted; it does not approve later binaries. Review device selection/API-36 exclusions, testing-instruction persistence, native/legal/commercial approval, website localization, final store URL and approved hardware screenshots before submission"
+      "remaining": "Twelve descriptions and eight artwork sets are saved. The 4 December production-v4 draft upload was byte-matched after download and remains Not Submitted; it does not approve later binaries. Review device selection/API-36 exclusions, testing-instruction persistence, native/legal/commercial approval, supporting page localization beyond English and French, final store URL and approved hardware screenshots before submission"
     },
     {
       "check": "Core product implementation",

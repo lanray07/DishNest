@@ -2,3 +2,14 @@
 
 
 .prose p{overflow-wrap:anywhere}
+.languages{max-width:850px;margin:0 auto;padding:24px 6%}
+.languages div{display:flex;flex-wrap:wrap;gap:0 24px;padding-top:12px}
+.languages a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline}
+.preview h1{font-size:clamp(2rem,4vw,3.8rem);overflow-wrap:anywhere}
+.preview .hero>*{min-width:0}
+.preview .hero-art img{height:auto}
+.preview .highlights{background:var(--cream);border-radius:16px;padding:24px;padding-inline-start:44px}
+.preview li{margin-block:10px}
+html[dir=rtl] .preview .skip{left:auto;right:-10000px}
+html[dir=rtl] .preview .skip:focus{right:10px}
+html[dir=rtl] .preview :is(h1,.eyebrow){letter-spacing:normal;line-height:1.5}

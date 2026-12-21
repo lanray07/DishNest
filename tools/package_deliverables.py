@@ -95,7 +95,7 @@ def archive_source():
     evidence.update({'amazon-case-check-20261203.json', 'amazon-metadata-sync-20261203.json',
                      'amazon-artwork-sync-20261203.json', 'amazon-artwork-readback-20261203.json',
                      'fire-access-20261203.json', 'product-localization-qa-20261203-v4.json'})
-    evidence.update({'amazon-case-check-20261204.json', 'fire-v4-batch-20261204.json',
+    evidence.update({'amazon-case-check-20261204.json', 'amazon-case-check-20261221.json', 'fire-v4-batch-20261204.json',
                      'amazon-production-draft-20261204.json', 'fire-recovery-verification-20261204.json',
                      'product-localization-qa-20261204-v4.json'})
     evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})

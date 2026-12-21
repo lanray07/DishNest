@@ -14,7 +14,7 @@ PAGES={
 'voice-cooking':('A calmer cooking mode','Read one large step at a time, change servings, show ingredients, add labelled timers, hear a step aloud and use next or previous touch controls. Push-to-talk works only where a compatible SpeechRecognizer service is installed. An installed provider may require internet or send audio to its service. English has the widest command coverage in this preview; exact command dictionaries cover the target language families, while broader natural-language grammar remains limited. Background timer alerts can be delayed by power settings.'),
 'pantry-management':('Make more of what you already have','Track ingredient quantities, units and optional check dates. Pantry suggestions rank saved recipes by matching ingredient names and show missing names. This is a planning aid, not an allergen checker or food-safety guarantee. Quantities still need checking. Compatible quantities reduce generated shopping lists. Opt in to approximate daily pantry reminders for approaching check dates; reminders are off by default and are not freshness guarantees.'),
 'fire-tablets':('Designed with Fire tablets in mind','DishNest uses Kotlin, Jetpack Compose and local Room storage, with no mandatory Google Play Services. The app requires Android API 26 or later; Fire OS versions below that are excluded. Core journeys were tested on a KFTRWI Fire tablet (Android 9, API 28). Separate Amazon-delivered private builds completed monthly and annual test purchases and restores. Lifetime purchase and natural subscription expiry testing remain incomplete. This partial coverage does not establish compatibility with every Fire model; the full hardware and accessibility matrix remains pending. Microphone, camera and speech services are optional. Android phone layouts are included. Amazon billing is not available in this development build.'),
-'pricing':('Simple beginnings. Room to grow.','The free recipe book allows up to 25 saved recipes, with meal planning, manual entry, shopping, pantry and essential cooking tools. Import and templates can be explored in the explicitly labelled demo kitchen in this development preview. Lifetime is the main Premium offer: GBP 19.99 in the UK or USD 24.99 in the US, with annual alternatives at GBP 9.99 / USD 12.99 and monthly alternatives at GBP 1.49 / USD 1.99. Amazon catalog drafts use these approved prices; other marketplace prices are calculated by Amazon. The app will display the actual price returned by Amazon. Receipt verification is configured on Cloudflare Workers Free, without paid hosting or paid service bindings. Purchases remain disabled in the ordinary preview APK. Amazon purchases are enabled only in a separate private Live App Testing build while purchase lifecycle checks and release approvals remain pending. There is no active trial or checkout. Actual store testing, further Premium scope and publisher approval remain release blockers.'),
+'pricing':('Simple beginnings. Room to grow.','The free recipe book allows up to 25 saved recipes, with meal planning, manual entry, shopping, pantry and essential cooking tools. Import and templates can be explored in the explicitly labelled demo kitchen in this development preview. Lifetime is the main Premium offer: GBP 19.99 in the UK or USD 24.99 in the US, with annual alternatives at GBP 9.99 / USD 12.99 and monthly alternatives at GBP 1.49 / USD 1.99. Amazon catalog drafts use these approved prices; other marketplace prices are calculated by Amazon. The app will display the actual price returned by Amazon. Receipt verification is configured on Cloudflare Workers Free, without paid hosting or paid service bindings. Purchases remain disabled in the ordinary preview APK. The separate production build includes Amazon billing and remains unpublished. Private Amazon tests are still underway. This site offers no checkout or free trial.'),
 'privacy':('Your kitchen is personal',''),
 'support':('A little help in the kitchen','This is DishNest 0.1.0, a development preview. Start with an empty private kitchen or explicitly load demo recipes. Add at least one recipe, assign it in Meal planner, and generate a shopping list. Use Settings to export a JSON backup before clearing data. If microphone recognition is unavailable, continue with touch controls. For timer alerts, allow notifications and check device battery restrictions. Use the GitHub support link below to report general problems. Issues are public: omit private recipes, photos, purchase receipts, Amazon account identifiers and other sensitive information. For private support or privacy/deletion help, email banksmi@mail.com. The publisher is O. Bankole. Final privacy and production-service details still need approval. No Amazon listing has been published.'),
 'faq':('Good questions, clear answers','Can saved recipes work offline? Yes: the recipe book, planner, pantry and shopping list are local. Does voice always work offline? No: recognition depends on the installed device service. Can I import from any website? No: public HTTPS pages with supported Recipe JSON-LD are supported; restrictions are respected. Is OCR multilingual? The bundled model reads English; other language models are not yet included. Is this ready for submission? No: Fire hardware QA, billing verification, complete localisation and approved screenshots are still required.')
@@ -37,8 +37,40 @@ if source.exists():
     from PIL import Image
     image=Image.open(source);image.thumbnail((1200,1200));image.convert('RGB').save(assets/'lemon-chicken.jpg',quality=90)
 
+LANGUAGES = {
+    "en-GB": ("English (UK)", "", ""),
+    "fr": ("Français", "", ""),
+    "en-US": ("English (US)", "Development preview", "Skip to content"),
+    "es-ES": ("Español", "Versión preliminar", "Saltar al contenido"),
+    "de-DE": ("Deutsch", "Entwicklungsversion", "Zum Inhalt"),
+    "it-IT": ("Italiano", "Versione in anteprima", "Vai al contenuto"),
+    "pt-BR": ("Português (Brasil)", "Versão em desenvolvimento", "Pular para o conteúdo"),
+    "pt-PT": ("Português (Portugal)", "Versão preliminar", "Saltar para o conteúdo"),
+    "nl-NL": ("Nederlands", "Voorproefje", "Ga naar de inhoud"),
+    "pl-PL": ("Polski", "Wersja testowa", "Przejdź do treści"),
+    "ar": ("العربية", "نسخة قيد التطوير", "تخطَّ إلى المحتوى"),
+    "hi-IN": ("हिन्दी", "विकासाधीन संस्करण", "मुख्य सामग्री पर जाएँ"),
+    "ja-JP": ("日本語", "開発中のプレビュー", "本文へ移動"),
+    "ko-KR": ("한국어", "개발 버전 미리보기", "본문으로 이동"),
+    "zh-CN": ("简体中文", "开发预览版", "跳至正文"),
+    "zh-TW": ("繁體中文", "開發預覽版", "跳至主要內容"),
+    "tr-TR": ("Türkçe", "Ön izleme sürümü", "İçeriğe geç"),
+    "id-ID": ("Bahasa Indonesia", "Pratinjau pengembangan", "Lewati ke konten"),
+    "sv-SE": ("Svenska", "Förhandsversion", "Hoppa till innehållet"),
+}
+
+
+def language_menu(locale):
+    prefix = "" if locale == "en-GB" else "../"
+    links = "".join(
+        f'<a lang="{tag}" hreflang="{tag}" dir="auto" href="{prefix}{page_path("index", tag)[1:]}index.html">{label}</a>'
+        for tag, (label, _, _) in LANGUAGES.items() if tag != locale
+    )
+    return f'<details class="languages"><summary>🌐 {LANGUAGES[locale][0]}</summary><div>{links}</div></details>'
+
+
 def page_path(slug, locale):
-    prefix = '/fr/' if locale == 'fr' else '/'
+    prefix = '/' if locale == 'en-GB' else f'/{locale}/'
     return prefix + ('' if slug == 'index' else f'{slug}.html')
 
 
@@ -48,7 +80,7 @@ def page_metadata(slug, locale):
     url = escape(origin + page_path(slug, locale), quote=True)
     alternates = ''.join(
         f'<link rel="alternate" hreflang="{tag}" href="{escape(origin + page_path(slug, target), quote=True)}">'
-        for tag, target in (('en-GB', 'en-GB'), ('fr', 'fr'), ('x-default', 'en-GB'))
+        for tag, target in [(t, t) for t in (LANGUAGES if slug == 'index' else ('en-GB', 'fr'))] + [('x-default', 'en-GB')]
     )
     return f'<link rel="canonical" href="{url}">{alternates}'
 
@@ -105,7 +137,7 @@ feature_links = ''.join(
 french_main = f'''<section class="hero"><div><span class="eyebrow">DishNest pour Android et tablettes Fire</span><h1>{escape(home['title'])}</h1><p class="intro">{escape(home['description'])}</p><a class="pill" href="features.html">Découvrir DishNest</a></div><div class="hero-art"><img src="../assets/lemon-chicken.jpg" alt="{escape(home['imageAlt'],quote=True)}" width="720" height="780"><div class="note">{escape(home['photoCaption'])}</div></div></section>
 <section class="prose"><h2>Explorez les fonctionnalités</h2><ul>{feature_links}</ul><details><summary>{escape(home['offlineQuestion'])}</summary><p>{escape(home['offlineAnswer'])}</p></details></section>'''
 (french_dir / 'index.html').write_text(
-    render_page('index','fr',home['title'],home['description'],french_main), encoding='utf-8')
+    render_page('index','fr',home['title'],home['description'],french_main + language_menu('fr')), encoding='utf-8')
 
 index_file = SITE / 'index.html'
 index = index_file.read_text(encoding='utf-8-sig')
@@ -117,15 +149,47 @@ index = index.replace('Physical Fire-device compatibility testing and Amazon sub
                       'Core flows were tested on one Fire model. Broader compatibility testing and Amazon submission are pending.')
 index = index.replace('purchases are disabled pending store configuration and verified receipt handling.',
                       'purchases are disabled in the development APK while private Amazon purchase tests continue.')
+index = re.sub(r'<details class="languages">.*?</details>', '', index)
+index = index.replace('</main>', language_menu('en-GB') + '</main>', 1)
 index_file.write_text(index.replace('</head>',page_metadata('index','en-GB')+'</head>'),encoding='utf-8')
 
 urls = [page_path(slug, locale) for locale in ('en-GB', 'fr') for slug in ('index', *PAGES)]
+landing_only = [tag for tag in LANGUAGES if tag not in ('en-GB', 'fr')]
+for tag in landing_only:
+    listing = json.loads((ROOT / f'marketing/listing-{tag}.json').read_text(encoding='utf-8'))
+    if listing['locale'] != tag or len(listing['feature_bullets']) != 5:
+        raise ValueError(f'Incomplete listing for {tag}')
+    _, preview, skip = LANGUAGES[tag]
+    title = escape(listing['title'])
+    intro = escape(listing['short_description'])
+    bullets = ''.join(f'<li>{escape(item)}</li>' for item in listing['feature_bullets'])
+    paragraphs = ''.join('<p>' + escape(part).replace(chr(10), '<br>') + '</p>'
+                         for part in listing['full_description'].split(chr(10)*2))
+    direction = 'rtl' if tag == 'ar' else 'ltr'
+    html = f"""<!doctype html>
+<html lang="{tag}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title><meta name="description" content="{intro}">{page_metadata('index',tag)}
+<link rel="stylesheet" href="../{style_href}"><link rel="icon" href="../assets/icon.svg"></head>
+<body class="preview"><a class="skip" href="#main">{skip}</a>
+<header><a class="brand" href="index.html"><img src="../assets/icon.svg" alt="">DishNest</a>
+<nav><a href="../index.html" lang="en-GB" hreflang="en-GB">English</a><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a></nav></header>
+<main id="main"><section class="hero"><div><span class="eyebrow">{preview}</span><h1>{title}</h1><p class="intro">{intro}</p></div>
+<div class="hero-art"><img src="../assets/lemon-chicken.jpg" alt="" width="720" height="780"></div></section>
+<section class="prose"><ul class="highlights">{bullets}</ul>{paragraphs}</section>{language_menu(tag)}</main>
+<footer lang="en-GB"><a href="../privacy.html">Privacy (English)</a><a href="../support.html">Support (English)</a></footer></body></html>
+"""
+    folder = SITE / tag
+    folder.mkdir(exist_ok=True)
+    (folder / 'index.html').write_text(html, encoding='utf-8')
+    urls.append(page_path('index', tag))
+
 (SITE/'robots.txt').write_text('User-agent: *\n'+('Allow: /\nSitemap: '+origin+'/sitemap.xml\n' if origin else 'Disallow: /\n'),encoding='utf-8')
 (SITE/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(origin+url)}</loc></url>' for url in urls if origin)+'</urlset>',encoding='utf-8')
 (SITE/'locale-manifest.json').write_text(json.dumps({
     'generated_locales':['en-GB','fr'],
-    'planned_locales':['en-US','es','de','it','pt-BR','pt-PT','nl','pl','ar','hi'],
-    'translation_status':'French draft generated; native review pending.',
+    'landing_only_locales':landing_only,
+    'planned_locales':landing_only,
+    'translation_status':'All landing pages drafted. Supporting pages in English and French only. Native review pending.',
     'canonical_origin':origin or None,
     'deployed':False
 },indent=2)+'\n',encoding='utf-8')

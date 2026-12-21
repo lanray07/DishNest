@@ -3,19 +3,45 @@
     "en-GB",
     "fr"
   ],
-  "planned_locales": [
+  "landing_only_locales": [
     "en-US",
-    "es",
-    "de",
-    "it",
+    "es-ES",
+    "de-DE",
+    "it-IT",
     "pt-BR",
     "pt-PT",
-    "nl",
-    "pl",
+    "nl-NL",
+    "pl-PL",
     "ar",
-    "hi"
+    "hi-IN",
+    "ja-JP",
+    "ko-KR",
+    "zh-CN",
+    "zh-TW",
+    "tr-TR",
+    "id-ID",
+    "sv-SE"
   ],
-  "translation_status": "French draft generated; native review pending.",
+  "planned_locales": [
+    "en-US",
+    "es-ES",
+    "de-DE",
+    "it-IT",
+    "pt-BR",
+    "pt-PT",
+    "nl-NL",
+    "pl-PL",
+    "ar",
+    "hi-IN",
+    "ja-JP",
+    "ko-KR",
+    "zh-CN",
+    "zh-TW",
+    "tr-TR",
+    "id-ID",
+    "sv-SE"
+  ],
+  "translation_status": "All landing pages drafted. Supporting pages in English and French only. Native review pending.",
   "canonical_origin": null,
   "deployed": false
 }

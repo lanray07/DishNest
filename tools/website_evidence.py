@@ -8,6 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def inputs(root=ROOT):
     files = [p for p in (root / 'website').rglob('*') if p.is_file()]
+    files += list((root / "marketing").glob("listing-*.json"))
     files += [root / name for name in ('PRIVACY.txt', 'localisation/website-fr.json', 'tools/build_website.py', 'tools/verify_website.cjs', 'tools/website_evidence.py')]
     return {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(files)}
 

@@ -18,7 +18,7 @@ fs.mkdirSync(evidenceDir, { recursive: true });
       const errors = [];
       page.on('pageerror', error => errors.push(error.message));
       page.on('console', message => { if (['error', 'warning'].includes(message.type())) errors.push(message.text()); });
-      const response = await page.goto('http://127.0.0.1:8765', { waitUntil: 'networkidle' });
+      const response = await page.goto('http://127.0.0.1:8765', { waitUntil: 'load' });
       if (response.status() !== 200) throw new Error('Homepage did not return HTTP 200');
       await page.locator('h1').waitFor();
       const identity = (await page.title()).includes('DishNest') && page.url().startsWith('http://127.0.0.1:8765');
@@ -43,11 +43,33 @@ fs.mkdirSync(evidenceDir, { recursive: true });
         const file = entry.split(path.sep).join('/');
         const slug = path.basename(file, '.html');
         const french = file.startsWith('fr/');
-        const locale = french ? 'fr' : 'en-GB';
-        const alternate = french ? 'en-GB' : 'fr';
-        const expectedAlternate = french ? `/${slug}.html` : `/fr/${slug}.html`;
-        const changedResponse = await page.goto(`http://127.0.0.1:8765/${file}`, { waitUntil: 'networkidle' });
+        const locale = file.includes('/') ? file.split('/')[0] : 'en-GB';
+        const alternate = locale !== 'en-GB' ? 'en-GB' : 'fr';
+        const expectedAlternate = locale !== 'en-GB' ? `/${slug}.html` : `/fr/${slug}.html`;
+        const changedResponse = await page.goto(`http://127.0.0.1:8765/${file}`, { waitUntil: 'load' });
         const text = await page.locator('main').innerText();
+        if (slug === 'index') {
+          const menu = page.locator('.languages');
+          await menu.locator('summary').click({timeout: 3000});
+          const targets = await menu.locator('a').evaluateAll(links =>
+            links.map(a => [a.lang, a.hreflang, new URL(a.href).pathname, a.offsetWidth]));
+          const manifest = JSON.parse(fs.readFileSync(path.join(root, 'website/locale-manifest.json')));
+          const locales = [...manifest.generated_locales, ...manifest.landing_only_locales];
+          if (locales.length !== 19 || !locales.includes(locale) || targets.length !== 18 ||
+              !locales.filter(t => t !== locale).every(t => targets.some(([lang, alt, url, size]) =>
+                lang === t && alt === t && size > 0 && url === (t === 'en-GB' ? '/index.html' : '/' + t + '/index.html'))))
+            throw new Error('Missing language link on ' + file);
+          if (manifest.landing_only_locales.includes(locale)) {
+            const copy = JSON.parse(fs.readFileSync(path.join(root, 'marketing', 'listing-' + locale + '.json')));
+            const direction = await page.locator('html').getAttribute('dir');
+            const normalize = value => value.split(/\s+/).join(' ');
+            if (direction !== (locale === 'ar' ? 'rtl' : 'ltr') ||
+                ![copy.title, copy.short_description, ...copy.feature_bullets, copy.full_description]
+                  .every(part => normalize(text).includes(normalize(part))))
+              throw new Error('Incorrect localized content on ' + file);
+          }
+        }
+        await page.evaluate(() => document.fonts.ready.then(() => true));
         const pageOverflow = await page.evaluate(() => document.documentElement.scrollWidth > innerWidth);
         const images = await page.locator('img').evaluateAll(nodes => nodes.filter(i => !i.complete || !i.naturalWidth).map(i => i.src));
         const meaningful = text.trim().length > 80 && await page.locator('h1').count() === 1 && (await page.title()).includes('DishNest');
@@ -60,7 +82,7 @@ fs.mkdirSync(evidenceDir, { recursive: true });
           }
         }
         if (changedResponse.status() !== 200 || !meaningful || !expected || pageOverflow || images.length)
-          throw new Error(`Changed page failed: ${slug}/${device}`);
+          throw new Error(`Changed page failed: ${file}/${device} overflow=${pageOverflow} meaningful=${meaningful}`);
         const languageVerified = await page.evaluate(({ locale, alternate, expectedAlternate }) => {
           const switchLink = document.querySelector(`nav a[hreflang="${alternate}"]`);
           return document.documentElement.lang === locale && switchLink?.lang === alternate &&
