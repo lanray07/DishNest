@@ -101,6 +101,7 @@ def archive_source():
     evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
+    evidence.add('fire-supplement-20261224.json')
     evidence.add('local-settings-qa.json')
     evidence.add('fire-readiness-20261030.json')
     evidence.update({'amazon-artwork-sync-20261030.json', 'fire-settings-qa.json',

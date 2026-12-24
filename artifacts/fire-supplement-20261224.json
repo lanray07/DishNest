@@ -1,0 +1,68 @@
+{
+  "testedAt": "2026-12-24T16:08:40.862570+00:00",
+  "package": "com.dishnest.app.qa",
+  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+  "testApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
+  "model": "KFTRWI",
+  "api": "28",
+  "passedCases": [
+    "duplicateUsesArabicCopyLabelAndPreservesOriginalRecipe",
+    "swapDisplaysArabicDatesAndRetainsCanonicalStoredDates",
+    "arabicPlannerAndNativeDialogRemainReachableAtLargeFontScale",
+    "pantryReminderIsOptInGenericAndSuppressedAfterFirstDelivery",
+    "deniedMicrophoneReturnsTouchFallbackWithoutStartingRecognition",
+    "namedPlanSelectionSurvivesActivityRecreation",
+    "firstLaunchOffersAnEmptyPrivateKitchen",
+    "pantrySavesArabicDigitsAndMetricUnitWithoutChangingTheItemName",
+    "bundledOcrEngineRecognisesASyntheticPrintedFixtureOffline",
+    "realSqliteMigratesVersionOneWithoutDiscardingSavedData",
+    "actualResourcesFormatArabicAndHindiWithoutEnglishFallback",
+    "localizedPastedRecipesKeepTheirContentOnFire",
+    "photoArchiveUsesRealDeviceBitmapCodecs",
+    "allLocaleMessagesExportsAndQuantityFormatsOnFire",
+    "recipeSurvivesCloseAndReopen"
+  ],
+  "ownerApkAndDataUnchanged": true,
+  "ownerFileCount": 5,
+  "preflightSha256": "e5a45ba311310da7e913c9dc0b01b8b95cf97dc8bea9dc9197e9c2181803631e",
+  "ownerBackupMatchesAfterManualQA": true,
+  "secondaryProfileRecoveryVerified": false,
+  "demoKitchenSetup": "Repeated the named plan fixture after the pantry fixture to start with demo recipes.",
+  "readStep": {
+    "sample": "Lemon & herb chicken, step 1",
+    "engine": "com.ivona.tts.oem",
+    "locale": "eng-GBR-amy",
+    "event": "tts_speak_success",
+    "eventDeviceTime": "12-24 16:11:08.480",
+    "matchedQaProcess": true,
+    "characters": 83,
+    "engineTotalMs": 5777,
+    "audibilityAndPronunciationReviewed": false
+  },
+  "editorRotation": {
+    "sample": "Lemon & herb chicken",
+    "savedServings": 2,
+    "draftServings": 3,
+    "observedDraftServings": [
+      3,
+      3,
+      3
+    ],
+    "orientation": [
+      "landscape",
+      "portrait",
+      "landscape"
+    ],
+    "originalAutoRotationRestored": true,
+    "originalUserRotationRestored": true
+  },
+  "recognitionServicesResolved": 0,
+  "microphoneInputTested": false,
+  "cameraCaptureActivityResolved": true,
+  "realPhotoOcrTested": false,
+  "screenReaderTested": false,
+  "productionHardwarePassed": false,
+  "releaseApproved": false,
+  "submitted": false,
+  "issue": "Home offered a demo when a pantry item remained without recipes. Loading it returned a generic error."
+}

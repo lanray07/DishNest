@@ -1,6 +1,6 @@
 # Remaining release gates
 
-Current revision: version code 4, 23 December 2026. The generated results in `artifacts/submission-readiness.json` and `RELEASE_READINESS.md` are authoritative for exact current hashes. Older observations remain in Git history; they do not approve new binaries. Saved artwork and the six previously stale device/core evidence assertions now pass; the remaining six broad categories below still contain required checks.
+Current revision: version code 4, 24 December 2026. The generated results in `artifacts/submission-readiness.json` and `RELEASE_READINESS.md` are authoritative for exact current hashes. Older observations remain in Git history; they do not approve new binaries. Saved artwork and the six previously stale device/core evidence assertions now pass; the remaining six broad categories below still contain required checks.
 
 ## Completed local implementation
 
@@ -22,6 +22,8 @@ The production billing APK is signed with the original permanent publisher ident
 | Final store and website | 19 local listing drafts; 12 offered descriptions and 88 saved images across 8 artwork locales verified; signed production v4 retained as Not Submitted and downloaded back with identical bytes; GitHub support/privacy links and 19 localized homepages plus English/French supporting pages (41 local pages tested at both desktop and phone sizes) | Review 12 auto-selected tablet models; six newer Alexa variants require API 36 and remain excluded. Verify testing-instruction persistence, native/legal/commercial approvals, translation of remaining supporting pages, questionnaire and final export declaration. No public review submission occurred |
 
 ## Fire data boundary
+
+On 24 December the Fire reconnected. The [new observations](DEVICE_QA.md) include 15 passing cases, TTS playback and an open-editor rotation check, plus a demo eligibility defect. Production replacement is still unsafe across both profiles.
 
 On 23 December Windows and ADB did not detect a Fire during the preflight attempt. No installation or device test was performed in that attempt. The December 4 device report remains historical evidence. The updated read-only preflight rejects incomplete profile or package lists, checks each private path against its own profile and requires recovery evidence before treating a matching signature as safe. Four new host tests cover these safeguards. They do not establish device recovery.
 

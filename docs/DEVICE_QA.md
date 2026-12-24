@@ -1,5 +1,16 @@
 # Device QA record
 
+## 24 December 2026 · Fire KFTRWI, API 28
+
+The installed v4 QA and instrumentation APKs matched the December hashes. All 15 instrumentation cases passed again, including the six native cases. The owner APK and five persistent files matched before and after. An in-memory comparison after manual QA also matched the five owner files to the encrypted backup. The second profile was left intact and remains unverified. The production signer differs from the installed signer. No production installation was attempted.
+
+* **Read step** produced a Fire TTS success event for the QA process and the 83-character first step of the demo chicken recipe. This verifies the British English synthesis path. Listener assessment, pronunciation, interruption handling and other locales remain open.
+* **Rotation** preserved an unsaved edit from two to three servings through landscape, portrait and back. Both original rotation settings were restored.
+* **Input** showed no standard Android recognition service. Denied-microphone fallback passed. Camera resolution and synthetic OCR do not verify a real photo.
+* **Demo issue** appeared after the pantry fixture left an item without recipes. Home still offered the demo and the database rejected it with a generic error. The separate fix must be built and checked before release.
+
+See [supplementary evidence](../artifacts/fire-supplement-20261224.json) and [production preflight](../artifacts/production-device-preflight.json).
+
 ## Current December revision
 
 Version code 4 passed the exclusive Fire QA batch on 4 December. It covered native components, the 15-test smoke suite, language/privacy settings, both large-text orientations, offline/process recovery, 11 document-provider checks and normal/blocked-notification/forced-idle timers. All 61 local-tool tests now pass. `artifacts/fire-v4-batch-20261204.json` records the exact APK and unchanged ordinary APK/five persistent files; keep-awake was restored. The corrected billing disclosures also pass all 19 locale runtime checks. Earlier unauthorized-access and version-3 observations remain historical.
