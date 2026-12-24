@@ -99,11 +99,17 @@ class ReadinessDataTest {
     @Test fun abandonedDraftCleanupPreservesRecentAndReferencedPhotosAndOutsideFiles() {
         val photos = RecipePhotos(temporary.root)
         val recent = photos.import(image())
-        val abandoned = File(photos.import(image())).apply { setLastModified(1) }
-        val saved = File(photos.import(image())).apply { setLastModified(1) }
+        // exFAT rejects dates before 1980. Use an age beyond the seven-day retention window.
+        val now = System.currentTimeMillis()
+        fun File.ageDraft() = apply {
+            assertTrue(setLastModified(now - 8 * 86_400_000L))
+            assertTrue(now - lastModified() > 7 * 86_400_000L)
+        }
+        val abandoned = File(photos.import(image())).ageDraft()
+        val saved = File(photos.import(image())).ageDraft()
         val outside = temporary.newFile("${newId()}.jpg")
-        val unrelated = File(photos.directory, "user-document.txt").apply { writeText("keep"); setLastModified(1) }
-        photos.prune(listOf(saved.absolutePath))
+        val unrelated = File(photos.directory, "user-document.txt").apply { writeText("keep") }.ageDraft()
+        photos.prune(listOf(saved.absolutePath), now)
         photos.removeIfUnused(outside.absolutePath, emptyList())
         assertTrue(File(recent).exists()); assertTrue(saved.exists())
         assertFalse(abandoned.exists()); assertTrue(outside.exists()); assertTrue(unrelated.exists())

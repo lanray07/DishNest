@@ -261,7 +261,7 @@ fun SettingsScreen(s: KitchenState, vm: KitchenViewModel, onPremium: () -> Unit)
                 )
                 OutlinedButton(
                     onClick = { vm.loadDemo() },
-                    enabled = s.recipes.isEmpty() && s.pantry.isEmpty(),
+                    enabled = s.canLoadDemo,
                 ) {
                     Text(stringResource(com.dishnest.app.R.string.ui_load_demo_kitchen_df8474))
                 }

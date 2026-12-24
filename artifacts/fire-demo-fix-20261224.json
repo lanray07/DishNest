@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-24",
+  "scope": "Separate QA build only. Earlier production and release reports do not validate this branch.",
+  "package": "com.dishnest.app.qa",
+  "model": "KFTRWI",
+  "api": 28,
+  "qaSha256": "2b1205448bee53e7c7d88f8a5a10790d2de1ce1273c8990176db0849eaa121dc",
+  "runnerSha256": "240a3973708c3fd2d7fb337e09b2c77878fa0335bc9d7665053552aca087bb6a",
+  "installedHashesVerified": true,
+  "passedCases": [
+    "duplicateUsesArabicCopyLabelAndPreservesOriginalRecipe",
+    "swapDisplaysArabicDatesAndRetainsCanonicalStoredDates",
+    "arabicPlannerAndNativeDialogRemainReachableAtLargeFontScale",
+    "pantryReminderIsOptInGenericAndSuppressedAfterFirstDelivery",
+    "deniedMicrophoneReturnsTouchFallbackWithoutStartingRecognition",
+    "namedPlanSelectionSurvivesActivityRecreation",
+    "firstLaunchOffersAnEmptyPrivateKitchen",
+    "pantrySavesArabicDigitsAndMetricUnitWithoutChangingTheItemName",
+    "bundledOcrEngineRecognisesASyntheticPrintedFixtureOffline",
+    "realSqliteMigratesVersionOneWithoutDiscardingSavedData",
+    "actualResourcesFormatArabicAndHindiWithoutEnglishFallback",
+    "localizedPastedRecipesKeepTheirContentOnFire",
+    "photoArchiveUsesRealDeviceBitmapCodecs",
+    "allLocaleMessagesExportsAndQuantityFormatsOnFire",
+    "recipeSurvivesCloseAndReopen"
+  ],
+  "ownerApkAndFiveFilesUnchanged": true,
+  "ownerBackupMatchedAfterwards": true,
+  "secondProfileRecoveryVerified": false,
+  "initialHostRun": {
+    "tests": 124,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0
+  },
+  "failedFixture": "ReadinessDataTest.abandonedDraftCleanupPreservesRecentAndReferencedPhotosAndOutsideFiles",
+  "correction": "Use a verified eight-day-old timestamp because exFAT rejected 1970.",
+  "rerunSuites": [
+    "ReadinessDataTest",
+    "DemoEligibilityTest"
+  ],
+  "focusedHostRerun": {
+    "tests": 9,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0
+  },
+  "productionRebuilt": false,
+  "submitted": false
+}

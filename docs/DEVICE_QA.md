@@ -1,5 +1,11 @@
 # Device QA record
 
+## Follow-up QA build on 24 December
+
+The [isolated build](../artifacts/fire-demo-fix-20261224.json) passed all 15 Fire cases, including disabled demo controls on Home and Settings with a pantry item and no recipes. Empty-kitchen demo setup still passed. An Android keep-data replacement and re-registration of the disposable QA package on its two existing profiles resolved a low-storage installation error. The ordinary APK and five owner files were unchanged and matched the recovery baseline. No ordinary installation was removed.
+
+The host run passed 123 of 124 tests. The remaining test requested a 1970 file date, which exFAT rejected. After correcting that fixture, all nine cases in the two affected suites passed. The full suite was not repeated. Prior signed production and store evidence applies only to the earlier revision. This change still needs a new production build and release checks.
+
 ## 24 December 2026 · Fire KFTRWI, API 28
 
 The installed v4 QA and instrumentation APKs matched the December hashes. All 15 instrumentation cases passed again, including the six native cases. The owner APK and five persistent files matched before and after. An in-memory comparison after manual QA also matched the five owner files to the encrypted backup. The second profile was left intact and remains unverified. The production signer differs from the installed signer. No production installation was attempted.

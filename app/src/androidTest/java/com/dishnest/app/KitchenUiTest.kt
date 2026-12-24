@@ -65,6 +65,12 @@ class KitchenUiTest {
             org.junit.Assert.assertEquals("g", item.unit)
             org.junit.Assert.assertEquals("2030-12-01", item.expiry)
         }
+        rule.onNodeWithText(text(R.string.nav_home), useUnmergedTree = true).performClick()
+        rule.onNodeWithText(text(R.string.ui_explore_a_demo_kitchen_6bdc4e)).assertIsNotEnabled()
+        rule.onNodeWithText(text(R.string.nav_settings), useUnmergedTree = true).performClick()
+        val loadDemo = hasText(text(R.string.ui_load_demo_kitchen_df8474))
+        rule.onNode(hasScrollToIndexAction()).performScrollToNode(loadDemo)
+        rule.onNode(loadDemo).assertIsNotEnabled()
     }
 
     private fun captureOwnUi(name: String) {

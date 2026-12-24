@@ -597,6 +597,7 @@ fun HomeScreen(
                     )
                     TextButton(
                         onClick = onDemo,
+                        enabled = s.canLoadDemo,
                         modifier = Modifier.align(Alignment.CenterHorizontally),
                     ) {
                         Text(

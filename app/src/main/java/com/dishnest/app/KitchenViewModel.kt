@@ -27,6 +27,7 @@ data class KitchenState(
     val demo: Boolean = false,
     val plans: List<MealPlan> = listOf(defaultPlan()),
     val activePlanId: String = DEFAULT_PLAN_ID,
+    val canLoadDemo: Boolean = false,
 )
 
 class KitchenViewModel(application: Application) : AndroidViewModel(application) {
@@ -62,6 +63,8 @@ class KitchenViewModel(application: Application) : AndroidViewModel(application)
             val plans = saved.ifEmpty { listOf(defaultPlan()) }
             val active = plans.single { it.active }.id
             b.copy(templates = t, demo = d, plans = plans, activePlanId = active,
+                // Evaluate the same constraints as DemoKitchen before filtering out other plans.
+                canLoadDemo = demoEligible(b.recipes, b.pantry, b.meals, b.shopping, t),
                 meals = b.meals.filter { it.planId == active })
         }
             .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), KitchenState())
