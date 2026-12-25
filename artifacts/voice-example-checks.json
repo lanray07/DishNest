@@ -1,0 +1,107 @@
+{
+  "passed": true,
+  "versionCode": 5,
+  "apkSha256": "46a819caeadb7a84a91d7147ee4daa80dcc181844be85868209da6f0843899d5",
+  "locales": {
+    "en-US": {
+      "examples": 6,
+      "resourceSha256": "c8c58d9987633c8cc6df224f6559b02ca526225ade40e0d3a835daa47f7794bc"
+    },
+    "es-ES": {
+      "examples": 6,
+      "resourceSha256": "cc3c138b031d51d063ec28453f43a0d39371c1488a146e0ddc1d9a5c1be0389b"
+    },
+    "de-DE": {
+      "examples": 6,
+      "resourceSha256": "c22689edb72724b345b63ff8794ff7b2e46ae30a0df9b41d52120d1da46841ee"
+    },
+    "it-IT": {
+      "examples": 6,
+      "resourceSha256": "d47926dd0f181f8f47b2ef8accf5ef9c0ffb5257ee96a75d7c1100863b4198a2"
+    },
+    "pt-BR": {
+      "examples": 6,
+      "resourceSha256": "f55e91bf79191312d22e7ae58db5a5cc289e2f6c1bac3d6afaf1236130844165"
+    },
+    "pt-PT": {
+      "examples": 6,
+      "resourceSha256": "52370c3b65b4184c5b53282ab9139b1ad5bdb2439282997f55b14e2b29285b7c"
+    },
+    "nl-NL": {
+      "examples": 6,
+      "resourceSha256": "af0205ed54b73b71378c411d0224d3285de2b6e3ac9ff4b69adcd7880d10afd0"
+    },
+    "pl-PL": {
+      "examples": 6,
+      "resourceSha256": "583fe4fa336fa9376e1fadf0e08c02251b21e6945e3e5ce36ebc31397ace37db"
+    },
+    "ar": {
+      "examples": 6,
+      "resourceSha256": "4159b679c85db97a36cf28daf7b4494d115e6f8ba7e933096885c5fc1181873e"
+    },
+    "hi-IN": {
+      "examples": 6,
+      "resourceSha256": "cad78fc059779039190321dd051608868b236fddda8291a22b5e41562b2139fd"
+    },
+    "ja-JP": {
+      "examples": 6,
+      "resourceSha256": "47b06661f5cd4a96c552191fd815f51ab4d0733926d0a9e790ab97afaa45c968"
+    },
+    "ko-KR": {
+      "examples": 8,
+      "resourceSha256": "cbe082e4e14f6de06fea74afa7a92cbbcd5d0aa19daf72ccf1b78e761f994858"
+    },
+    "zh-CN": {
+      "examples": 6,
+      "resourceSha256": "29ca424ce31f8501ce7649cf5b0891e8becaa26557ca429b0ccf149e48dc3e84"
+    },
+    "zh-TW": {
+      "examples": 6,
+      "resourceSha256": "927b99185cca34b702fe69d7dffe6fd99e7c2224a967632c1c26b7ee54421b13"
+    },
+    "tr-TR": {
+      "examples": 6,
+      "resourceSha256": "0a768fff035db1cfe5dca55f7afa732928086d8bb0e7d3428b5bc6d75f201ab1"
+    },
+    "id-ID": {
+      "examples": 6,
+      "resourceSha256": "82ed5192b5f2dfec2330735e7b071e1936a40532b0f53167baee81ec0c5dd51a"
+    },
+    "sv-SE": {
+      "examples": 6,
+      "resourceSha256": "7e5d0c9aa19215b399c1709163d51260ad1ba9729a65a65893cd29a2fac85faf"
+    },
+    "en-GB": {
+      "examples": 6,
+      "resourceSha256": "263f9fb50cb95fc6beb609830956992177897f876d8e69a8c62dc022896f119d"
+    },
+    "fr": {
+      "examples": 6,
+      "resourceSha256": "fd9b35075373447f3af98bb4a48f9ccf305f4aaec3a9b74cdcadb8c4b19ddc73"
+    }
+  },
+  "commandsChecked": 116,
+  "timerSeconds": 300,
+  "parserSourceSha256": "350696bc4ce314688a65c14d004564840a76ffc94e571116d6531b4ba05c062b",
+  "classHashes": {
+    "VoiceCommand$Finish.class": "57ef46871fd4a2ab650396b2f7e081ee710cd1e1223882c2809e6fd0222fa310",
+    "VoiceCommand$Ingredients.class": "98cd318b8279648e1738c614d3671ced6141de1b097eaf13525430109138a178",
+    "VoiceCommand$Next.class": "39125fcc746a15ce15920e6aceaa7e6313d74017f117ac7c2c564296c61faa7a",
+    "VoiceCommand$Pause.class": "b69ec60a61346a1e8cc222121329b62e47a992c1727b00cc377a589f4dd7f3cf",
+    "VoiceCommand$Previous.class": "977fa47c2ab7342c9a7b803d25dcdd3eb0aebd1fb5a7fba609db62f59bb9966d",
+    "VoiceCommand$Quantity.class": "f3b234740c92ea78b5a327e50cf757d8afaa636a3f0c79552b33c6ca523eb126",
+    "VoiceCommand$Repeat.class": "5e8bece0ac03dccc87a4323d4257222b4b75aa6c1d5ba2cb14e4a73cfc1e303d",
+    "VoiceCommand$TimeLeft.class": "fc6e256dc4f89201c7f6504d3c4835e746f37d8d0928fa8cf32376b92febca47",
+    "VoiceCommand$Timer.class": "725645983534c2fbf9f6c24731c0b62339f979f9828bfe411fd2f55fa788837b",
+    "VoiceCommand$Unknown.class": "4ad8f136880651df638261c5c375358d66038af6f58028afb6d5c28d274a868a",
+    "VoiceCommand.class": "03a94c9229cbd35abfd803443507638fda76553a845585bc25f8878c2bce3f2b",
+    "VoiceParser$Phrases.class": "ce1ee5b6dc3f775f7a953fe6c6d69a3ab10f1f5e2926a90281f0a4bbc9ced7d2",
+    "VoiceParser.class": "92f9912e67a30587761cf3f2f8c4eeb4f94bbb2d897be9b6db3d08b1d904260a"
+  },
+  "runnerSha256": "2e5712eeb1ae9d7a21615d3e815afeeea4d1c70618fdf83db547075510d29ce5",
+  "controllerSha256": "fc34d0afaea6108eb586a7b6f803489e2f07a171330b7fcf6383315c9e9cd772",
+  "microphoneTested": false,
+  "ttsPlaybackTested": false,
+  "nativeReview": false,
+  "scope": "Resource text parsed by pre-shrink production JVM classes, without audio or device input"
+}

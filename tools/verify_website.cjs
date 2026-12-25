@@ -16,7 +16,7 @@ fs.mkdirSync(evidenceDir, { recursive: true });
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'website/locale-manifest.json')));
   if (Object.keys(help).length !== 17 || JSON.stringify(Object.keys(help)) !== JSON.stringify(manifest.help_locales))
     throw new Error('Incomplete help locales');
-  const slugs = ['weekly-meal-planning', 'shopping-lists'];
+  const slugs = ['weekly-meal-planning', 'shopping-lists', 'voice-cooking'];
   for (const tag of Object.keys(help)) {
     for (const slug of slugs) {
       if (!guides[tag]?.[slug] || !fs.existsSync(path.join(root, 'website', tag, slug + '.html')))
@@ -51,6 +51,8 @@ fs.mkdirSync(evidenceDir, { recursive: true });
       }
       await page.screenshot({ path: path.join(evidenceDir, `website-${device}.png`), fullPage: true });
       const checkedPages = [];
+      const commands = new Map();
+      const helpCommands = new Map();
       for (const entry of fs.readdirSync(path.join(root, 'website'), { recursive: true }).filter(file => file.endsWith('.html'))) {
         const file = entry.split(path.sep).join('/');
         const slug = path.basename(file, '.html');
@@ -100,6 +102,10 @@ fs.mkdirSync(evidenceDir, { recursive: true });
           }
           if (slug !== 'index') {
             const guide = guides[locale][slug];
+            if (slug === 'voice-cooking') {
+              commands.set(locale, await page.locator('main .commands').innerText());
+              if (!(await page.locator('main aside').innerText()).trim()) throw new Error('Missing timer warning ' + file);
+            }
             if (await page.locator('h1').innerText() !== guide.title ||
                 !guide.paragraphs.every(part => text.includes(part)) ||
                 await page.locator('html').getAttribute('dir') !== (locale === 'ar' ? 'rtl' : 'ltr') ||
@@ -108,6 +114,7 @@ fs.mkdirSync(evidenceDir, { recursive: true });
           }
         }
         if (slug === 'support' && help[locale]) {
+          helpCommands.set(locale, await page.locator('#voice p').last().innerText());
           const {qualifier, ...copy} = help[locale];
           if (!Object.values(copy).every(value => text.includes(value)) ||
               await page.locator('html').getAttribute('dir') !== (locale === 'ar' ? 'rtl' : 'ltr') ||
@@ -145,6 +152,10 @@ fs.mkdirSync(evidenceDir, { recursive: true });
         }));
         if (!navigation.navigationVisible || !navigation.skipLinkPresent || !navigation.landmarkPresent) throw new Error(`Navigation inaccessible: ${file}/${device}`);
         checkedPages.push({ file, title: await page.title(), http: changedResponse.status(), viewportWidth: renderedViewport.width, viewportHeight: renderedViewport.height, overflow: pageOverflow, contentVerified: true, brokenImages: images, languageVerified, ...navigation });
+      }
+      for (const tag of Object.keys(help)) {
+        if (!commands.get(tag) || commands.get(tag) !== helpCommands.get(tag))
+          throw new Error('Voice guide and help commands differ for ' + tag);
       }
       const result = { device, identity, http: response.status(), overflow, brokenImages, pageErrors: errors, faqOpened: answerVisible > 0, frenchFaqOpened, checkedPages, browserPath: 'Playwright Chromium', evidenceDir };
       results.push(result);

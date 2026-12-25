@@ -13,6 +13,13 @@
         "Select a week and generate the list. DishNest scales quantities to your servings, combines compatible amounts and subtracts matching pantry stock.",
         "Cup sizes vary, so cups stay in their original units. Check weights and volumes separately. Edit amounts, add extra items, check off purchases and share the list as text."
       ]
+    },
+    "voice-cooking": {
+      "title": "Cooking by voice",
+      "paragraphs": [
+        "Open a recipe in cooking mode. Use the read-aloud button to hear the current step. To give a command, tap the microphone and say one example below.",
+        "Voice commands need a compatible speech service. It may send audio online. DishNest does not save recordings. You can move between steps and set timers by touch."
+      ]
     }
   },
   "es-ES": {
@@ -28,6 +35,13 @@
       "paragraphs": [
         "Selecciona una semana y genera la lista. DishNest ajusta las cantidades a las raciones, suma las cantidades compatibles y descuenta lo que ya tienes en la despensa en unidades compatibles.",
         "Las tazas varían de tamaño y no se convierten. Revisa por separado los pesos y volúmenes. Edita cantidades, añade productos, marca lo que hayas comprado y comparte la lista como texto."
+      ]
+    },
+    "voice-cooking": {
+      "title": "Cocina por voz",
+      "paragraphs": [
+        "Abre una receta en el modo de cocina. Pulsa el botón de lectura en voz alta para escuchar el paso actual. Para dar una orden, toca el micrófono y di uno de los ejemplos de abajo.",
+        "Necesitas un servicio de reconocimiento de voz compatible. Puede enviar el audio por Internet. DishNest no guarda grabaciones. También puedes cambiar de paso y poner temporizadores con los controles táctiles."
       ]
     }
   },
@@ -45,6 +59,13 @@
         "Wähle die Woche und erstelle die Liste. DishNest passt die Mengen an die Portionen an, addiert Mengen mit kompatiblen Einheiten und zieht passende Vorräte ab.",
         "Tassen sind unterschiedlich groß und werden nicht umgerechnet. Prüfe Gewicht und Volumen getrennt. Ändere Mengen, ergänze Artikel, hake Einkäufe ab und teile die Liste als Text."
       ]
+    },
+    "voice-cooking": {
+      "title": "Kochen mit Sprachsteuerung",
+      "paragraphs": [
+        "Öffne ein Rezept im Kochmodus. Mit der Vorlesetaste hörst du den aktuellen Schritt. Tippe für einen Sprachbefehl auf das Mikrofon und sprich eines der folgenden Beispiele.",
+        "Du brauchst einen kompatiblen Spracherkennungsdienst. Dieser kann Ton über das Internet übertragen. DishNest speichert keine Aufnahmen. Schritte und Timer lassen sich auch per Touch bedienen."
+      ]
     }
   },
   "it-IT": {
@@ -60,6 +81,13 @@
       "paragraphs": [
         "Scegli una settimana e genera la lista. DishNest adatta le quantità alle porzioni, somma le quantità con unità compatibili e sottrae le scorte corrispondenti in dispensa.",
         "Le tazze hanno dimensioni diverse e non vengono convertite. Verifica peso e volume separatamente. Modifica le quantità, aggiungi prodotti, spunta gli acquisti e condividi la lista come testo."
+      ]
+    },
+    "voice-cooking": {
+      "title": "Cucinare con i comandi vocali",
+      "paragraphs": [
+        "Apri una ricetta in modalità cucina. Usa il pulsante di lettura ad alta voce per ascoltare il passaggio attuale. Per dare un comando, tocca il microfono e pronuncia uno degli esempi qui sotto.",
+        "Serve un servizio di riconoscimento vocale compatibile che potrebbe inviare l’audio tramite Internet. DishNest non salva registrazioni. Puoi anche cambiare passaggio e impostare i timer con i comandi tattili."
       ]
     }
   },
@@ -77,6 +105,13 @@
         "Escolha a semana e gere a lista. O DishNest ajusta as quantidades às porções, soma medidas compatíveis e desconta as quantidades correspondentes da despensa.",
         "O tamanho das xícaras varia, por isso essa medida não é convertida. Confira o peso e o volume separadamente. Edite quantidades, adicione itens, marque o que comprou e compartilhe a lista como texto."
       ]
+    },
+    "voice-cooking": {
+      "title": "Cozinhe com comandos de voz",
+      "paragraphs": [
+        "Abra uma receita no modo de preparo. Use o botão de leitura em voz alta para ouvir a etapa atual. Para dar um comando, toque no microfone e diga um dos exemplos abaixo.",
+        "É preciso ter um serviço de reconhecimento de voz compatível. Ele pode enviar áudio pela internet. O DishNest não salva gravações. Você também pode mudar de etapa e ajustar os temporizadores por toque."
+      ]
     }
   },
   "pt-PT": {
@@ -92,6 +127,13 @@
       "paragraphs": [
         "Escolha a semana e gere a lista. O DishNest ajusta as quantidades às doses, soma medidas compatíveis e desconta as quantidades correspondentes da despensa.",
         "As chávenas variam de tamanho, pelo que esta medida não é convertida. Verifique o peso e o volume em separado. Altere quantidades, acrescente artigos, assinale as compras e partilhe a lista como texto."
+      ]
+    },
+    "voice-cooking": {
+      "title": "Cozinhar com comandos de voz",
+      "paragraphs": [
+        "Abra uma receita no modo de cozinha. Use o botão de leitura em voz alta para ouvir o passo atual. Para dar um comando, toque no microfone e diga um dos exemplos abaixo.",
+        "É necessário um serviço de reconhecimento de voz compatível, que poderá enviar áudio pela Internet. O DishNest não guarda gravações. Também pode mudar de passo e definir temporizadores através dos controlos táteis."
       ]
     }
   },
@@ -109,6 +151,13 @@
         "Kies de week en maak de lijst. DishNest past de hoeveelheden aan het aantal porties aan, telt hoeveelheden met passende eenheden op en trekt de bijbehorende voorraad af.",
         "Kopjes verschillen in grootte en worden niet omgerekend. Controleer gewicht en volume apart. Pas hoeveelheden aan, voeg artikelen toe, vink aankopen af en deel de lijst als tekst."
       ]
+    },
+    "voice-cooking": {
+      "title": "Koken met spraakbediening",
+      "paragraphs": [
+        "Open een recept in de kookmodus. Gebruik de voorleesknop om de huidige stap te horen. Tik voor een spraakopdracht op de microfoon en spreek een van de voorbeelden hieronder uit.",
+        "Je hebt een geschikte spraakherkenningsdienst nodig. Die kan geluid via internet versturen. DishNest bewaart geen opnamen. Je kunt ook via het scherm van stap wisselen en timers instellen."
+      ]
     }
   },
   "pl-PL": {
@@ -124,6 +173,13 @@
       "paragraphs": [
         "Wybierz tydzień i wygeneruj listę. DishNest dopasuje ilości do liczby porcji, zsumuje ilości w zgodnych jednostkach i odejmie pasujące zapasy ze spiżarni.",
         "Szklanki mają różną pojemność, więc ta miara nie jest przeliczana. Sprawdź masę i objętość osobno. Zmień ilości, dodaj produkty, zaznacz zakupy i udostępnij listę jako tekst."
+      ]
+    },
+    "voice-cooking": {
+      "title": "Gotowanie z poleceniami głosowymi",
+      "paragraphs": [
+        "Otwórz przepis w trybie gotowania. Użyj przycisku odczytu na głos, aby usłyszeć bieżący krok. Dotknij mikrofonu i wypowiedz jedno z poniższych poleceń.",
+        "Potrzebna jest zgodna usługa rozpoznawania mowy. Może ona przesyłać dźwięk przez internet. DishNest nie zapisuje nagrań. Kroki i minutniki można też obsługiwać dotykiem."
       ]
     }
   },
@@ -141,6 +197,13 @@
         "اختر الأسبوع وأنشئ القائمة. يضبط DishNest الكميات حسب عدد الحصص ويجمع الكميات ذات الوحدات المتوافقة ويطرح الكميات المطابقة من مخزون المطبخ.",
         "تختلف أحجام الأكواب لذلك لا تُحوَّل هذه الوحدة. راجع الوزن والحجم كلًا على حدة. عدّل الكميات وأضف أصنافًا وضع علامة على ما اشتريته وشارك القائمة كنص."
       ]
+    },
+    "voice-cooking": {
+      "title": "الطهي بالأوامر الصوتية",
+      "paragraphs": [
+        "افتح وصفة في وضع الطهي. اضغط على زر القراءة بصوت عالٍ لسماع الخطوة الحالية. لإعطاء أمر صوتي، اضغط على الميكروفون وقل أحد الأمثلة أدناه.",
+        "تحتاج إلى خدمة متوافقة للتعرّف على الكلام. قد ترسل هذه الخدمة الصوت عبر الإنترنت. لا يحفظ DishNest التسجيلات. يمكنك أيضًا التنقل بين الخطوات وضبط المؤقتات باللمس."
+      ]
     }
   },
   "hi-IN": {
@@ -156,6 +219,13 @@
       "paragraphs": [
         "हफ़्ता चुनकर सूची बनाएँ। DishNest सर्विंग के अनुसार मात्रा बदलता है, संगत इकाइयों की मात्राएँ जोड़ता है और रसोई में मौजूद उसी सामग्री की संगत मात्रा घटाता है।",
         "कप का आकार अलग-अलग होता है, इसलिए कप को दूसरी इकाई में नहीं बदला जाता। वज़न और आयतन अलग-अलग जाँचें। मात्रा बदलें, सामान जोड़ें, खरीदी गई चीज़ों पर निशान लगाएँ और सूची को टेक्स्ट के रूप में साझा करें।"
+      ]
+    },
+    "voice-cooking": {
+      "title": "बोलकर खाना बनाने के निर्देश दें",
+      "paragraphs": [
+        "खाना पकाने के मोड में रेसिपी खोलें। मौजूदा चरण सुनने के लिए ज़ोर से पढ़ने वाला बटन दबाएँ। निर्देश देने के लिए माइक्रोफ़ोन पर टैप करें और नीचे दिए गए उदाहरणों में से कोई एक बोलें।",
+        "इसके लिए आवाज़ पहचानने वाली संगत सेवा चाहिए। यह सेवा इंटरनेट पर ऑडियो भेज सकती है। DishNest रिकॉर्डिंग नहीं सहेजता। आप स्क्रीन पर टैप करके भी चरण बदल सकते हैं और टाइमर लगा सकते हैं।"
       ]
     }
   },
@@ -173,6 +243,13 @@
         "週を選んでリストを作成します。DishNestは人数に応じて分量を調整し、換算できる単位の分量を合計して、対応する食材の在庫を差し引きます。",
         "カップは大きさが異なるため換算しません。重さと体積は別々に確認してください。分量の編集、品目の追加、購入済みのチェックができ、リストをテキストで共有できます。"
       ]
+    },
+    "voice-cooking": {
+      "title": "音声で調理を進める",
+      "paragraphs": [
+        "調理モードでレシピを開きます。読み上げボタンで現在の手順を聞けます。音声で操作するにはマイクをタップし、次の例から一つ選んで話してください。",
+        "対応する音声認識サービスが必要です。サービスがインターネット経由で音声を送信する場合があります。DishNestは録音を保存しません。手順の切り替えやタイマーの設定はタッチでも操作できます。"
+      ]
     }
   },
   "ko-KR": {
@@ -188,6 +265,13 @@
       "paragraphs": [
         "주를 선택하고 목록을 만드세요. DishNest는 인분에 맞춰 분량을 조절하고 호환되는 단위의 양을 합산한 뒤 보유 중인 해당 재료의 양을 뺍니다.",
         "컵은 크기가 달라 다른 단위로 환산하지 않습니다. 무게와 부피를 따로 확인하세요. 수량을 수정하고 품목을 추가하고 구매한 항목을 표시한 다음 목록을 텍스트로 공유할 수 있습니다."
+      ]
+    },
+    "voice-cooking": {
+      "title": "음성 명령으로 요리하기",
+      "paragraphs": [
+        "요리 모드에서 레시피를 여세요. 읽어 주기 버튼을 누르면 현재 단계를 들을 수 있습니다. 음성으로 조작하려면 마이크를 누르고 아래 예시 중 하나를 말하세요.",
+        "호환되는 음성 인식 서비스가 필요합니다. 이 서비스는 인터넷으로 음성을 전송할 수 있습니다. DishNest는 녹음을 저장하지 않습니다. 화면을 터치해 단계를 이동하고 타이머를 설정할 수도 있습니다."
       ]
     }
   },
@@ -205,6 +289,13 @@
         "选择周次并生成清单。DishNest 会按份数调整用量，合并单位兼容的数量，再扣除库存中对应的食材用量。",
         "杯子的容量各不相同，因此不会换算以杯为单位的用量。请分别核对重量和体积。可以修改数量、添加商品、勾选已购物品，并以文本形式分享清单。"
       ]
+    },
+    "voice-cooking": {
+      "title": "用语音控制烹饪步骤",
+      "paragraphs": [
+        "在烹饪模式下打开食谱。点按朗读按钮即可收听当前步骤。如需使用语音指令，请点按麦克风并说出下方的任意一条示例指令。",
+        "语音操作需要兼容的语音识别服务。该服务可能会通过网络发送音频。DishNest 不保存录音。你也可以通过触控切换步骤和设置计时器。"
+      ]
     }
   },
   "zh-TW": {
@@ -220,6 +311,13 @@
       "paragraphs": [
         "選擇週次並產生清單。DishNest 會依份數調整用量，合併單位相容的數量，再扣除庫存中對應的食材用量。",
         "杯子的容量不一，因此不會換算以杯為單位的用量。請分別核對重量和體積。您可以修改數量、新增商品、勾選已購買的品項，並以文字分享清單。"
+      ]
+    },
+    "voice-cooking": {
+      "title": "用語音控制烹調步驟",
+      "paragraphs": [
+        "在烹飪模式中開啟食譜。點選朗讀按鈕即可聆聽目前的步驟。若要使用語音指令，請點選麥克風，並說出下方任一則範例指令。",
+        "語音操作需要相容的語音辨識服務。該服務可能會透過網路傳送音訊。DishNest 不會儲存錄音。您也可以透過觸控切換步驟及設定計時器。"
       ]
     }
   },
@@ -237,6 +335,13 @@
         "Haftayı seçip listeyi oluşturun. DishNest miktarları porsiyonlara göre ayarlar, uyumlu ölçü birimlerindeki miktarları toplar ve kilerdeki uygun miktarları düşer.",
         "Fincan boyutları değiştiği için bu ölçü dönüştürülmez. Ağırlık ve hacmi ayrı ayrı kontrol edin. Miktarları düzenleyin, ürün ekleyin, aldıklarınızı işaretleyin ve listeyi metin olarak paylaşın."
       ]
+    },
+    "voice-cooking": {
+      "title": "Sesli komutlarla yemek pişirme",
+      "paragraphs": [
+        "Pişirme modunda bir tarif açın. Geçerli adımı dinlemek için sesli okuma düğmesine dokunun. Komut vermek için mikrofona dokunup aşağıdaki örneklerden birini söyleyin.",
+        "Uyumlu bir konuşma tanıma hizmeti gerekir. Bu hizmet sesi internet üzerinden gönderebilir. DishNest ses kaydı saklamaz. Dokunarak da adımlar arasında geçiş yapabilir ve zamanlayıcı ayarlayabilirsiniz."
+      ]
     }
   },
   "id-ID": {
@@ -253,6 +358,13 @@
         "Pilih minggu dan buat daftar. DishNest menyesuaikan jumlah dengan porsi, menjumlahkan bahan dengan satuan yang sesuai, lalu mengurangi jumlahnya berdasarkan persediaan yang cocok.",
         "Ukuran cangkir berbeda-beda sehingga satuan ini tidak dikonversi. Periksa berat dan volume secara terpisah. Ubah jumlah, tambahkan barang, tandai yang sudah dibeli, dan bagikan daftar sebagai teks."
       ]
+    },
+    "voice-cooking": {
+      "title": "Memasak dengan perintah suara",
+      "paragraphs": [
+        "Buka resep dalam mode memasak. Ketuk tombol baca nyaring untuk mendengar langkah saat ini. Untuk memberi perintah, ketuk mikrofon dan ucapkan salah satu contoh di bawah.",
+        "Diperlukan layanan pengenalan suara yang kompatibel. Layanan ini dapat mengirim audio melalui internet. DishNest tidak menyimpan rekaman. Anda juga dapat berpindah langkah dan mengatur pewaktu dengan sentuhan."
+      ]
     }
   },
   "sv-SE": {
@@ -268,6 +380,13 @@
       "paragraphs": [
         "Välj vecka och skapa listan. DishNest anpassar mängderna efter antalet portioner, summerar mängder med kompatibla enheter och drar av motsvarande mängder i skafferiet.",
         "Koppar varierar i storlek och räknas därför inte om. Kontrollera vikt och volym var för sig. Ändra mängder, lägg till varor, bocka av inköp och dela listan som text."
+      ]
+    },
+    "voice-cooking": {
+      "title": "Laga mat med röststyrning",
+      "paragraphs": [
+        "Öppna ett recept i matlagningsläget. Tryck på uppläsningsknappen för att höra det aktuella steget. Tryck på mikrofonen och säg ett av exemplen nedan för att ge ett röstkommando.",
+        "Det krävs en kompatibel tjänst för taligenkänning. Tjänsten kan skicka ljud via internet. DishNest sparar inga inspelningar. Du kan också byta steg och ställa in tidtagare genom att trycka på skärmen."
       ]
     }
   }

@@ -3,6 +3,7 @@ import argparse,json,xml.etree.ElementTree as ET
 from datetime import datetime,timezone
 from pathlib import Path
 from build_evidence import verify as verify_build, digest
+from voice_examples import verify as verify_voice_examples
 from website_evidence import verify as verify_website
 from verify_packaged_notices import verify as verify_notices
 from fire_doze_evidence import verify as verify_doze
@@ -34,7 +35,13 @@ check('Host Android tests',bool(suites) and tests>0 and failures==0,'app/build/t
 for suffix, name in [('ReadinessDataTest', 'Restore, photo archive and planner data policies'), ('VoiceLocalesTest', 'Target-locale voice command grammar'), ('RecipeQueryTest', 'Combined recipe filters'), ('FeatureScopeTest', 'Named plans, schema migration and reminder/timer policies')]:
     selected = [suite for suite in suites if suite.get('name', '').endswith(suffix)]
     passed = bool(selected) and all(int(s.get('tests', 0)) > 0 and int(s.get('failures', 0)) + int(s.get('errors', 0)) == 0 for s in selected)
-    check(name, passed, f'app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.{suffix}.xml', 'Run the current complete host test suite')
+    evidence = f'app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.{suffix}.xml'
+    instructions = 'Run the current complete host test suite'
+    if suffix == 'VoiceLocalesTest':
+        passed = passed and verify_voice_examples()
+        evidence += '; artifacts/voice-example-checks.json'
+        instructions += ' and python tools/voice_examples.py after building the production candidate'
+    check(name, passed, evidence, instructions)
 for suffix, count, name in [('ThemeUiTest', 3, 'System light and dark mode'),
                             ('PriorityLocaleTest', 4, 'Priority-language cooking and quantity grammar'),
                             ('VoiceFallbackUiTest', 2, 'Missing voice provider and large-text cooking')]:

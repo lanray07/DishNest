@@ -3,6 +3,7 @@ import os
 import hashlib,json,shutil,zipfile,xml.etree.ElementTree as ET
 from build_evidence import verify as verify_build, build_log_text
 from verify_packaged_notices import verify as verify_notices
+from voice_examples import verify as verify_voice_examples
 from website_evidence import verify as verify_website
 from publisher_evidence import verify as verify_publisher
 from production_privacy import verify as verify_production_privacy
@@ -18,6 +19,8 @@ ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'artifacts/deliverables';OUT.m
 if not verify_build():raise SystemExit('Current sources/output hashes do not match build evidence. Rebuild and run tools/build_evidence.py --record.')
 if not verify_notices(json.loads((ROOT/'artifacts/packaged-notices-verification.json').read_text())):
     raise SystemExit('Run python tools/verify_packaged_notices.py --resolve before packaging.')
+if not verify_voice_examples():
+    raise SystemExit('Run python tools/voice_examples.py against the current production build before packaging.')
 if not verify_website():raise SystemExit('Website evidence is stale or incomplete. Run tools/verify_website.cjs against the current local pages before packaging.')
 build_log=ROOT/'artifacts/delivery-verification.log'
 if not build_log.exists() or 'BUILD SUCCESSFUL' not in build_log_text(build_log.read_bytes()):
@@ -121,7 +124,7 @@ def archive_source():
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
     evidence.update({'production-privacy.json', 'publisher-recovery.json', 'fire-repeat-idle.json', 'recovered-signing-test.json'})
-    evidence.update({'fire-capabilities-20261225.json', 'fire-navigation-locales.json', 'amazon-case-check-20261225.json',
+    evidence.update({'voice-example-checks.json', 'fire-capabilities-20261225.json', 'fire-navigation-locales.json', 'amazon-case-check-20261225.json',
                      'fire-supplement-20261224.json', 'fire-demo-fix-20261224.json', 'amazon-case-check-20261224.json', 'fire-v5-batch-20261225.json',
                      'fire-v5-ui-20261224.json', 'fire-v5-retry-20261224.json',
                      'fire-v5-resume-20261225.json', 'fire-v5-recovery-20261225.json',

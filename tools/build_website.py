@@ -75,7 +75,7 @@ def page_path(slug, locale):
     return prefix + ('' if slug == 'index' else f'{slug}.html')
 
 
-GUIDES = ('weekly-meal-planning', 'shopping-lists')
+GUIDES = ('weekly-meal-planning', 'shopping-lists', 'voice-cooking')
 
 
 def page_metadata(slug, locale):
@@ -158,8 +158,7 @@ index = index.replace('</main>', language_menu('en-GB') + '</main>', 1)
 index_file.write_text(index.replace('</head>',page_metadata('index','en-GB')+'</head>'),encoding='utf-8')
 
 urls = [page_path(slug, locale) for locale in ('en-GB', 'fr') for slug in ('index', *PAGES)]
-def help_page(tag, copy, direction):
-    _, preview, skip = LANGUAGES[tag]
+def localized_labels(tag, copy):
     resource = ROOT / 'app/src/main/res' / ('values-' + copy['qualifier']) / 'strings.xml'
     strings = {n.attrib['name']: n.text for n in ET.parse(resource).findall('string')}
 
@@ -169,6 +168,12 @@ def help_page(tag, copy, direction):
             raise ValueError(f'Invalid help text {tag}/{key}')
         return escape(value)
 
+    return label
+
+
+def help_page(tag, copy, direction):
+    _, preview, skip = LANGUAGES[tag]
+    label = localized_labels(tag, copy)
     title = escape(copy['title'])
     sections = [
         ('backup', escape(copy['backup']), [escape(copy['backupBody']),
@@ -216,7 +221,12 @@ def write_guides(folder, tag, direction, copy):
         if len(parts) != 2 or not all(p.strip() for p in [title, *parts]):
             raise ValueError(f'Incomplete guide for {tag}/{slug}')
         body = ''.join(f'<p>{escape(p)}</p>' for p in parts)
-        related = ''.join(link for name, link in links.items() if name != slug)
+        if slug == 'voice-cooking':
+            label = localized_labels(tag, copy)
+            examples = label('voice_examples')
+            alert = label('ui_background_alerts_may_be_delayed_84d690')
+            body += f'<p class="commands"><strong>{examples}</strong></p><aside>{alert}</aside>'
+        related = ' · '.join(link for name, link in links.items() if name != slug)
         document = f"""<!doctype html>
 <html lang="{tag}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title} — DishNest</title><meta name="description" content="{escape(parts[0])}">{page_metadata(slug,tag)}
@@ -272,7 +282,7 @@ for tag, copy in help_copy.items():
     'help_locales':list(help_copy),
     'guide_pages':list(GUIDES),
     'planned_locales':list(help_copy),
-    'translation_status':'Home, help, weekly planning and shopping lists in 19 locales. Full supporting pages in English and French. Native review pending.',
+    'translation_status':'Home, help, weekly planning, shopping lists and voice cooking in 19 locales. Full supporting pages in English and French. Native review pending.',
     'canonical_origin':origin or None,
     'deployed':False
 },indent=2)+'\n',encoding='utf-8')

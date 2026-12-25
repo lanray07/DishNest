@@ -25,7 +25,8 @@
   ],
   "guide_pages": [
     "weekly-meal-planning",
-    "shopping-lists"
+    "shopping-lists",
+    "voice-cooking"
   ],
   "planned_locales": [
     "en-US",
@@ -46,7 +47,7 @@
     "id-ID",
     "sv-SE"
   ],
-  "translation_status": "Home, help, weekly planning and shopping lists in 19 locales. Full supporting pages in English and French. Native review pending.",
+  "translation_status": "Home, help, weekly planning, shopping lists and voice cooking in 19 locales. Full supporting pages in English and French. Native review pending.",
   "canonical_origin": null,
   "deployed": false
 }
