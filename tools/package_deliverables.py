@@ -2,6 +2,7 @@ from pathlib import Path
 import os
 import hashlib,json,shutil,zipfile,xml.etree.ElementTree as ET
 from build_evidence import verify as verify_build, build_log_text
+from verify_packaged_notices import verify as verify_notices
 from website_evidence import verify as verify_website
 from publisher_evidence import verify as verify_publisher
 from production_privacy import verify as verify_production_privacy
@@ -15,6 +16,8 @@ from fire_document_evidence import verify as verify_documents
 from fire_settings_evidence import verify as verify_settings
 ROOT=Path(__file__).resolve().parents[1];OUT=ROOT/'artifacts/deliverables';OUT.mkdir(exist_ok=True)
 if not verify_build():raise SystemExit('Current sources/output hashes do not match build evidence. Rebuild and run tools/build_evidence.py --record.')
+if not verify_notices(json.loads((ROOT/'artifacts/packaged-notices-verification.json').read_text())):
+    raise SystemExit('Run python tools/verify_packaged_notices.py --resolve before packaging.')
 if not verify_website():raise SystemExit('Website evidence is stale or incomplete. Run tools/verify_website.cjs against the current local pages before packaging.')
 build_log=ROOT/'artifacts/delivery-verification.log'
 if not build_log.exists() or 'BUILD SUCCESSFUL' not in build_log_text(build_log.read_bytes()):

@@ -9,6 +9,7 @@
   "sameDayRecheck": "Signed-in case still pending Amazon action. No newer correspondence.",
   "publicSubmission": false,
   "checkedOn": "2026-12-25",
+  "lastRecheckedUtc": "2026-12-25T17:47Z",
   "source": "Signed-in case status and latest correspondence",
   "newMessageSent": false,
   "latestPortalTimestamp": "12/04/2026 - 18:14:20"

@@ -10,7 +10,9 @@ gradle.projectsEvaluated {
                 [group: id.group, name: id.name, version: id.version, file: artifact.file.name,
                  sha256: MessageDigest.getInstance('SHA-256').digest(artifact.file.bytes).encodeHex().toString()]
             }.sort { "${it.group}:${it.name}:${it.version}" }
-            def output = new File(rootProject.projectDir, 'artifacts/runtime-components.json')
+            def destination = app.findProperty('dishnest.productionInventory') == 'true'
+                ? 'build/production-candidate/runtime-components.json' : 'artifacts/runtime-components.json'
+            def output = new File(rootProject.projectDir, destination)
             output.parentFile.mkdirs()
             output.text = JsonOutput.prettyPrint(JsonOutput.toJson(records))
         }

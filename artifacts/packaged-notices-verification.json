@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "scope": "Original notice hashes, complete text/source inclusion and exact packaged asset bytes",
+  "scope": "Original notices, exact APK asset bytes and production runtime inventory",
   "originalNoticeCount": 10,
   "originalNoticeFiles": [
     "Tesseract4Android-4.9.0-LICENSE.txt",
@@ -17,14 +17,19 @@
   "apkSha256": {
     "app/build/outputs/apk/debug/app-debug.apk": "023e95d6f6cb4cf5ac00af2cb25744da86f82d3171fb0ca96302d54315eb0585",
     "app/build/outputs/apk/qa/app-qa.apk": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
-    "app/build/outputs/apk/release/app-release-unsigned.apk": "c0de186bcb6139a597b7774ccda298172c3de3f09973dd7ec66c42ca071a1f52"
+    "app/build/outputs/apk/release/app-release-unsigned.apk": "c0de186bcb6139a597b7774ccda298172c3de3f09973dd7ec66c42ca071a1f52",
+    "app/build/outputs/apk/release/app-release-publisher.apk": "b5f0081ebca7856c0ac4a46bf8415c9cc013bb05d108f4e5c0d3d5044ad3d001",
+    "build/production-candidate/DishNest-0.1.0-production.apk": "46a819caeadb7a84a91d7147ee4daa80dcc181844be85868209da6f0843899d5"
   },
   "noticeAssetSha256": "92dce8ea0fe0ca9158a170ae2142fd9b7bc416995fd95bfb8e2b70525f74bfd8",
   "manifestSha256": "379dc11d84c3d9b73d55bcabaff078e1c4ea5b911be4b13c989074a404183ff1",
   "resolvedDependencyCount": 104,
+  "distinctArtifacts": 103,
   "resolvedDependencyHashesVerified": true,
   "dependencyInventorySha256": "8fe131364997007f97f05c4100b947c92f97b826da7579f5d46a87d887c9b832",
-  "controllerSha256": "cdd9c9d9c1d90343a10e096f23b530f54f775963ae1e08f263cefa73389b9dbb",
+  "productionRuntimeSha256": "45906b5d9c9b5c05e9abebfd147a7f77d8fb1306001592d82a2b49911b6553ca",
+  "inventoryTaskSha256": "70b64d81b5981275a6ef05f18ce1e7f51700fc7272fb7717ed56b15183e73690",
+  "controllerSha256": "926cdbbc246ba9d7a73bfde037cff5b42971821b437e920380991a4041aaf582",
   "publisherLegalApproval": false,
   "proprietaryAmazonTermsApproval": false,
   "sourceOrAppDataModified": false
