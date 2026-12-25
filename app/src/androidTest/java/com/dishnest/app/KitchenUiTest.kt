@@ -67,7 +67,8 @@ class KitchenUiTest {
         }
         rule.onNodeWithText(text(R.string.nav_home), useUnmergedTree = true).performClick()
         rule.onNodeWithText(text(R.string.ui_explore_a_demo_kitchen_6bdc4e)).assertIsNotEnabled()
-        rule.onNodeWithText(text(R.string.nav_settings), useUnmergedTree = true).performClick()
+        // The toolbar exists in both layouts. Only wide screens show sidebar text.
+        rule.onNodeWithContentDescription(text(R.string.copy_74a883a037)).assertIsDisplayed().performClick()
         val loadDemo = hasText(text(R.string.ui_load_demo_kitchen_df8474))
         rule.onNode(hasScrollToIndexAction()).performScrollToNode(loadDemo)
         rule.onNode(loadDemo).assertIsNotEnabled()

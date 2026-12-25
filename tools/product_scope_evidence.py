@@ -7,7 +7,7 @@ from build_evidence import verify as verify_build, digest
 
 ROOT = Path(__file__).resolve().parents[1]
 REPORT = ROOT / 'artifacts/core-product-qa.json'
-SUITES = {'ReadinessDataTest':8, 'FeatureScopeTest':6, 'RecipeQueryTest':2, 'VoiceLocalesTest':3,
+SUITES = {'DemoEligibilityTest':1, 'ReadinessDataTest':8, 'FeatureScopeTest':6, 'RecipeQueryTest':2, 'VoiceLocalesTest':3,
           'PriorityLocaleTest':4, 'ThemeUiTest':3, 'VoiceFallbackUiTest':2, 'AppLanguagesTest':3}
 
 def passed_suite(root):

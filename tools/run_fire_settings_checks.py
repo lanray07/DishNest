@@ -121,8 +121,13 @@ def probe():
         return values
 
     def matches(root, label):
-        return [n for n in root.iter('node') if n.get('package') == QA and
-                ' '.join(n.get('text', '').split()) == label]
+        nodes = [n for n in root.iter('node') if n.get('package') == QA]
+        visible = [n for n in nodes if ' '.join(n.get('text', '').split()) == label]
+        if visible:
+            return visible
+        # Compact navigation exposes toolbar actions through accessibility labels.
+        return [n for n in nodes if n.get('clickable') == 'true' and
+                ' '.join(n.get('content-desc', '').split()) == label]
 
     def tap(node):
         if node.get('package') != QA or node.get('enabled') != 'true':

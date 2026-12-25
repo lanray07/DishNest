@@ -2,6 +2,8 @@
 
 ## Implemented product scope
 
+Version 5 uses the same demo eligibility rules on Home, in Settings and at the database transaction. Demo loading requires an empty recipe book, pantry, shopping list, template list and meal schedule across all plans. A new host regression test covers each condition. The Fire pantry fixture checks both buttons with an empty recipe book and a nonempty pantry.
+
 The implemented app supports local recipe CRUD, photos, notes, favourites, collections and combined filtering; seven-day planning with four slots, servings, copying, swapping, templates and named plans; pantry-aware shopping consolidation and manual items; reviewed text/JSON-LD import; local English OCR; transactional JSON and photo-inclusive ZIP recovery; cooking steps, optional narration, compatible-provider speech commands and persisted timers.
 
 The December continuation adds system light/dark themes, all 19 priority locale variants, new-language ingredient headings and metric aliases, Unicode decimal normalization, Japanese/Korean/Chinese timer ordering, exact localized voice commands and quantity questions, speech-unavailable fallback without an unnecessary microphone prompt, and large-text cooking navigation that resets scrolling on a step change.

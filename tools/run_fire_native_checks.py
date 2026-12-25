@@ -63,7 +63,16 @@ def main():
     output.write_text(json.dumps(report, indent=2) + '\n', encoding='utf-8')
     try:
         for (path, package), expected in zip(apks, hashes):
-            adb('install', '-r', str(path), timeout=120)
+            # Avoid allocating a second APK on a low-storage tablet when the
+            # exact isolated binary is already installed. Always verify again below.
+            present = adb('shell', 'pm', 'list', 'packages', package).decode().splitlines()
+            current = None
+            if 'package:' + package in present:
+                location = adb('shell', 'pm', 'path', package).decode().strip()
+                if location.startswith('package:/data/app/') and '\n' not in location:
+                    current = hashlib.sha256(adb('exec-out', 'cat', location[8:], timeout=120)).hexdigest()
+            if current != expected:
+                adb('install', '-r', str(path), timeout=120)
             installed = adb('shell', 'pm', 'path', package).decode().strip()
             if not installed.startswith('package:') or '\n' in installed:
                 raise ValueError('Unexpected installed QA APK path')

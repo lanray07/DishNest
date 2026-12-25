@@ -1,5 +1,7 @@
 """Bind local settings checks to the current complete build; never accesses a device."""
 import argparse
+from datetime import datetime
+import math
 import json
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -15,6 +17,16 @@ CASES = {
     'LanguagePickerUiTest': {'frenchPickerUsesRealRadioControlsAndUpdatesTheSystemPreference', 'arabicPickerRendersLocalizedCopyAndCancellationDoesNotChangePreference', 'kitchenDeletionDisablesUsageCountsAndUpdatesItsToggle'},
 }
 
+def capture_from_suite(suite, modified):
+    # Gradle may reuse the complete host test task for an androidTest-only edit.
+    # Bind captures to the exact, provenance-verified test execution in that case too.
+    start = datetime.fromisoformat(suite.attrib['timestamp'].replace('Z', '+00:00'))
+    duration = float(suite.attrib['time'])
+    # FAT-family last-write timestamps may be rounded to two-second ticks.
+    return (start.tzinfo is not None and math.isfinite(duration) and duration > 0
+            and start.timestamp() - 2 < modified < start.timestamp() + duration + 2)
+
+
 def current():
     if not verify_build():
         raise ValueError('Current full build evidence required')
@@ -27,11 +39,11 @@ def current():
                 any(c.find(tag) is not None for c in cases for tag in ('failure', 'error', 'skipped'))):
             raise ValueError('Required settings cases did not all execute and pass: ' + suite)
         reports[file.relative_to(ROOT).as_posix()] = digest(file)
-    started = json.loads((ROOT / 'artifacts/build-start.json').read_text())['started']
+    picker = ET.parse(ROOT / 'app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LanguagePickerUiTest.xml').getroot()
     screenshots = {}
     for locale in ('fr', 'ar'):
         file = ROOT / f'artifacts/screens/host-language-picker-{locale}.png'
-        if file.stat().st_mtime < started or Image.open(file).size != (800, 1280):
+        if not capture_from_suite(picker, file.stat().st_mtime) or Image.open(file).size != (800, 1280):
             raise ValueError('Fresh host picker capture required')
         screenshots[file.relative_to(ROOT).as_posix()] = digest(file)
     return {'passed': True, 'coverage': 'Executed host Robolectric API 28/35 checks and real Compose controls; not physical-device QA',

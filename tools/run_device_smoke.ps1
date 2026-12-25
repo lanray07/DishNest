@@ -37,10 +37,24 @@ $model = (& $AdbPath -s $Serial shell getprop ro.product.model | Out-String).Tri
 $api = (& $AdbPath -s $Serial shell getprop ro.build.version.sdk | Out-String).Trim()
 $android = (& $AdbPath -s $Serial shell getprop ro.build.version.release | Out-String).Trim()
 $locale = (& $AdbPath -s $Serial shell settings get system system_locales | Out-String).Trim()
-& $AdbPath -s $Serial install -r $debugApk
-if ($LASTEXITCODE -ne 0) { throw 'Local debug APK installation failed.' }
-& $AdbPath -s $Serial install -r $testApk
-if ($LASTEXITCODE -ne 0) { throw 'Local test APK installation failed.' }
+function Test-DishNestQaBinary([string]$Package, [string]$Expected) {
+    $location = (& $AdbPath -s $Serial shell pm path $Package | Out-String).Trim()
+    if ($LASTEXITCODE -ne 0 -or $location -notmatch '^package:(/data/app/[A-Za-z0-9._~+=/-]+/base\.apk)$') { return $false }
+    $remote = (& $AdbPath -s $Serial shell sha256sum $Matches[1] | Out-String).Trim()
+    return $LASTEXITCODE -eq 0 -and ($remote -split '\s+')[0] -eq $Expected
+}
+foreach ($entry in @(
+    @{ Package='com.dishnest.app.qa'; File=$debugApk },
+    @{ Package='com.dishnest.app.qa.test'; File=$testApk }
+)) {
+    $identity = & $aapt dump badging $entry.File
+    if ($LASTEXITCODE -ne 0 -or !$identity[0].StartsWith("package: name='$($entry.Package)'")) { throw 'Unexpected QA package.' }
+    $expected = (Get-FileHash -LiteralPath $entry.File -Algorithm SHA256).Hash
+    if (!(Test-DishNestQaBinary $entry.Package $expected)) {
+        & $AdbPath -s $Serial install -r $entry.File
+        if ($LASTEXITCODE -ne 0 -or !(Test-DishNestQaBinary $entry.Package $expected)) { throw 'QA installation or readback failed.' }
+    }
+}
 & $AdbPath -s $Serial shell pm revoke com.dishnest.app.qa android.permission.RECORD_AUDIO
 $output = & $AdbPath -s $Serial shell am instrument -w -r -e notClass com.dishnest.app.FireBackgroundAlarmTest com.dishnest.app.qa.test/androidx.test.runner.AndroidJUnitRunner 2>&1 | Out-String
 $commandExit = $LASTEXITCODE
