@@ -1,6 +1,6 @@
 # DishNest submission-readiness report
 
-Status: **DEVELOPMENT PREVIEW — NOT READY TO SUBMIT**. Evidence refreshed: 24 December 2026. **App deployment is not authorized. Store submission is conditionally authorized only after every required readiness gate passes; the current build must not be submitted.** Source commits and GitHub pushes are authorized. The approved receipt verifier alone was deployed on Workers Free. No public app release or website deployment was performed; private LAT testing was explicitly authorized.
+Status: **DEVELOPMENT PREVIEW — NOT READY TO SUBMIT**. Evidence refreshed: 25 December 2026. **App deployment is not authorized. Store submission is conditionally authorized only after every required readiness gate passes; the current build must not be submitted.** Source commits and GitHub pushes are authorized. The approved receipt verifier alone was deployed on Workers Free. No public app release or website deployment was performed; private LAT testing was explicitly authorized.
 
 The remaining release categories, their local work and the evidence needed to close them are tracked in [PENDING_RELEASE_GATES.md](PENDING_RELEASE_GATES.md).
 
@@ -49,8 +49,8 @@ Amazon support received the redacted Test 3 launch and restore log on 12 Novembe
 
 | Check | Result | Evidence |
 | --- | --- | --- |
-| Android host tests | 123 tests; 0 failures/errors | `app/build/test-results/testDebugUnitTest/` |
-| Android lint | 0 errors; 46 warnings | `app/build/reports/lint-results-debug.html` |
+| Android host tests | 124 tests; 0 failures/errors | `app/build/test-results/testDebugUnitTest/` |
+| Android lint | 0 errors; 42 warnings | `app/build/reports/lint-results-debug.html` |
 | Original translation errors | 0 remain | Same lint report; no suppression/baseline |
 | Current build provenance | PASS: current input/output hashes verified | `artifacts/build-provenance.json` |
 | Core product implementation | PASS: implemented scope has current host/resource and isolated Fire evidence; release approvals remain separate | `artifacts/core-product-qa.json`, `PRODUCT_ACCEPTANCE.md` |
@@ -94,7 +94,7 @@ Android lint warnings remain visible. Dependency-update warnings are not a compa
 | Billing | SDK integration, TEST Approved catalog, lifetime-first UI, Free-plan verifiers, real App Tester lifetime checks, and actual Amazon-delivered monthly LAT grant/restart/restore and autorenew-off observations | Full renewal/expiry/annual/lifetime/refund/fulfilment LAT matrix, final market/terms review, load/quota recovery and final commercial/terms approval |
 | Localisation | 380 strings and plurals in 19 app locales; technical checks pass; 19 local listing drafts; 152 localized tablet screenshot compositions and 19 promotional images with translated sample data and captions | Native-speaker review, remaining inline interpolations, expanded voice/unit vocabulary and runtime-copy review, remaining website languages, final listing approval and hardware RTL checks; Amazon artwork slots cover fewer locales than descriptions; see marketing/amazon-artwork-uploads.json |
 | Licensing/privacy | Original notices bundled; all resolved POM licences inventoried; backup exclusions and billing disclosures | Publisher O. Bankole confirmed; legal/licence/privacy approval, production service-operation and retention details and final dependency review |
-| Marketing/site | Original artwork, host renders, Fire QA captures and 19 homepage drafts with English/French supporting pages; 12 offered Amazon descriptions and 8 saved artwork sets verified; production v4 uploaded as Not Submitted and downloaded back byte-for-byte on 4 December | Legal/market and native approval, remaining website translations, final store URL, approved hardware screenshots, testing-instruction persistence, device selection/API-36 exclusions and final listing approval; no website deployment or public submission |
+| Marketing/site | Original artwork, host renders, Fire QA captures and 19 homepage drafts with English/French supporting pages; 12 offered Amazon descriptions and 8 saved artwork sets verified; production v4 uploaded as Not Submitted and downloaded back byte-for-byte on 4 December | Upload and read back version 5, legal/market and native approval, remaining website translations, final store URL, approved hardware screenshots, testing-instruction persistence, device selection/API-36 exclusions and final listing approval; no website deployment or public submission |
 | Release | Permanent publisher key created with approval; verified publisher-signed APK, input/output hashes and binary validation | Secure portable signing-key backup and broader release hardware matrix. Amazon-delivered version 2 launch/smoke/monthly purchases were exercised through an explicitly authorized temporary original-app backup/restore session; see `fire-amazon-lat-qa.json` for rollback completion. |
 | Metrics | Opt-in device-only counters, idempotent consent, erased opt-out history, bounded serialized writes, retention events and verified production purchase conversion wiring | No revenue dashboard, trial implementation or remote analytics; actual production purchase validation remains pending. No analytics provider is required for local counts. |
 

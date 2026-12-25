@@ -23,17 +23,17 @@
     ]
   },
   "testReportsSha256": {
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "b4be663b726e0a5174c2f2cfd7874f9d0779a4aae8b27736cf68e2b284597cc2",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesSystemTest.xml": "9c813c4855bc767c11fe17b7aa83e7009d9f4a076e672a77bc51e78769c83023",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LocalMetricsTest.xml": "11800cccc9fcec0b63fb47d4b4bd06656046d78bbf54363531f8f4b8b2e5651b",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LanguagePickerUiTest.xml": "b63277cba88a5dc13d25ab0808c5d996e87c3936255bfb79cb835fcd78ca12f9"
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "131644eb67e7b17e81e27297656bf3373338be0b059e43d5fc904c01cfe78807",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesSystemTest.xml": "660653087ee4de6b27b17dfe183a6eb16da28c955665ee45b3d8aae8279c88cb",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LocalMetricsTest.xml": "a682a81256e17c9d1b1a33aa3929e0e99feff4331edcf4466df0b70eb441a5e6",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.LanguagePickerUiTest.xml": "7eb7475f618015ded7ce5d5140650325f45a81e215dbf83bb1323d504812681a"
   },
   "screenshotsSha256": {
     "artifacts/screens/host-language-picker-fr.png": "bf8d3cff4516ee50957cfa7ddd94699d1d8071686545cd554f11268bc787c941",
     "artifacts/screens/host-language-picker-ar.png": "f90ac89a0954d73492a0652a63b15c668eb48d37b2e5827857f1be6be07740c6"
   },
-  "buildProvenanceSha256": "7971ab2f80317d33ee35bccc28ad592291825f4d73b48e2b2e9afede2219cf64",
-  "controllerSha256": "7c508b3fc902e818670705bf0661d651a7099114e68e253427ca4184671035e2",
+  "buildProvenanceSha256": "f69e88db48fae43121b09024afdefba7972fd6eaa5bc67420bf674a20caab109",
+  "controllerSha256": "ffc540a9d74f233a6d1e7ebb9eb0bff6690d6d9cf3a91432e4b2b5b714894f5d",
   "physicalDeviceVerified": false,
   "nativeLanguageApproved": false,
   "productionPurchaseConversionTested": false,

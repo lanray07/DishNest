@@ -1,0 +1,36 @@
+{
+  "startedAt": "2026-12-25T01:14:24.433559+00:00",
+  "versionCode": 5,
+  "apkSha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
+  "ordinaryFilesCompared": 5,
+  "individualPrivateHashesStored": false,
+  "ordinaryAppUninstalled": false,
+  "paidServiceEnabled": false,
+  "publicSubmission": false,
+  "steps": [
+    {
+      "check": "documents",
+      "exitCode": 0,
+      "elapsedSeconds": 415.3
+    },
+    {
+      "check": "normal_timer",
+      "exitCode": 0,
+      "elapsedSeconds": 46.7
+    },
+    {
+      "check": "blocked_notifications",
+      "exitCode": 0,
+      "elapsedSeconds": 65.2
+    },
+    {
+      "check": "forced_idle",
+      "exitCode": 0,
+      "elapsedSeconds": 528.7
+    }
+  ],
+  "keepAwakeRestored": true,
+  "ordinaryApkAndPersistentFilesUnchanged": true,
+  "finishedAt": "2026-12-25T01:32:02.403349+00:00",
+  "passed": true
+}

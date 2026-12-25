@@ -127,7 +127,11 @@ Owner-profile recovery on 3 December: read-only checks found the original APK re
 
 To rebuild the localized marketing drafts after the full host capture suite, run `python tools/author_priority_visual_copy.py`, `python tools/prepare_visual_copy.py`, `python tools/prepare_visual_renderer.py`, then `node tools/export_localized_artwork.cjs`. The exporter uses the existing Playwright runtime and a loopback-only server; set `DISHNEST_NODE_MODULES` and `DISHNEST_BROWSER_EXECUTABLE` if needed. `python tools/validate_assets.py` verifies exact source/copy/export hashes and text limits. Historical Amazon upload receipts are retained separately; generating local drafts does not upload or approve them.
 
-### Current version 4 verification — 3 December 2026
+### Version 5 candidate — 25 December 2026
+
+Version 5 protects existing kitchen data by disabling demo loading when the kitchen contains user records. The [signed production build](docs/PRODUCTION_BILLING_APK.md) passed local verification. The public Amazon draft still holds version 4. See the [remaining checks](docs/PENDING_RELEASE_GATES.md) before changing the draft or installing the production package on a Fire.
+
+### Historical version 4 verification — 3 December 2026
 
 Version 4 corrects trial-period translations in both subscription disclosures across all 19 locale variants, with authored-source and runtime regressions. The complete host build passes 123 tests and debug/QA lint. The separately signed production billing APK passes its binary/signature checks, 13 compiled lifecycle fixtures and live signed-denial/account-binding checks, with zero release-lint errors and 64 warnings. It is a candidate, not an approved release.
 

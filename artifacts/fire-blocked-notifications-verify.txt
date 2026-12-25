@@ -15,7 +15,7 @@ INSTRUMENTATION_STATUS: test=backgroundAlarmProbe
 INSTRUMENTATION_STATUS_CODE: 0
 INSTRUMENTATION_RESULT: stream=
 
-Time: 0.45
+Time: 0.496
 
 OK (1 test)
 

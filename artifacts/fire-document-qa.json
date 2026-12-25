@@ -1,5 +1,5 @@
 {
-  "testedAt": "2026-12-04T06:40:20.015418+00:00",
+  "testedAt": "2026-12-25T01:14:25.133776+00:00",
   "packageId": "com.dishnest.app.qa",
   "passed": true,
   "controllerSha256": "65f8a3f8b16acfbfe8366f370f93baea2157224bca154f091f7efa7833fb8353",
@@ -20,10 +20,10 @@
     "jsonProviderRoundTrip": true,
     "zipProviderRoundTrip": true
   },
-  "nullRootRetries": 93,
+  "nullRootRetries": 46,
   "refusalFramesSha256": {
-    "artifacts/screens/fire-document-nonempty-json-refusal.png": "4b4f434e530a0ec9038bebc8117474780c37938de26ed28421490834de4daf1d",
-    "artifacts/screens/fire-document-nonempty-zip-refusal.png": "4b4f434e530a0ec9038bebc8117474780c37938de26ed28421490834de4daf1d"
+    "artifacts/screens/fire-document-nonempty-json-refusal.png": "20cb549874cca4959095af812a8bb10cb6eac8fc4407ed646c520f3043bee30f",
+    "artifacts/screens/fire-document-nonempty-zip-refusal.png": "39868cdc3804516859d130fa788735d76b9f84814562b59fbe889a8da4ab73c1"
   },
   "roundTripVerification": "All exported SQLite tables and fields, insertion-order independent",
   "roundTripTables": [
@@ -37,10 +37,10 @@
   "backupStateHelperSha256": "68866f22d9b90b30a10ecdeec3546c9d24995fd80e7dc37c55f4436a80573802",
   "ocrHelperSha256": "111643dcbdeff434402466280f740dc8c7ffedac599d5d029f1de29efd4c4eb6",
   "model": "KFTRWI",
-  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
-  "instrumentationApkSha256": "a262d1a1bfabb71a3e0c4f01ffc0e7e319d6086f8ac521f2912a59efec280d17",
+  "apkSha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
+  "instrumentationApkSha256": "3ffd5fb6b0a6bdb1fab5f12e9b1162ee6c30985957bf45955ff99c09c21ea48b",
   "installedApksVerified": true,
-  "seedTraceSha256": "db05e69f405c50362ad6a8e12a4b6361e76f68452d5f1b151dce2ef29c568d49",
+  "seedTraceSha256": "9e544f23347c078359b80a13983e77519ad55f1defc79e83fbfeaf7dbdadaf0a",
   "qaColdRestartsBeforeDeletion": 2,
   "backupCoverage": {
     "recipes": 4,

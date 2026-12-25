@@ -26,7 +26,9 @@ class DocumentEvidenceTest(unittest.TestCase):
             changed['checks'][key] = False
             self.assertFalse(verify(changed))
         changed = copy.deepcopy(self.report)
-        changed['backupCoverage']['timersAndPreferencesExcluded'] = False
+        # An interrupted picker run has no completed coverage block. Reject
+        # incomplete coverage too, without hiding the separate observed-run failure.
+        changed.setdefault('backupCoverage', {})['timersAndPreferencesExcluded'] = False
         self.assertFalse(verify(changed))
         self.assertFalse(verify(None))
 

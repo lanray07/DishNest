@@ -1,5 +1,14 @@
 # Device QA record
 
+## Version 5 on KFTRWI, 24–25 December 2026
+
+The ordinary app was neither removed nor replaced. The isolated QA installation ran short of space. Only the QA package was removed with data retention and reinstalled, and its two registrations were checked. The original owner APK and five files matched at that point. The initial portrait test and its retry looked for wide-only Settings text. The corrected runner uses the localized toolbar description and passed both orientations at 200% text size. See [the rerun](../artifacts/fire-v5-batch-20261225.json).
+
+The document probe passed eight checks, including JSON rejection for a nonempty kitchen. The system picker did not return to QA for ZIP selection. The probe removed its exports and reported matching ordinary files at cleanup. The outer comparison subsequently returned false and USB disconnected. The cause is unknown. Do not infer either data loss or successful preservation. The keep-awake setting was restored.
+
+After USB reconnection the installed APK matched the recorded original, and all five owner files matched the encrypted backup using device-side SHA-256. The [resumed run](../artifacts/fire-v5-resume-20261225.json) passed all 11 document checks, including JSON and ZIP round trips, and all three timer checks. The [final comparison](../artifacts/fire-v5-recovery-20261225.json) again matched the same APK and all five files. Keep-awake and notification settings were restored. The earlier discrepancy remains unexplained. Neither original installation was removed. Profile 10 recovery is unverified and the production APK remains untested on hardware.
+
+
 ## Follow-up QA build on 24 December
 
 The [isolated build](../artifacts/fire-demo-fix-20261224.json) passed all 15 Fire cases, including disabled demo controls on Home and Settings with a pantry item and no recipes. Empty-kitchen demo setup still passed. An Android keep-data replacement and re-registration of the disposable QA package on its two existing profiles resolved a low-storage installation error. The ordinary APK and five owner files were unchanged and matched the recovery baseline. No ordinary installation was removed.

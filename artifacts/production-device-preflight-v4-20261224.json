@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-24T16:07:59.582852+00:00",
+  "controllerSha256": "9278e8f17ed2b7aa447a225a3500a952623e6076536a903d4cac605a3aff1964",
+  "candidateApkSha256": "5fa77a4d51e8a5b99c5f8b152ca8e90c2197169e6e270b84c3edeae9a78689d2",
+  "candidateVersionCode": 4,
+  "installedApkSha256": "17e8c39df050a4be7594d2e0e384b3dfcadabcfa5fea1a877052b0091275145b",
+  "installedCertificateSha256": "244bac5b8be909f92d6254219f1cb4c0a9ddc79151f313f784e6e3712063de5e",
+  "candidateCertificateSha256": "c2c7dcb307420a1605c48a06a50d0893af1f606c2db45a95669735f2834e1012",
+  "signingCertificatesMatch": false,
+  "installedProfiles": [
+    {
+      "profileId": 0,
+      "privateStorageReadable": true,
+      "backupVerifiedThisSession": false
+    },
+    {
+      "profileId": 10,
+      "privateStorageReadable": false,
+      "backupVerifiedThisSession": false
+    }
+  ],
+  "safeInPlaceUpdate": false,
+  "replacementAuthorized": false,
+  "deviceModified": false,
+  "ordinaryDataModified": false,
+  "serialIdentifierStored": false,
+  "productionInstalled": false,
+  "productionHardwarePassed": false,
+  "publicSubmissionPerformed": false,
+  "remaining": "Different signing identity requires removal from every installed profile. No verified recovery path for all affected profiles; keep ordinary installations intact."
+}

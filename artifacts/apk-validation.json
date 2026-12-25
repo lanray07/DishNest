@@ -1,14 +1,14 @@
 ﻿{
-    "verifiedAt":  "2026-12-03T21:15:52.5091673Z",
+    "verifiedAt":  "2026-12-25T00:25:42.7487079Z",
     "debug":  {
-                  "sha256":  "6a3e8b53d612d0c48f202dc62e10c1042b832323d68f60c1a389b20c9f5b914c",
+                  "sha256":  "023e95d6f6cb4cf5ac00af2cb25744da86f82d3171fb0ca96302d54315eb0585",
                   "zipAlignment16k":  true,
                   "signatureVerified":  true
               },
     "qa":  {
                "isolatedPackageVerified":  true,
                "billingDisabled":  true,
-               "sha256":  "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+               "sha256":  "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
                "zipAlignment16k":  true,
                "signatureVerified":  true
            },
@@ -16,7 +16,7 @@
                     "zipAlignment16k":  true,
                     "metadataReadable":  true,
                     "signed":  false,
-                    "sha256":  "d1e1e18d33c4dfdf8568e97322161c3aa82d71f44a4b236b7844f22aee7c7b26",
+                    "sha256":  "c0de186bcb6139a597b7774ccda298172c3de3f09973dd7ec66c42ca071a1f52",
                     "qaFixtureAbsent":  true,
                     "billingDisabled":  true,
                     "productionReady":  false

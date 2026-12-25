@@ -1,6 +1,9 @@
 {
   "coreImplementationVerified": true,
   "executedHostCases": {
+    "DemoEligibilityTest": [
+      "onlyEmptyKitchensCanLoadDemo"
+    ],
     "ReadinessDataTest": [
       "abandonedDraftCleanupPreservesRecentAndReferencedPhotosAndOutsideFiles",
       "maliciousAndIncompleteArchivesCannotWriteOutsidePhotosOrCommit",
@@ -51,22 +54,23 @@
   },
   "appLocaleVariants": 19,
   "sourceSha256": {
-    "artifacts/build-provenance.json": "7971ab2f80317d33ee35bccc28ad592291825f4d73b48e2b2e9afede2219cf64",
-    "docs/PRODUCT_ACCEPTANCE.md": "8f33bd0c38fef1a17897313c5df910e91a094d9ca5bc4660519f1813be87f8e0",
-    "tools/product_scope_evidence.py": "3a16dab03ea6323ad0f9b6e8be23669635f92ce7fd4b89ce616eb677a245ed6a",
+    "artifacts/build-provenance.json": "f69e88db48fae43121b09024afdefba7972fd6eaa5bc67420bf674a20caab109",
+    "docs/PRODUCT_ACCEPTANCE.md": "76c184fa6e4ca91038aa73d5e6e1f6e70b324a05a10af34e29aeb62117430970",
+    "tools/product_scope_evidence.py": "3cc991f006d371fd6710496f3d7e13be171cfa270068e0ffc20f09da65284bee",
     "tools/fire_data_guard.py": "f3ca8ffcc90304f4423ff49e6c6159aad7d482e8c76f64c496e1196a97641ba9",
-    "tools/run_fire_native_checks.py": "ebb4d3f51fa6e181bbdb2d437d0e0d53db835c59cb716b81acf4a77c02f90cc2",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.ReadinessDataTest.xml": "65c0c0a91e9bfac938b049ec2a23b735859223aa34f9b0a47b0a6a0700c695e8",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.FeatureScopeTest.xml": "46c947a34c4a3cb2e9c3eb1cf2b5472fd1ab071f64d98e9b298aa804e451bf39",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.RecipeQueryTest.xml": "41b88b76128687030efd8d4b52e0c0a0053a95ffcca2c3888116edb1f972e2e4",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.VoiceLocalesTest.xml": "fd44deb26c33ae9d056efc48a31e2011ee678c6d72797c0d17140f84125bfed9",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.PriorityLocaleTest.xml": "70c394d7e98c07437ca172b76727949c4eb3f2edc955abf08865e86adeafe9f9",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.ThemeUiTest.xml": "f94802167428814b9096905f8125ba5d695187e7594b3f4f2578340342203aec",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.VoiceFallbackUiTest.xml": "2aebadf48467d814a5ec0d494674c31a21e85651f04df8fc6cabb61befd7f023",
-    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "b4be663b726e0a5174c2f2cfd7874f9d0779a4aae8b27736cf68e2b284597cc2",
+    "tools/run_fire_native_checks.py": "3203f65daac09b1ae278bfc0d2b658330410cf368d6b2fc92ef6a185be03874c",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.DemoEligibilityTest.xml": "bdd1088d9853b9298213a868f855fafd3b828f2744e4971baeee2990311f93df",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.ReadinessDataTest.xml": "86dea753d58780a69ae3347048cbd11955cff8bdf138adece03e3a1cc2ffc6a9",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.FeatureScopeTest.xml": "2f50d7be71199d5adb928af82430bfb60a3ec94832f95294cca6a04c8c180431",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.RecipeQueryTest.xml": "86d9aa5fec2bb5eb7cf6f47514f23afe437b79af746355c76c44828d8f4d60ea",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.VoiceLocalesTest.xml": "df22b6bc51ff84a90ec94a174dd5c6d81e2ccdd4facf7346b85da9412ee3c2d9",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.PriorityLocaleTest.xml": "f41f71ff2fa8966c42d34167e0d512fdcfbc3ea44bb8f4a0ff11661d13476ea4",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.ThemeUiTest.xml": "ffe37cb96443407678691684f8a278fbae49fcc82dd001ba047f5295bb87791c",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.VoiceFallbackUiTest.xml": "a745e375f05d5b0847435d8a3ee478c973693061d5a974fa5ae347bfd1c09d5b",
+    "app/build/test-results/testDebugUnitTest/TEST-com.dishnest.app.AppLanguagesTest.xml": "131644eb67e7b17e81e27297656bf3373338be0b059e43d5fc904c01cfe78807",
     "localisation/validation.json": "1cca13c81413bd678ad89da5bc5ecc0e6d48bb81518e32556a342817f7c24b60",
-    "artifacts/fire-native-qa.json": "4a8932fb017e594f58e866925588d7f640ad3e09c77a5042d2802a02ae594b16",
-    "artifacts/fire-device-qa.json": "655309c97e6b8a82fc5beaca258629a6c23f5d5fd30488a04e63736af0816845"
+    "artifacts/fire-native-qa.json": "35ee8e805baa37732173d21816af4b3495b07cecd252813b36444d7bca8bf685",
+    "artifacts/fire-device-qa.json": "15ec728f8e2a37a11a75c1a14e1f042aa4cd0b00313df2fd6b8325b929f09b91"
   },
   "evidenceScope": "Core implementation and isolated Fire flows; not complete hardware, native-language or commercial acceptance",
   "releaseApproved": false,

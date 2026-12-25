@@ -1,6 +1,6 @@
 {
   "apk": "app/build/outputs/apk/release/app-release-unsigned.apk",
-  "apk_sha256": "d1e1e18d33c4dfdf8568e97322161c3aa82d71f44a4b236b7844f22aee7c7b26",
+  "apk_sha256": "c0de186bcb6139a597b7774ccda298172c3de3f09973dd7ec66c42ca071a1f52",
   "libraries": [
     {
       "path": "lib/arm64-v8a/libandroidx.graphics.path.so",

@@ -2,7 +2,7 @@
   {
     "file": "DishNest-0.1.0-debug.apk",
     "bytes": 58215844,
-    "sha256": "6a3e8b53d612d0c48f202dc62e10c1042b832323d68f60c1a389b20c9f5b914c",
+    "sha256": "023e95d6f6cb4cf5ac00af2cb25744da86f82d3171fb0ca96302d54315eb0585",
     "signed": true,
     "billing_enabled": false,
     "kind": "Billing-disabled development/QA build",
@@ -10,8 +10,8 @@
   },
   {
     "file": "DishNest-0.1.0-release-unsigned.apk",
-    "bytes": 50547179,
-    "sha256": "d1e1e18d33c4dfdf8568e97322161c3aa82d71f44a4b236b7844f22aee7c7b26",
+    "bytes": 50563559,
+    "sha256": "c0de186bcb6139a597b7774ccda298172c3de3f09973dd7ec66c42ca071a1f52",
     "signed": false,
     "billing_enabled": false,
     "kind": "Billing-disabled development/QA build",
@@ -20,7 +20,7 @@
   {
     "file": "DishNest-0.1.0-qa.apk",
     "bytes": 57377721,
-    "sha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb",
+    "sha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
     "signed": true,
     "billing_enabled": false,
     "kind": "Billing-disabled development/QA build",
@@ -28,8 +28,8 @@
   },
   {
     "file": "DishNest-0.1.0-release-publisher.apk",
-    "bytes": 50595186,
-    "sha256": "f2a5e6412f5dea5f67dfb507561ad4c655a917ead45998511748cf165c90b346",
+    "bytes": 50611570,
+    "sha256": "b5f0081ebca7856c0ac4a46bf8415c9cc013bb05d108f4e5c0d3d5044ad3d001",
     "signed": true,
     "certificateSha256": "c2c7dcb307420a1605c48a06a50d0893af1f606c2db45a95669735f2834e1012",
     "billing_enabled": false,
@@ -38,8 +38,8 @@
   },
   {
     "file": "DishNest-0.1.0-production.apk",
-    "bytes": 50595186,
-    "sha256": "5fa77a4d51e8a5b99c5f8b152ca8e90c2197169e6e270b84c3edeae9a78689d2",
+    "bytes": 50611570,
+    "sha256": "46a819caeadb7a84a91d7147ee4daa80dcc181844be85868209da6f0843899d5",
     "signed": true,
     "environment": "production",
     "billing_enabled": true,
@@ -49,8 +49,8 @@
   },
   {
     "file": "DishNest-source.zip",
-    "bytes": 138371617,
-    "sha256": "11e5466afb931be4ce8e70b2d470c5b51f018c839e7be3c546c4be88b98b44e7",
+    "bytes": 138362613,
+    "sha256": "30143e04f2f9f55cb9c73ad9d77dd5633ed82ee7b9c339dee95aac5219f60d73",
     "kind": "source archive with verification evidence",
     "production_ready": false
   }

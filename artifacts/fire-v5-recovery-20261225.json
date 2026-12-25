@@ -1,0 +1,13 @@
+{
+  "checkedAfterResume": "2026-12-25T01:32:02.403349+00:00",
+  "ordinaryApkMatchesRecordedOriginal": true,
+  "ownerFilesMatchedEncryptedBackupBeforeAndAfter": 5,
+  "method": "Device-side SHA-256 compared to protected owner backup contents. No private files or hashes retained here.",
+  "initialOuterComparisonPassed": false,
+  "initialMismatchCause": "Unknown. USB disconnected during final checks. The document probe itself reported unchanged files.",
+  "secondaryProfileRecoveryVerified": false,
+  "ordinaryAppRemoved": false,
+  "productionInstalled": false,
+  "publicSubmission": false,
+  "paidServiceEnabled": false
+}

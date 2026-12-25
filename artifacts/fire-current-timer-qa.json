@@ -1,30 +1,30 @@
 {
-  "testedAt": "2026-12-04T07:00:59.527146+00:00",
-  "versionCode": 4,
+  "testedAt": "2026-12-25T01:32:02.403349+00:00",
+  "versionCode": 5,
   "passed": true,
   "stages": [
     {
       "name": "alarm",
       "passed": true,
       "report": "artifacts/fire-background-alarm.json",
-      "reportSha256": "5aded916538cb0a06baf98e1ab7bff83622c4d769a006f448788d024158e3620"
+      "reportSha256": "7eb8ebfb638aa5fcf64ec35d4b7bb4c2c76115b8af077935afb87c0424d6236e"
     },
     {
       "name": "blocked-notifications",
       "passed": true,
       "report": "artifacts/fire-blocked-notifications.json",
-      "reportSha256": "1395574014d3baca925513d86b62846ba97a17c63fbe1321d78b63436581ce41"
+      "reportSha256": "fc9883d491954f6a7f3709e28e3e776858a0a3906fb070a4b4df644ee0a9dd03"
     },
     {
       "name": "forced-idle",
       "passed": true,
       "report": "artifacts/fire-doze-qa.json",
-      "reportSha256": "7512ea15dc7e087ebdc7d942d21a00e71504a6aecff5a816f1799be5e70f4376"
+      "reportSha256": "f0dd44796c0a22f8603b8292e07ed36e1483fa7d38020ed5203066a70f419b1b"
     }
   ],
   "paidServicesEnabled": false,
   "publicSubmissionPerformed": false,
   "keepAwakeRestored": true,
   "ordinaryApkAndPersistentFilesUnchanged": true,
-  "apkSha256": "f266a11cbcd964e99fcd6142d0422b682fb2d89208e05b302ddc2dbdc1f600cb"
+  "apkSha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1"
 }

@@ -1,4 +1,5 @@
 from pathlib import Path
+import os
 import hashlib,json,shutil,zipfile,xml.etree.ElementTree as ET
 from build_evidence import verify as verify_build, build_log_text
 from website_evidence import verify as verify_website
@@ -80,6 +81,20 @@ else:
         history=OUT/'history'/hashlib.sha256(previous.read_bytes()).hexdigest()
         history.mkdir(parents=True,exist_ok=True)
         shutil.move(str(previous),str(history/previous.name))
+def source_files():
+    excluded = {'.git','.gradle','.kotlin','.idea','build','__pycache__','.local-billing','.local-signing','draft-cache','node_modules','.wrangler'}
+    for parent, directories, filenames in os.walk(ROOT, onerror=raise_walk_error):
+        directories[:] = sorted(d for d in directories if d not in excluded and not (Path(parent) / d).is_symlink())
+        for name in sorted(filenames):
+            path = Path(parent) / name
+            if name not in excluded and not path.is_symlink() and path.is_file():
+                yield path
+
+
+def raise_walk_error(error):
+    raise error
+
+
 def archive_source():
     evidence={'build-provenance.json','signing-configuration-guard.json','signing-configuration-guard.log','fire-device-qa.json','device-instrumentation.txt','fire-background-alarm.json','fire-background-seed.txt','fire-background-verify.txt','qa-summary.json','submission-readiness.json','delivery-verification.log','billing-server-tests.xml','billing-server-tests.txt','billing-contract.json','billing-configuration-guard.json','billing-configuration-guard.log','device-evidence.json','device-inventory.txt','runtime-components.json','native-alignment.json','apk-validation.json','apk-signature.txt','apk-alignment.txt','apk-metadata.txt','asset-validation.json','website-verification.json'}
     evidence.update({'visual-localization.json','fire-blocked-notifications.json','fire-blocked-notifications-seed.txt','fire-blocked-notifications-verify.txt','fire-notification-appops-failure.txt','fire-notification-appops-diagnostic.json','fire-notification-helper-tests.json','fire-notification-helper-tests.txt'})
@@ -101,7 +116,10 @@ def archive_source():
     evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
-    evidence.add('fire-supplement-20261224.json')
+    evidence.update({'fire-supplement-20261224.json', 'fire-demo-fix-20261224.json', 'amazon-case-check-20261224.json', 'fire-v5-batch-20261225.json',
+                     'fire-v5-ui-20261224.json', 'fire-v5-retry-20261224.json',
+                     'fire-v5-resume-20261225.json', 'fire-v5-recovery-20261225.json',
+                     'production-device-preflight-v4-20261224.json'})
     evidence.add('local-settings-qa.json')
     evidence.add('fire-readiness-20261030.json')
     evidence.update({'amazon-artwork-sync-20261030.json', 'fire-settings-qa.json',
@@ -119,10 +137,8 @@ def archive_source():
     evidence.update({'fire-document-qa.json','fire-document-seed.txt'})
     evidence.update({'amazon-support-guidance-review.json','amazon-support-guidance-tests.xml','amazon-clean-region-lat-console.json'})
     with zipfile.ZipFile(source_zip,'w',zipfile.ZIP_DEFLATED) as archive:
-        for file in ROOT.rglob('*'):
-            if not file.is_file():continue
+        for file in source_files():
             relative=file.relative_to(ROOT)
-            if any(part in {'.git','.gradle','.kotlin','.idea','build','__pycache__','.local-billing','.local-signing','draft-cache','node_modules','.wrangler'} for part in relative.parts):continue
             if relative.name == '.dev.vars' or relative.name.startswith('.dev.vars.'):continue
             if relative.parts[:2]==('localisation','cache'):continue
             if relative.name in {'local.properties','.env'} or relative.name.startswith('.env.') and relative.name != '.env.example':continue
