@@ -9,6 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 def inputs(root=ROOT):
     files = [p for p in (root / 'website').rglob('*') if p.is_file()]
     files += list((root / "marketing").glob("listing-*.json"))
+    help_source = root / 'localisation/website-help.json'
+    files.append(help_source)
+    for copy in json.loads(help_source.read_text(encoding='utf-8')).values():
+        files.append(root / 'app/src/main/res' / ('values-' + copy['qualifier']) / 'strings.xml')
     files += [root / name for name in ('PRIVACY.txt', 'localisation/website-fr.json', 'tools/build_website.py', 'tools/verify_website.cjs', 'tools/website_evidence.py')]
     return {p.relative_to(root).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(files)}
 

@@ -1,0 +1,155 @@
+{
+  "en-US": {
+    "qualifier": "en-rUS",
+    "title": "Help and support",
+    "backup": "Recipe backups",
+    "voice": "Cooking by voice",
+    "restore": "Sign in with the Amazon account you used to buy Premium, then choose the restore option.",
+    "warning": "GitHub issues are public. Never post personal data, receipts or backups.",
+    "backupBody": "JSON saves recipes without photos. ZIP includes photos up to a total of 64 MB. Restore into an empty kitchen. Timers and purchases are excluded."
+  },
+  "es-ES": {
+    "qualifier": "es",
+    "title": "Ayuda y asistencia",
+    "backup": "Copias de seguridad de recetas",
+    "voice": "Cocina por voz",
+    "restore": "Inicia sesión con la cuenta de Amazon que usaste para comprar Premium y elige la opción de restaurar compras.",
+    "warning": "Los informes de GitHub son públicos. No compartas datos personales, recibos ni copias de seguridad.",
+    "backupBody": "JSON guarda las recetas sin fotos. ZIP incluye las fotos, con un límite total de 64 MB. Restaura en una cocina vacía. No se incluyen temporizadores ni compras."
+  },
+  "de-DE": {
+    "qualifier": "de",
+    "title": "Hilfe und Support",
+    "backup": "Rezepte sichern",
+    "voice": "Kochen mit Sprachsteuerung",
+    "restore": "Melde dich mit dem Amazon-Konto an, mit dem du Premium gekauft hast. Wähle dann die Option zum Wiederherstellen der Käufe.",
+    "warning": "Beiträge auf GitHub sind öffentlich. Poste dort keine persönlichen Daten, Belege oder Sicherungskopien.",
+    "backupBody": "JSON speichert Rezepte ohne Fotos. ZIP enthält auch Fotos und ist auf insgesamt 64 MB begrenzt. Stelle die Daten in einer leeren Küche wieder her. Timer und Käufe sind ausgeschlossen."
+  },
+  "it-IT": {
+    "qualifier": "it",
+    "title": "Guida e assistenza",
+    "backup": "Backup delle ricette",
+    "voice": "Cucinare con i comandi vocali",
+    "restore": "Accedi con l’account Amazon usato per acquistare Premium e scegli l’opzione per ripristinare gli acquisti.",
+    "warning": "Le segnalazioni su GitHub sono pubbliche. Non pubblicare dati personali, ricevute o backup.",
+    "backupBody": "Il formato JSON salva le ricette senza foto. Il file ZIP include le foto, con un limite complessivo di 64 MB. Ripristina in una cucina vuota. Timer e acquisti sono esclusi."
+  },
+  "pt-BR": {
+    "qualifier": "pt-rBR",
+    "title": "Ajuda e suporte",
+    "backup": "Cópias de segurança das receitas",
+    "voice": "Cozinhe com comandos de voz",
+    "restore": "Entre na conta da Amazon usada para comprar o Premium e selecione a opção de restaurar compras.",
+    "warning": "As solicitações no GitHub são públicas. Não publique dados pessoais, recibos ou backups.",
+    "backupBody": "O JSON salva as receitas sem fotos. O ZIP inclui fotos, com limite total de 64 MB. Restaure em uma cozinha vazia. Temporizadores e compras não estão incluídos."
+  },
+  "pt-PT": {
+    "qualifier": "pt-rPT",
+    "title": "Ajuda e apoio",
+    "backup": "Cópias de segurança das receitas",
+    "voice": "Cozinhar com comandos de voz",
+    "restore": "Inicie sessão na conta Amazon que utilizou para comprar o Premium e escolha a opção de restaurar compras.",
+    "warning": "Os pedidos no GitHub são públicos. Não publique dados pessoais, recibos nem cópias de segurança.",
+    "backupBody": "O ficheiro JSON guarda as receitas sem fotografias. O ZIP inclui fotografias, com um limite total de 64 MB. Restaure numa cozinha vazia. Os temporizadores e as compras ficam de fora."
+  },
+  "nl-NL": {
+    "qualifier": "nl",
+    "title": "Hulp en ondersteuning",
+    "backup": "Back-ups van recepten",
+    "voice": "Koken met spraakbediening",
+    "restore": "Meld je aan met het Amazon-account waarmee je Premium hebt gekocht en kies de optie om aankopen te herstellen.",
+    "warning": "Meldingen op GitHub zijn openbaar. Plaats geen persoonlijke gegevens, aankoopbewijzen of back-ups.",
+    "backupBody": "JSON bewaart recepten zonder foto's. ZIP bevat ook foto's en mag in totaal maximaal 64 MB groot zijn. Herstel in een lege keuken. Timers en aankopen vallen buiten de back-up."
+  },
+  "pl-PL": {
+    "qualifier": "pl",
+    "title": "Pomoc i wsparcie",
+    "backup": "Kopie zapasowe przepisów",
+    "voice": "Gotowanie z poleceniami głosowymi",
+    "restore": "Zaloguj się na konto Amazon użyte do zakupu Premium i wybierz opcję przywracania zakupów.",
+    "warning": "Zgłoszenia na GitHubie są publiczne. Nie publikuj danych osobowych, potwierdzeń zakupu ani kopii zapasowych.",
+    "backupBody": "Format JSON zapisuje przepisy bez zdjęć. ZIP zawiera też zdjęcia i ma łączny limit 64 MB. Przywróć dane w pustej kuchni. Kopia nie obejmuje minutników ani zakupów."
+  },
+  "ar": {
+    "qualifier": "ar",
+    "title": "المساعدة والدعم",
+    "backup": "نسخ الوصفات احتياطيًا",
+    "voice": "الطهي بالأوامر الصوتية",
+    "restore": "سجّل الدخول بحساب Amazon الذي استخدمته لشراء Premium، ثم اختر استعادة المشتريات.",
+    "warning": "البلاغات على GitHub علنية. لا تنشر بيانات شخصية أو إيصالات أو نسخًا احتياطية.",
+    "backupBody": "يحفظ ملف JSON الوصفات من دون صور. يتضمن ملف ZIP الصور بحد إجمالي قدره 64 ميغابايت. استعد النسخة في مطبخ فارغ. لا تشمل النسخة المؤقتات أو المشتريات."
+  },
+  "hi-IN": {
+    "qualifier": "hi",
+    "title": "सहायता और संपर्क",
+    "backup": "रेसिपी का बैकअप",
+    "voice": "बोलकर खाना बनाने के निर्देश दें",
+    "restore": "जिस Amazon खाते से आपने Premium खरीदा था, उससे साइन इन करें और खरीदारी बहाल करने का विकल्प चुनें।",
+    "warning": "GitHub पर दर्ज की गई समस्याएँ सार्वजनिक होती हैं। निजी जानकारी, रसीदें या बैकअप साझा न करें।",
+    "backupBody": "JSON में रेसिपी बिना फ़ोटो के सहेजी जाती हैं। ZIP में फ़ोटो भी होती हैं और कुल सीमा 64 MB है। बैकअप को खाली रसोई में बहाल करें। इसमें टाइमर और खरीदारी शामिल नहीं हैं।"
+  },
+  "ja-JP": {
+    "qualifier": "ja",
+    "title": "ヘルプとサポート",
+    "backup": "レシピのバックアップ",
+    "voice": "音声で調理を進める",
+    "restore": "Premium の購入に使用した Amazon アカウントでサインインし、購入を復元する項目を選びます。",
+    "warning": "GitHub の投稿は一般に公開されます。個人情報、領収書、バックアップを投稿しないでください。",
+    "backupBody": "JSON には写真を除いたレシピが保存されます。ZIP は写真を含めて合計 64 MB までです。空のキッチンに復元してください。タイマーと購入情報は含まれません。"
+  },
+  "ko-KR": {
+    "qualifier": "ko",
+    "title": "도움말 및 지원",
+    "backup": "레시피 백업",
+    "voice": "음성 명령으로 요리하기",
+    "restore": "Premium을 구매한 Amazon 계정으로 로그인한 후 구매 복원 옵션을 선택하세요.",
+    "warning": "GitHub에 등록한 문제는 공개됩니다. 개인정보, 영수증 또는 백업 파일을 게시하지 마세요.",
+    "backupBody": "JSON은 사진 없이 레시피를 저장합니다. ZIP은 사진을 포함하며 전체 용량은 64MB까지입니다. 빈 주방에 복원하세요. 타이머와 구매 기록은 제외됩니다."
+  },
+  "zh-CN": {
+    "qualifier": "b+zh+Hans",
+    "title": "帮助与支持",
+    "backup": "备份食谱",
+    "voice": "用语音控制烹饪步骤",
+    "restore": "使用购买 Premium 时的 Amazon 账户登录，然后选择恢复购买。",
+    "warning": "GitHub 上的问题是公开的。请勿发布个人信息、收据或备份文件。",
+    "backupBody": "JSON 只保存食谱，不包含照片。ZIP 包含照片，总大小上限为 64 MB。请在空厨房中恢复备份。备份不含计时器和购买记录。"
+  },
+  "zh-TW": {
+    "qualifier": "b+zh+Hant",
+    "title": "說明與支援",
+    "backup": "備份食譜",
+    "voice": "用語音控制烹調步驟",
+    "restore": "請使用購買 Premium 時的 Amazon 帳戶登入，再選擇回復購買項目。",
+    "warning": "GitHub 上的問題會公開顯示。請勿張貼個人資料、收據或備份檔案。",
+    "backupBody": "JSON 只儲存食譜，不含相片。ZIP 包含相片，總大小上限為 64 MB。請在空白廚房中還原備份。備份不含計時器和購買紀錄。"
+  },
+  "tr-TR": {
+    "qualifier": "tr",
+    "title": "Yardım ve destek",
+    "backup": "Tarifleri yedekleme",
+    "voice": "Sesli komutlarla yemek pişirme",
+    "restore": "Premium satın alırken kullandığınız Amazon hesabıyla oturum açın ve satın alımları geri yükleme seçeneğini seçin.",
+    "warning": "GitHub bildirimleri herkese açıktır. Kişisel verilerinizi, makbuzlarınızı veya yedeklerinizi paylaşmayın.",
+    "backupBody": "JSON tarifleri fotoğrafsız kaydeder. ZIP fotoğrafları da içerir ve toplam boyut sınırı 64 MB’tır. Yedeği boş bir mutfakta geri yükleyin. Zamanlayıcılar ve satın alımlar yedeğe dahil değildir."
+  },
+  "id-ID": {
+    "qualifier": "in",
+    "title": "Bantuan dan dukungan",
+    "backup": "Cadangan resep",
+    "voice": "Memasak dengan perintah suara",
+    "restore": "Masuk dengan akun Amazon yang digunakan untuk membeli Premium, lalu pilih opsi untuk memulihkan pembelian.",
+    "warning": "Laporan di GitHub dapat dilihat publik. Jangan unggah data pribadi, bukti pembelian, atau cadangan.",
+    "backupBody": "JSON menyimpan resep tanpa foto. ZIP menyertakan foto dengan batas total 64 MB. Pulihkan ke dapur kosong. Pengatur waktu dan riwayat pembelian tidak disertakan."
+  },
+  "sv-SE": {
+    "qualifier": "sv",
+    "title": "Hjälp och support",
+    "backup": "Säkerhetskopiera recept",
+    "voice": "Laga mat med röststyrning",
+    "restore": "Logga in med det Amazon-konto som du köpte Premium med och välj alternativet för att återställa köp.",
+    "warning": "Ärenden på GitHub är offentliga. Lägg inte ut personuppgifter, kvitton eller säkerhetskopior.",
+    "backupBody": "JSON sparar recept utan foton. ZIP innehåller även foton och får vara högst 64 MB totalt. Återställ i ett tomt kök. Timrar och köp ingår inte."
+  }
+}

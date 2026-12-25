@@ -11,6 +11,10 @@ fs.mkdirSync(evidenceDir, { recursive: true });
   const results = [];
   const snapshot = () => JSON.parse(execFileSync('python', ['tools/website_evidence.py', '--inputs'], { cwd: root, encoding: 'utf8' }));
   const inputs = snapshot();
+  const help = JSON.parse(fs.readFileSync(path.join(root, 'localisation/website-help.json')));
+  const manifest = JSON.parse(fs.readFileSync(path.join(root, 'website/locale-manifest.json')));
+  if (Object.keys(help).length !== 17 || JSON.stringify(Object.keys(help)) !== JSON.stringify(manifest.help_locales))
+    throw new Error('Incomplete help locales');
   let passed = false;
   try {
     for (const [device, width, height] of [['desktop', 1440, 1000], ['phone', 390, 844]]) {
@@ -53,13 +57,16 @@ fs.mkdirSync(evidenceDir, { recursive: true });
           await menu.locator('summary').click({timeout: 3000});
           const targets = await menu.locator('a').evaluateAll(links =>
             links.map(a => [a.lang, a.hreflang, new URL(a.href).pathname, a.offsetWidth]));
-          const manifest = JSON.parse(fs.readFileSync(path.join(root, 'website/locale-manifest.json')));
-          const locales = [...manifest.generated_locales, ...manifest.landing_only_locales];
+          const locales = [...manifest.generated_locales, ...manifest.help_locales];
           if (locales.length !== 19 || !locales.includes(locale) || targets.length !== 18 ||
               !locales.filter(t => t !== locale).every(t => targets.some(([lang, alt, url, size]) =>
                 lang === t && alt === t && size > 0 && url === (t === 'en-GB' ? '/index.html' : '/' + t + '/index.html'))))
             throw new Error('Missing language link on ' + file);
-          if (manifest.landing_only_locales.includes(locale)) {
+          if (help[locale]) {
+            if (await page.locator('footer a[href="support.html"]').innerText() !== help[locale].title ||
+                await page.locator('footer a[href="support.html#privacy"]').count() !== 1 ||
+                !fs.existsSync(path.join(root, 'website', locale, 'support.html')))
+              throw new Error('Missing local help link on ' + file);
             const copy = JSON.parse(fs.readFileSync(path.join(root, 'marketing', 'listing-' + locale + '.json')));
             const direction = await page.locator('html').getAttribute('dir');
             const normalize = value => value.split(/\s+/).join(' ');
@@ -76,7 +83,21 @@ fs.mkdirSync(evidenceDir, { recursive: true });
         const expected = slug === 'privacy'
           ? (french ? ['identifiants Amazon', '64 Mo', 'compteurs d’utilisation'] : ['receipt identifiers', '64 MB total limit', 'optional usage counts']).every(term => text.includes(term))
           : slug === 'pricing' ? text.includes(french ? 'achats sont désactivés' : 'Purchases remain disabled') : true;
-        if (['privacy', 'support'].includes(slug)) {
+        if (slug === 'support' && help[locale]) {
+          const {qualifier, ...copy} = help[locale];
+          if (!Object.values(copy).every(value => text.includes(value)) ||
+              await page.locator('html').getAttribute('dir') !== (locale === 'ar' ? 'rtl' : 'ltr') ||
+              await page.locator('aside a[href="https://github.com/lanray07/DishNest/issues"]').count() !== 1 ||
+              await page.locator('footer a[href="https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt"]').count() !== 1)
+            throw new Error('Incorrect help copy or links on ' + file);
+          for (const id of ['backup', 'voice', 'premium', 'privacy', 'counts']) {
+            const link = page.locator('main a[href="#' + id + '"]');
+            await link.click({timeout: 3000});
+            if (!page.url().endsWith('#' + id) || await link.innerText() !== await page.locator('#' + id + ' h2').innerText() ||
+                await page.locator('#' + id + ' p').count() < 1)
+              throw new Error('Broken help topic on ' + file + '#' + id);
+          }
+        } else if (['privacy', 'support'].includes(slug)) {
           for (const [label, href] of [[french ? 'Assistance sur GitHub' : 'GitHub support', 'https://github.com/lanray07/DishNest/issues'], [french ? 'Confidentialité sur GitHub' : 'Privacy information on GitHub', 'https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt']]) {
             if (await page.getByRole('link', {name: label, exact: true}).getAttribute('href') !== href) throw new Error(`Wrong GitHub link: ${slug}/${label}`);
           }
@@ -89,7 +110,7 @@ fs.mkdirSync(evidenceDir, { recursive: true });
             new URL(switchLink.href).pathname === expectedAlternate;
         }, { locale, alternate, expectedAlternate });
         if (!languageVerified) throw new Error(`Language navigation failed: ${file}`);
-        if (french && slug === 'index' || ['privacy', 'support'].includes(slug))
+        if (french && slug === 'index' || !help[locale] && ['privacy', 'support'].includes(slug))
           await page.screenshot({ path: path.join(evidenceDir, `${french ? 'fr-' : ''}${slug}-${device}.png`), fullPage: false });
         const renderedViewport = await page.evaluate(() => ({ width: innerWidth, height: innerHeight }));
         if (renderedViewport.width !== width || renderedViewport.height !== height) throw new Error(`Wrong viewport: ${file}/${device}`);

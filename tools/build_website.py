@@ -5,6 +5,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import urlparse
 import argparse,hashlib,json,re,shutil
+import xml.etree.ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]; SITE=ROOT/'website'
 PAGES={
 'features':('A kitchen companion that keeps things together','Create and edit recipes, build seven-day meal plans, consolidate ingredients, manage your pantry and follow large cooking steps. Core kitchen data is stored on your device. This is a development preview with release work remaining.'),
@@ -80,7 +81,7 @@ def page_metadata(slug, locale):
     url = escape(origin + page_path(slug, locale), quote=True)
     alternates = ''.join(
         f'<link rel="alternate" hreflang="{tag}" href="{escape(origin + page_path(slug, target), quote=True)}">'
-        for tag, target in [(t, t) for t in (LANGUAGES if slug == 'index' else ('en-GB', 'fr'))] + [('x-default', 'en-GB')]
+        for tag, target in [(t, t) for t in (LANGUAGES if slug in ('index', 'support') else ('en-GB', 'fr'))] + [('x-default', 'en-GB')]
     )
     return f'<link rel="canonical" href="{url}">{alternates}'
 
@@ -154,8 +155,48 @@ index = index.replace('</main>', language_menu('en-GB') + '</main>', 1)
 index_file.write_text(index.replace('</head>',page_metadata('index','en-GB')+'</head>'),encoding='utf-8')
 
 urls = [page_path(slug, locale) for locale in ('en-GB', 'fr') for slug in ('index', *PAGES)]
-landing_only = [tag for tag in LANGUAGES if tag not in ('en-GB', 'fr')]
-for tag in landing_only:
+def help_page(tag, copy, direction):
+    _, preview, skip = LANGUAGES[tag]
+    resource = ROOT / 'app/src/main/res' / ('values-' + copy['qualifier']) / 'strings.xml'
+    strings = {n.attrib['name']: n.text for n in ET.parse(resource).findall('string')}
+
+    def label(key):
+        value = strings[key].replace("\\'", "'").replace('\\"', '"').strip()
+        if not value or '%1$' in value:
+            raise ValueError(f'Invalid help text {tag}/{key}')
+        return escape(value)
+
+    title = escape(copy['title'])
+    sections = [
+        ('backup', escape(copy['backup']), [escape(copy['backupBody']),
+            label('export_photo_backup') + ' · ' + label('import_photo_backup')]),
+        ('voice', escape(copy['voice']), [label('ui_speech_recognition_and_language__01e307'), label('voice_examples')]),
+        ('premium', label('ui_restore_amazon_purchases_3b7842'), [escape(copy['restore']), label('premium_terms')]),
+        ('privacy', label('ui_privacy_permissions_77c242'), [label('ui_no_registration_advertising_or_a_00a2f4')]),
+        ('counts', label('ui_optional_usage_counts_ea8511'), [label('ui_off_by_default_counts_contain_no_6ec589')]),
+    ]
+    links = ''.join(f'<li><a href="#{key}">{heading}</a></li>' for key, heading, _ in sections)
+    articles = ''.join(f'<section id="{key}"><h2>{heading}</h2>' +
+                       ''.join(f'<p>{line}</p>' for line in lines) + '</section>'
+                       for key, heading, lines in sections)
+    return label('ui_privacy_permissions_77c242'), f"""<!doctype html>
+<html lang="{tag}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title} — DishNest</title>{page_metadata('support',tag)}
+<link rel="stylesheet" href="../{style_href}"><link rel="icon" href="../assets/icon.svg"></head>
+<body class="preview"><a class="skip" href="#main">{skip}</a>
+<header><a class="brand" href="index.html"><img src="../assets/icon.svg" alt="">DishNest</a>
+<nav><a href="../support.html" lang="en-GB" hreflang="en-GB">English</a><a href="../fr/support.html" lang="fr" hreflang="fr">Français</a></nav></header>
+<main class="prose" id="main"><span class="eyebrow">{preview}</span><h1>{title}</h1>
+<ul class="highlights">{links}</ul>{articles}
+<aside><p>{escape(copy['warning'])}</p><a href="https://github.com/lanray07/DishNest/issues">{title} · GitHub</a></aside></main>
+<footer><a href="index.html">DishNest</a><a lang="en-GB" href="https://github.com/lanray07/DishNest/blob/main/PRIVACY.txt">Privacy policy (English)</a></footer></body></html>
+"""
+
+
+help_copy = json.loads((ROOT / 'localisation/website-help.json').read_text(encoding='utf-8'))
+if set(help_copy) != set(LANGUAGES) - {'en-GB', 'fr'}:
+    raise ValueError('Missing or unexpected support locale')
+for tag, copy in help_copy.items():
     listing = json.loads((ROOT / f'marketing/listing-{tag}.json').read_text(encoding='utf-8'))
     if listing['locale'] != tag or len(listing['feature_bullets']) != 5:
         raise ValueError(f'Incomplete listing for {tag}')
@@ -166,6 +207,7 @@ for tag in landing_only:
     paragraphs = ''.join('<p>' + escape(part).replace(chr(10), '<br>') + '</p>'
                          for part in listing['full_description'].split(chr(10)*2))
     direction = 'rtl' if tag == 'ar' else 'ltr'
+    privacy_title, localized_help = help_page(tag, copy, direction)
     html = f"""<!doctype html>
 <html lang="{tag}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{intro}">{page_metadata('index',tag)}
@@ -176,20 +218,23 @@ for tag in landing_only:
 <main id="main"><section class="hero"><div><span class="eyebrow">{preview}</span><h1>{title}</h1><p class="intro">{intro}</p></div>
 <div class="hero-art"><img src="../assets/lemon-chicken.jpg" alt="" width="720" height="780"></div></section>
 <section class="prose"><ul class="highlights">{bullets}</ul>{paragraphs}</section>{language_menu(tag)}</main>
-<footer lang="en-GB"><a href="../privacy.html">Privacy (English)</a><a href="../support.html">Support (English)</a></footer></body></html>
+<footer><a href="support.html">{escape(copy['title'])}</a><a href="support.html#privacy">{privacy_title}</a></footer></body></html>
 """
     folder = SITE / tag
     folder.mkdir(exist_ok=True)
     (folder / 'index.html').write_text(html, encoding='utf-8')
+    (folder / 'support.html').write_text(localized_help, encoding='utf-8')
+    urls.append(page_path('support', tag))
     urls.append(page_path('index', tag))
 
 (SITE/'robots.txt').write_text('User-agent: *\n'+('Allow: /\nSitemap: '+origin+'/sitemap.xml\n' if origin else 'Disallow: /\n'),encoding='utf-8')
 (SITE/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{escape(origin+url)}</loc></url>' for url in urls if origin)+'</urlset>',encoding='utf-8')
 (SITE/'locale-manifest.json').write_text(json.dumps({
     'generated_locales':['en-GB','fr'],
-    'landing_only_locales':landing_only,
-    'planned_locales':landing_only,
-    'translation_status':'All landing pages drafted. Supporting pages in English and French only. Native review pending.',
+    'landing_only_locales':[],
+    'help_locales':list(help_copy),
+    'planned_locales':list(help_copy),
+    'translation_status':'Home and help in 19 locales. Full supporting pages in English and French. Native review pending.',
     'canonical_origin':origin or None,
     'deployed':False
 },indent=2)+'\n',encoding='utf-8')

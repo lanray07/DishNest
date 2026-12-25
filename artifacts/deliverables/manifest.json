@@ -49,8 +49,8 @@
   },
   {
     "file": "DishNest-source.zip",
-    "bytes": 138362613,
-    "sha256": "30143e04f2f9f55cb9c73ad9d77dd5633ed82ee7b9c339dee95aac5219f60d73",
+    "bytes": 138410277,
+    "sha256": "b773e0d8cfcf53ee3b0818eba6eb64d374b4a5e36bf48104aa5e541cc459ea0a",
     "kind": "source archive with verification evidence",
     "production_ready": false
   }

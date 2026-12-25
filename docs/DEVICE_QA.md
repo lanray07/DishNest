@@ -1,5 +1,11 @@
 # Device QA record
 
+## Fire navigation in 19 locales, 25 December 2026
+
+The [navigation probe](../tools/run_fire_navigation_locales.py) checked six navigation labels after a cold launch for each supported locale. [All 114 labels matched](../artifacts/fire-navigation-locales.json) the Android resources in the accessibility hierarchy on the KFTRWI. The test set only the isolated QA app’s language preference, restored it and compared the ordinary owner files. An independent comparison also matched the original APK and all five owner files against the protected references.
+
+These checks cover label availability. They leave actual screen-reader announcements, focus order, native language review and clipping approval open. The Fire reported no Android speech recognition service. It cannot establish real microphone recognition on other devices.
+
 ## Version 5 on KFTRWI, 24–25 December 2026
 
 The ordinary app was neither removed nor replaced. The isolated QA installation ran short of space. Only the QA package was removed with data retention and reinstalled, and its two registrations were checked. The original owner APK and five files matched at that point. The initial portrait test and its retry looked for wide-only Settings text. The corrected runner uses the localized toolbar description and passed both orientations at 200% text size. See [the rerun](../artifacts/fire-v5-batch-20261225.json).

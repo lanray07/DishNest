@@ -3,7 +3,8 @@
     "en-GB",
     "fr"
   ],
-  "landing_only_locales": [
+  "landing_only_locales": [],
+  "help_locales": [
     "en-US",
     "es-ES",
     "de-DE",
@@ -41,7 +42,7 @@
     "id-ID",
     "sv-SE"
   ],
-  "translation_status": "All landing pages drafted. Supporting pages in English and French only. Native review pending.",
+  "translation_status": "Home and help in 19 locales. Full supporting pages in English and French. Native review pending.",
   "canonical_origin": null,
   "deployed": false
 }

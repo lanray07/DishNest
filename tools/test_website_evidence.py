@@ -9,6 +9,11 @@ class WebsiteEvidenceTest(unittest.TestCase):
     def test_complete_report_rejects_source_change_partial_pages_and_errors(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
+            (root / 'localisation').mkdir()
+            (root / 'localisation/website-help.json').write_text('{"es-ES":{"qualifier":"es"}}')
+            resource = root / 'app/src/main/res/values-es/strings.xml'
+            resource.parent.mkdir(parents=True)
+            resource.write_text('fixture')
             for name in ['website/index.html', 'website/privacy.html', 'website/fr/index.html', 'PRIVACY.txt', 'localisation/website-fr.json', 'tools/build_website.py', 'tools/verify_website.cjs', 'tools/website_evidence.py']:
                 file = root / name
                 file.parent.mkdir(parents=True, exist_ok=True)
@@ -24,6 +29,9 @@ class WebsiteEvidenceTest(unittest.TestCase):
                 results.append(current)
             report = {'passed': True, 'inputs': inputs(root), 'results': results}
             self.assertTrue(verify(report, root))
+            resource.write_text('changed')
+            self.assertFalse(verify(report, root))
+            resource.write_text('fixture')
             for mutation in ['page', 'console', 'viewport', 'wrong_dimensions', 'hidden_navigation', 'missing_skip', 'missing_landmark', 'failed', 'missing_check']:
                 changed = copy.deepcopy(report)
                 if mutation == 'page': changed['results'][0]['checkedPages'].pop()
