@@ -4,17 +4,48 @@ O. Bankole explicitly authorized creation of the permanent release key on 19 Oct
 
 The script refuses a partial setup and refuses a certificate change when prior evidence exists. Run it again to sign a newly verified unsigned build with the same key. It checks current build provenance, APK signature, certificate identity, 16 KB ZIP alignment and equality of every original ZIP payload. `tools/publisher_evidence.py` independently repeats the binary checks during packaging. Public fingerprint, validity and APK hashes are recorded in `artifacts/publisher-signing.json`.
 
-## Required secure backup before release
+## Encrypted recovery copy, 25 December 2026
 
-Preserve `%LOCALAPPDATA%/DishNest/publisher-private/.local-signing/dishnest-release.jks` and the alias/password in a secure, encrypted backup under publisher control. Keep an independent recovery copy. Losing this identity can prevent future app updates.
+A separate local NTFS disk holds a PKCS#12 copy of the original signing key. Access to the directory is limited to the publisher's current Windows account and SYSTEM. The original JKS, alias, certificate and signing configuration remain unchanged. Only the [sanitized recovery report](../artifacts/publisher-recovery.json) belongs in version control. Never commit, upload or send a keystore or its password.
 
-The DPAPI `credentials.clixml` file can be decrypted only by the same Windows user on this computer. Copying that XML and the keystore alone is **not a portable recovery backup**. While this Windows account still works, the publisher can privately retrieve the credential using PowerShell's `Import-Clixml` and `GetNetworkCredential().Password`, then save it in a trusted password manager. Do not paste it into chat or a repository, or run that retrieval through an agent tool that records output. Verify the backup on a trusted recovery machine before submitting. Backup/recovery has not been certified.
+The encrypted copy uses its own randomly generated password. Its Windows DPAPI-protected credential is kept beside the original signing material on the system disk. **Losing the Windows account can make both credentials inaccessible.** Save the recovery password in an independent password manager before relying on the backup. Do not share it in chat or use terminal commands that print it.
+
+### Publisher handoff
+
+1. On the original Windows computer, in a private session without screen sharing, run the following from the project root.
+
+```powershell
+powershell.exe -NoProfile -STA -ExecutionPolicy Bypass -File .\tools\save_recovery_password.ps1
+```
+
+2. Reveal the password temporarily, save it in a password manager available without this computer, then check the saved entry in the window. The window hides the password when focus changes. A match confirms the entry, without establishing that a password manager will be available after device loss.
+3. Verify the protected copy on this Windows computer with the saved DPAPI credential using the command below. It uses an independent Java process and Windows ephemeral import. Both sign and verify a challenge against the pinned publisher identity. Wrong-password rejection is also checked.
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\recover_publisher.ps1 -Action VerifySaved
+```
+
+### Local signing drill
+
+On 25 December the Android SDK signed a temporary copy of the verified unsigned version 5 production build using only the recovery PKCS#12 file for signing. The certificate matched and the [recovered APK](../artifacts/recovered-signing-test.json) had the exact SHA-256 of the original signed production APK. The temporary output was removed. This local drill used the original machine to retrieve the recovery password.
+
+To repeat it from the project root, run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\test_recovered_signing.ps1` on the original computer. It checks current build evidence first and fails if Android reports a different signing identity or the APK bytes change.
+
+### Independent recovery drill still required
+
+Use a trusted second Windows machine with JDK 17 and Windows PowerShell 5.1. Copy only the encrypted `DishNest-release.p12` to a new top-level local NTFS directory. Make sure only that machine's recovery account and SYSTEM have access, including inherited permissions on the file. Keep the source protected. No original JKS or DPAPI credential should be used in this drill. Run the following from a verified checkout and enter the independently saved password at the masked prompt. Adjust the folder and JDK paths for that computer.
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\recover_publisher.ps1 -Action Verify -RecoveryFolder C:\DishNest-Recovery -JavaHome "C:\Program Files\Microsoft\jdk-17.0.20.101-hotspot"
+```
+
+The verifier does not install a certificate or modify the app. Keep the outcome, date and public certificate fingerprint with the release records. A failure must not trigger generation of a new signing key. The recovery password unlocks the PKCS#12 copy only. Do not point the normal JKS signing controller at it or create a new identity in an empty folder.
 
 ## Hardware limitation
 
 The connected Fire has `com.dishnest.app` signed with the Android debug certificate. Its certificate differs from the new permanent publisher certificate. Android cannot update that installation with the publisher-signed APK. Read-only inspection is recorded in `artifacts/publisher-device-compatibility.json`; the ordinary app was neither uninstalled nor cleared.
 
-The isolated QA package passed its current smoke and timer checks separately. Those tests do not approve the exact publisher-signed production APK. A clean compatible device, or a publisher-approved data-preserving migration and removal of the debug installation, is still needed. The signed artifact also retains the verified build's disabled purchases: it must not be advertised or submitted as completed Premium billing. No upload or submission occurred.
+The isolated QA package passed its current smoke and timer checks separately. Those tests do not approve the exact publisher-signed production APK. A clean compatible device, or a publisher-approved data-preserving migration and removal of the debug installation, is still needed. The normal local publisher build disables purchases. The separate production candidate enables Amazon billing and has its own hardware and billing requirements. The Amazon public draft contains the earlier version 4 upload.
 
 ## Recovery verification on the existing Fire
 

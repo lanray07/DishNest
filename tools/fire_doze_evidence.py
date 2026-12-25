@@ -1,5 +1,28 @@
 """Validate exact-build forced-idle evidence, without approving the full device matrix."""
 from build_evidence import ROOT, digest
+from datetime import datetime
+
+
+def verify_repeat(report):
+    """Two independent idle entries, without implying a natural idle or quota pass."""
+    try:
+        if any(report[key] is not False for key in ('continuousIdle', 'naturalIdle',
+                                                  'alarmQuotaReset', 'exactDeliveryTimeMeasured')):
+            return False
+        first, second = report['windows']
+        if not verify(first) or not verify(second) or first['model'] != second['model']:
+            return False
+        gap = (datetime.fromisoformat(second['testedAt']) - datetime.fromisoformat(first['testedAt'])).total_seconds()
+        if not first['observationSeconds'] <= gap <= first['observationSeconds'] + 120:
+            return False
+        for window in (first, second):
+            if 'lastObservedPendingSeconds' in window:
+                pending = window['lastObservedPendingSeconds']
+                if type(pending) not in (float, int) or not 0 < pending < window['observationSeconds']:
+                    return False
+        return True
+    except (TypeError, KeyError, ValueError, OverflowError):
+        return False
 
 
 def verify(report):

@@ -19,12 +19,15 @@
       "name": "forced-idle",
       "passed": true,
       "report": "artifacts/fire-doze-qa.json",
-      "reportSha256": "f0dd44796c0a22f8603b8292e07ed36e1483fa7d38020ed5203066a70f419b1b"
+      "reportSha256": "de40f1dd079f32760d02b59d8648a2eb76b8db5050072a1a2c78a7e1043bbae8",
+      "testedAt": "2026-12-25T17:15:15.515978+00:00"
     }
   ],
   "paidServicesEnabled": false,
   "publicSubmissionPerformed": false,
   "keepAwakeRestored": true,
   "ordinaryApkAndPersistentFilesUnchanged": true,
-  "apkSha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1"
+  "apkSha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
+  "repeatForcedIdle": "artifacts/fire-repeat-idle.json",
+  "repeatForcedIdleSha256": "07a94e2ca17429ff1b893cbcfa294bc5ca1c1142eee00fbd88f4036b5399ad2f"
 }

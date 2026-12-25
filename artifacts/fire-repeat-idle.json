@@ -1,0 +1,71 @@
+{
+  "windows": [
+    {
+      "testedAt": "2026-12-25T17:14:22.094190+00:00",
+      "model": "KFTRWI",
+      "packageId": "com.dishnest.app.qa",
+      "apkSha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
+      "instrumentationApkSha256": "3ffd5fb6b0a6bdb1fab5f12e9b1162ee6c30985957bf45955ff99c09c21ea48b",
+      "controllerSha256": "9d70d56f023a872abdb498249506b37650759d0a7aae7c0bcba976204c3a8bc8",
+      "installedApksVerified": true,
+      "qaExemptFromIdle": false,
+      "passed": true,
+      "ordinaryAppModified": false,
+      "privateIdentifiersStored": false,
+      "paidServicesEnabled": false,
+      "processAbsentAfterKill": true,
+      "idleStateAtStart": "IDLE",
+      "observationBoundSeconds": 720,
+      "timerHandledBeforeVerifierRestart": true,
+      "idleStateBeforeSnapshot": "IDLE",
+      "observationSeconds": 36.8,
+      "idleStateAfterSnapshot": "IDLE",
+      "forcedIdleRestored": true,
+      "kitchenAndNotificationVerificationPassed": true,
+      "ordinaryDataHashesUnchanged": true,
+      "notCovered": [
+        "Natural idle entry/long idle quotas",
+        "Exact notification latency",
+        "Reboot",
+        "Wall-clock changes",
+        "Other Fire models"
+      ]
+    },
+    {
+      "testedAt": "2026-12-25T17:15:15.515978+00:00",
+      "model": "KFTRWI",
+      "packageId": "com.dishnest.app.qa",
+      "apkSha256": "41d565bbd07ad1f27e9d0c6c17d08de1217de202c5a5b3db85f77dc0fb0363f1",
+      "instrumentationApkSha256": "3ffd5fb6b0a6bdb1fab5f12e9b1162ee6c30985957bf45955ff99c09c21ea48b",
+      "controllerSha256": "9d70d56f023a872abdb498249506b37650759d0a7aae7c0bcba976204c3a8bc8",
+      "installedApksVerified": true,
+      "qaExemptFromIdle": false,
+      "passed": true,
+      "ordinaryAppModified": false,
+      "privateIdentifiersStored": false,
+      "paidServicesEnabled": false,
+      "processAbsentAfterKill": true,
+      "idleStateAtStart": "IDLE",
+      "observationBoundSeconds": 720,
+      "timerHandledBeforeVerifierRestart": true,
+      "idleStateBeforeSnapshot": "IDLE",
+      "observationSeconds": 510.2,
+      "lastObservedPendingSeconds": 478.6,
+      "idleStateAfterSnapshot": "IDLE",
+      "forcedIdleRestored": true,
+      "kitchenAndNotificationVerificationPassed": true,
+      "ordinaryDataHashesUnchanged": true,
+      "notCovered": [
+        "Natural idle entry/long idle quotas",
+        "Exact notification latency",
+        "Reboot",
+        "Wall-clock changes",
+        "Other Fire models"
+      ]
+    }
+  ],
+  "continuousIdle": false,
+  "naturalIdle": false,
+  "alarmQuotaReset": false,
+  "exactDeliveryTimeMeasured": false
+}

@@ -1,5 +1,15 @@
 # Device QA record
 
+## Two consecutive forced-idle checks, 25 December 2026
+
+On the KFTRWI, the version 5 QA app scheduled a 15-second timer in each of two forced deep-idle windows. The probe killed the QA process before each window, checked the QA database while still idle, and verified the notification and saved kitchen after each window. It restored idle state between windows and did not reset alarm quotas or add an exemption. [Both runs passed delivery and persistence checks](../artifacts/fire-repeat-idle.json).
+
+The first timer was already handled at 36.8 seconds. The second was pending at 478.6 seconds and handled by 510.2 seconds. These are polling times after idle entry. Exact notification times and the cause of the delay are unknown. Do not promise punctual alerts in deep idle. The second observation shows why delayed delivery matters even when eventual delivery succeeds.
+
+The owner APK and five persistent files matched protected references after the checks. No ordinary installation was changed. The read-only production preflight still finds two profiles with a different certificate and no verified recovery for profile 10. The production candidate remains untested on hardware.
+
+Run `python tools/run_fire_doze_probe.py --repeat` on a dedicated authorized QA Fire with the existing QA runner, notifications enabled and no other tablet activity. This temporarily forces device-wide idle. Keep USB connected and allow up to 12 minutes per window. Natural idle, prolonged quotas, clock changes, restart and other hardware remain separate checks.
+
 ## Fire navigation in 19 locales, 25 December 2026
 
 The [navigation probe](../tools/run_fire_navigation_locales.py) checked six navigation labels after a cold launch for each supported locale. [All 114 labels matched](../artifacts/fire-navigation-locales.json) the Android resources in the accessibility hierarchy on the KFTRWI. The test set only the isolated QA app’s language preference, restored it and compared the ordinary owner files. An independent comparison also matched the original APK and all five owner files against the protected references.

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:09:05.959886+00:00",
+  "generatedAt": "2026-12-25T17:27:55.532078+00:00",
   "submission_ready": false,
   "publishing_permitted": false,
   "git_push_permitted": true,
@@ -206,7 +206,7 @@
     {
       "check": "Physical device QA",
       "status": "pending",
-      "evidence": "docs/DEVICE_QA.md; artifacts/fire-navigation-locales.json; artifacts/fire-supplement-20261224.json",
+      "evidence": "docs/DEVICE_QA.md; artifacts/fire-repeat-idle.json; artifacts/fire-navigation-locales.json; artifacts/fire-supplement-20261224.json",
       "remaining": "Verify other hardware, screen reader, natural idle/quotas/reboot/clock changes, permissions, microphone, speech quality and real-photo OCR"
     },
     {
@@ -230,8 +230,8 @@
     {
       "check": "Publisher-signed release device test",
       "status": "pending",
-      "evidence": "artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json",
-      "remaining": "Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Secure portable signing-key recovery and exact production hardware coverage remain pending."
+      "evidence": "artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-recovery.json; artifacts/production-device-preflight.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json",
+      "remaining": "Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Verify the separately saved PKCS#12 password and recovery on another trusted computer, then test the exact signed production APK on safe hardware."
     },
     {
       "check": "Final store and website metadata",

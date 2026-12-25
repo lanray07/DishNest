@@ -10,6 +10,8 @@ import subprocess
 import tempfile
 import time
 from datetime import datetime, timezone
+from fire_data_guard import persistent_paths
+import re
 
 ROOT = Path(__file__).resolve().parents[1]
 ADB = Path(os.environ['LOCALAPPDATA']) / 'Android/Sdk/platform-tools/adb.exe'
@@ -20,6 +22,7 @@ OUT = ROOT / 'artifacts/fire-doze-qa.json'
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--max-wait-seconds', type=int, default=720)
+    parser.add_argument('--repeat', action='store_true', help='Run two consecutive idle windows without resetting alarm quotas')
     args = parser.parse_args()
     if not 35 <= args.max_wait_seconds <= 900: raise ValueError('Observation bound must be 35..900 seconds')
     # Use the same named mutex as the UI/native/timer controllers on Windows.
@@ -35,7 +38,12 @@ def main():
         if mutex: kernel.CloseHandle(mutex)
         raise ValueError('Another Fire QA controller is active')
     try:
-        probe(args.max_wait_seconds)
+        first = probe(args.max_wait_seconds)
+        if args.repeat:
+            second = probe(args.max_wait_seconds)
+            report = dict(windows=[first, second], continuousIdle=False, naturalIdle=False,
+                          alarmQuotaReset=False, exactDeliveryTimeMeasured=False)
+            (ROOT / 'artifacts/fire-repeat-idle.json').write_text(json.dumps(report, indent=2) + '\n')
     finally:
         kernel.ReleaseMutex(mutex)
         kernel.CloseHandle(mutex)
@@ -53,9 +61,19 @@ def probe(max_wait):
         return result.stdout
     def state(kind): return adb('shell', 'dumpsys', 'deviceidle', 'get', kind).decode().strip()
     def ordinary():
-        paths = adb('exec-out', 'run-as', 'com.dishnest.app', 'find', '.', '-type', 'f').decode().splitlines()
-        return {p: hashlib.sha256(adb('exec-out', 'run-as', 'com.dishnest.app', 'cat', p)).hexdigest()
-                for p in paths if p.startswith(('./databases/', './shared_prefs/', './files/'))}
+        prefix = ('shell', 'run-as', 'com.dishnest.app')
+        paths = persistent_paths(adb(*prefix, 'pwd').decode(), adb(*prefix, 'find', '.', '-type', 'f').decode())
+        hashes = {}
+        for path in paths:
+            if not re.fullmatch(r'\./[\w./-]+', path):
+                raise ValueError('Unexpected owner path')
+            value = adb(*prefix, 'sha256sum', path).split()[0]
+            if not re.fullmatch(b'[0-9a-f]{64}', value):
+                raise ValueError('Incomplete owner file comparison')
+            hashes[path] = value
+        return hashes
+    if adb('shell', 'am', 'get-current-user').strip() != b'0':
+        raise ValueError('Owner profile required')
     model = adb('shell', 'getprop', 'ro.product.model').decode().strip()
     if not model.startswith('KF'): raise ValueError('Selected device is not a Fire tablet')
     if state('force') != 'false': raise ValueError('Device is already forced idle; leave its state unchanged')
@@ -83,6 +101,7 @@ def probe(max_wait):
     runner = QA + '.test/androidx.test.runner.AndroidJUnitRunner'
     def phase(name):
         output = adb('shell', 'am', 'instrument', '-w', '-r', '-e', 'class', 'com.dishnest.app.FireBackgroundAlarmTest', '-e', 'phase', name, runner, timeout=120).decode(errors='replace')
+        output = output.replace('\r\r\n', '\n').replace('\r\n', '\n').rstrip() + '\n'
         (ROOT / f'artifacts/fire-doze-{name}.txt').write_text(output, encoding='utf-8')
         return 'OK (1 test)' in output and not any(s in output for s in ['FAILURES!!!', 'INSTRUMENTATION_FAILED', 'Process crashed'])
     forced = seeded = False
@@ -112,6 +131,7 @@ def probe(max_wait):
             if record['idleStateBeforeSnapshot'] != 'IDLE': raise ValueError('Tablet left forced idle; no idle verdict')
             files = snapshot()
             if 'dishnest.db' not in files: raise ValueError('QA database missing; no idle verdict')
+            rows = None
             if files == snapshot():
                 with tempfile.TemporaryDirectory(prefix='dishnest-qa-doze-') as folder:
                     for name, data in files.items(): (Path(folder) / name).write_bytes(data)
@@ -120,6 +140,8 @@ def probe(max_wait):
                         rows = db.execute('SELECT notified FROM timers WHERE label=?', ('QA background alarm fixture',)).fetchall()
                         record['timerHandledBeforeVerifierRestart'] = rows == [(1,)]
             record['observationSeconds'] = round(time.monotonic() - started, 1)
+            if rows == [(0,)]:
+                record['lastObservedPendingSeconds'] = record['observationSeconds']
             if record['timerHandledBeforeVerifierRestart'] or record['observationSeconds'] >= max_wait: break
             print(json.dumps({'dozeObservationSeconds': record['observationSeconds'], 'timerHandled': False}), flush=True)
             time.sleep(min(30, max_wait - record['observationSeconds']))
@@ -138,6 +160,7 @@ def probe(max_wait):
         OUT.write_text(json.dumps(record, indent=2) + '\n', encoding='utf-8')
         print(json.dumps(record))
     if not record['passed']: raise ValueError('Doze probe incomplete; no passing claim')
+    return record
 
 
 if __name__ == '__main__': main()

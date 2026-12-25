@@ -16,6 +16,7 @@ tools/__pycache__/
 !app/src/main/assets/AppstoreAuthenticationKey.pem
 *.p12
 *.pfx
+*.clixml
 *.key
 *.pk8
 *.p8

@@ -1,0 +1,16 @@
+{
+    "checkedAt":  "2026-12-25T17:17:23.3993061Z",
+    "certificateSha256":  "c2c7dcb307420a1605c48a06a50d0893af1f606c2db45a95669735f2834e1012",
+    "controllerSha256":  "a39bf24fa21c07f8c2411c1a11388c3eb217a627208f4aac57ca5072418a91db",
+    "helperSha256":  "c1bae5457bb860df3e007ee7b3cc1144223e1c4c075956d63f6159d6df3a6632",
+    "format":  "PKCS12",
+    "separateLocalDisk":  true,
+    "protectedAccess":  true,
+    "javaPrivateKeyChallenge":  true,
+    "windowsEphemeralPrivateKeyChallenge":  true,
+    "rejectedIncorrectPassword":  true,
+    "passwordSource":  "Windows DPAPI on original computer",
+    "independentPasswordConfirmed":  false,
+    "otherMachineRecoveryVerified":  false,
+    "releaseApproval":  false
+}

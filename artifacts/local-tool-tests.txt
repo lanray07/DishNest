@@ -55,6 +55,9 @@ test_actual_signed_production_artifact_can_be_inspected_without_release_approval
 test_recorded_identity_never_creates_replacement_in_an_empty_location (test_production_candidate_evidence.ProductionProfileTest) ... ok
 test_rejects_disabled_debug_and_misbound_build_configs (test_production_candidate_evidence.ProductionProfileTest) ... ok
 test_rejects_paid_unapproved_ambiguous_or_test_service (test_production_candidate_evidence.ProductionProfileTest) ... ok
+test_local_backup_only (test_release_recovery.ReleaseRecoveryTest) ... ok
+test_recovered_apk_matches_current_candidate (test_release_recovery.ReleaseRecoveryTest) ... ok
+test_separate_idle_observations (test_release_recovery.ReleaseRecoveryTest) ... ok
 test_exact_observation_is_valid_but_changed_copy_is_stale (test_store_metadata_proof.StoreMetadataProofTest) ... ok
 test_missing_or_duplicate_observations_are_rejected (test_store_metadata_proof.StoreMetadataProofTest) ... ok
 test_unreloaded_observation_or_inferred_approval_is_rejected (test_store_metadata_proof.StoreMetadataProofTest) ... ok
@@ -68,6 +71,6 @@ test_complete_report_rejects_source_change_partial_pages_and_errors (test_websit
 test_legacy_and_malformed_evidence_is_not_a_pass (test_website_evidence.WebsiteEvidenceTest) ... ok
 
 ----------------------------------------------------------------------
-Ran 68 tests in 23.419s
+Ran 71 tests in 22.260s
 
 OK

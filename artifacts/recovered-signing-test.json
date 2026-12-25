@@ -1,0 +1,13 @@
+{
+    "checkedAt":  "2026-12-25T17:27:06.7882037Z",
+    "controllerSha256":  "37940f31fed3220df54fddb5640d66a3afde1707932efadc7c8c17fda89f0467",
+    "unsignedApkSha256":  "3d007e9bd06e4daac7efe9cf1106b34588f531de99ae0186ffb60b0422a3f9cc",
+    "versionCode":  5,
+    "certificateSha256":  "c2c7dcb307420a1605c48a06a50d0893af1f606c2db45a95669735f2834e1012",
+    "recoveredApkSha256":  "46a819caeadb7a84a91d7147ee4daa80dcc181844be85868209da6f0843899d5",
+    "byteIdenticalToProduction":  true,
+    "recoveredSignerVerified":  true,
+    "temporaryCopyRemoved":  true,
+    "independentMachine":  false,
+    "uploaded":  false
+}

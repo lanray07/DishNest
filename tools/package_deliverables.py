@@ -116,6 +116,7 @@ def archive_source():
     evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
+    evidence.update({'publisher-recovery.json', 'fire-repeat-idle.json', 'recovered-signing-test.json'})
     evidence.update({'fire-navigation-locales.json', 'amazon-case-check-20261225.json',
                      'fire-supplement-20261224.json', 'fire-demo-fix-20261224.json', 'amazon-case-check-20261224.json', 'fire-v5-batch-20261225.json',
                      'fire-v5-ui-20261224.json', 'fire-v5-retry-20261224.json',
@@ -143,7 +144,7 @@ def archive_source():
             if relative.name == '.dev.vars' or relative.name.startswith('.dev.vars.'):continue
             if relative.parts[:2]==('localisation','cache'):continue
             if relative.name in {'local.properties','.env'} or relative.name.startswith('.env.') and relative.name != '.env.example':continue
-            if relative.suffix in {'.jks','.keystore','.pem','.p12','.pfx','.key','.pk8','.p8'} and relative.as_posix()!='app/src/main/assets/AppstoreAuthenticationKey.pem':continue
+            if relative.suffix.lower() in {'.jks','.keystore','.pem','.p12','.pfx','.key','.pk8','.p8','.clixml'} and relative.as_posix()!='app/src/main/assets/AppstoreAuthenticationKey.pem':continue
             if relative.parts[0]=='artifacts' and relative.parts[1:2] not in [('screens',),('runtime-localization',)] and not (len(relative.parts)==2 and relative.name in evidence):continue
             archive.write(file,relative.as_posix())
     with zipfile.ZipFile(source_zip) as archive:
