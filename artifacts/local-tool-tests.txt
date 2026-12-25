@@ -55,6 +55,13 @@ test_actual_signed_production_artifact_can_be_inspected_without_release_approval
 test_recorded_identity_never_creates_replacement_in_an_empty_location (test_production_candidate_evidence.ProductionProfileTest) ... ok
 test_rejects_disabled_debug_and_misbound_build_configs (test_production_candidate_evidence.ProductionProfileTest) ... ok
 test_rejects_paid_unapproved_ambiguous_or_test_service (test_production_candidate_evidence.ProductionProfileTest) ... ok
+test_incomplete_backup_exclusions_rejected (test_production_privacy.ProductionPrivacy) ... ok
+test_new_exported_service_rejected (test_production_privacy.ProductionPrivacy) ... ok
+test_removed_receiver_guard_rejected (test_production_privacy.ProductionPrivacy) ... ok
+test_signed_apk_matches_report (test_production_privacy.ProductionPrivacy) ... ok
+test_unreviewed_permissions_rejected (test_production_privacy.ProductionPrivacy) ... ok
+test_unsafe_flags_rejected (test_production_privacy.ProductionPrivacy) ... ok
+test_worker_request_privacy (test_production_privacy.ProductionPrivacy) ... ok
 test_local_backup_only (test_release_recovery.ReleaseRecoveryTest) ... ok
 test_recovered_apk_matches_current_candidate (test_release_recovery.ReleaseRecoveryTest) ... ok
 test_separate_idle_observations (test_release_recovery.ReleaseRecoveryTest) ... ok
@@ -71,6 +78,6 @@ test_complete_report_rejects_source_change_partial_pages_and_errors (test_websit
 test_legacy_and_malformed_evidence_is_not_a_pass (test_website_evidence.WebsiteEvidenceTest) ... ok
 
 ----------------------------------------------------------------------
-Ran 71 tests in 22.260s
+Ran 78 tests in 25.676s
 
 OK

@@ -10,6 +10,7 @@ from fire_offline_evidence import verify as verify_offline
 from fire_layout_evidence import verify as verify_layout
 from fire_document_evidence import verify as verify_documents
 from fire_settings_evidence import verify as verify_fire_settings
+from production_privacy import verify as verify_production_privacy
 from production_candidate_evidence import verify as verify_production_candidate
 from product_scope_evidence import verify as verify_core_product
 ROOT=Path(__file__).resolve().parents[1]
@@ -82,7 +83,7 @@ check('APK signature and binary alignment',apk_current and native_current and ap
 check('Unconfigured billing build rejection',read_json('artifacts/billing-configuration-guard.json').get('passed') is True,'artifacts/billing-configuration-guard.json','Verify enabled billing rejects missing console authentication key')
 check('Incomplete publisher signing rejection',read_json('artifacts/signing-configuration-guard.json').get('passed') is True,'artifacts/signing-configuration-guard.json','Verify partial environment signing configuration is rejected')
 production_candidate = read_json('artifacts/production-candidate.json')
-check('Production billing APK preparation',production_candidate.get('signed') is True and verify_production_candidate(),'artifacts/production-candidate.json','Build/lint in the isolated production tree, sign with the existing permanent key and independently verify exact production bindings, assets, payload and alignment; hardware/purchase approval remains separate')
+check('Production billing APK preparation',production_candidate.get('signed') is True and verify_production_candidate() and verify_production_privacy(),'artifacts/production-candidate.json; artifacts/production-privacy.json','Build/lint in the isolated production tree, sign with the existing permanent key and independently verify exact production bindings, assets, payload, manifest permissions, backup exclusions and alignment; hardware/purchase approval remains separate')
 support=read_json('artifacts/amazon-support-request.json').get('latestFollowup', {})
 support_status=("The redacted launch and restore log was posted to Amazon on 12 November. The 25 December case check found no Amazon response after our 4 December follow-up. "
                 if support.get('delivery', {}).get('attachmentVerifiedInCase') is True else
@@ -124,7 +125,7 @@ notices=ROOT/'legal/third-party/manifest.json'
 check('Native notice source collection',verify_notices(read_json('artifacts/packaged-notices-verification.json')),'legal/third-party/manifest.json; artifacts/packaged-notices-verification.json','Verify original notice hashes, complete offline text, exact APK asset bytes and current dependency inventory; legal approval remains separate')
 inventory=read_json('docs/dependencies/runtime-inventory.json')
 check('Resolved dependency inventory',bool(inventory.get('components')) and all(c.get('licenses') for c in inventory['components']),'docs/dependencies/runtime-inventory.json','Generate from exact releaseRuntimeClasspath and resolve missing licence declarations')
-check('Licensing/privacy approval',False,'THIRD_PARTY_NOTICES.md','Publisher O. Bankole confirmed; approval of distribution obligations, production service-operation details and privacy disclosures remains pending')
+check('Licensing/privacy approval',False,'THIRD_PARTY_NOTICES.md; docs/PRIVACY_REVIEW.md','Publisher O. Bankole confirmed; approval of distribution obligations, production service-operation details and privacy disclosures remains pending')
 check('Publisher-signed release device test',False,'artifacts/production-candidate.json; artifacts/publisher-signing.json; artifacts/publisher-recovery.json; artifacts/production-device-preflight.json; artifacts/publisher-device-compatibility.json; artifacts/fire-amazon-lat-qa.json','Production candidate signature/configuration checks are separate from hardware approval. Historical Amazon-delivered version 2 smoke/monthly observations do not test this exact production APK. Verify the separately saved PKCS#12 password and recovery on another trusted computer, then test the exact signed production APK on safe hardware.')
 check('Final store and website metadata',False,'marketing/amazon-console-draft.json; artifacts/amazon-metadata-sync-20261203.json; artifacts/amazon-production-draft-20261204.json','Twelve descriptions and eight artwork sets are saved. The 4 December production-v4 draft upload was byte-matched after download and remains Not Submitted; version 5 requires its own upload and readback. Review device selection/API-36 exclusions, testing-instruction persistence, native/legal/commercial approval, remaining feature pages and full policy translations beyond English and French, final store URL and approved hardware screenshots before submission')
 check('Core product implementation',verify_core_product(),'artifacts/core-product-qa.json; docs/PRODUCT_ACCEPTANCE.md','Verify executed core implementation tests and isolated Fire flows. Full provider/device, language and commercial approvals remain separate release gates.')

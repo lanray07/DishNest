@@ -1,0 +1,54 @@
+{
+  "apkSha256": "46a819caeadb7a84a91d7147ee4daa80dcc181844be85868209da6f0843899d5",
+  "versionCode": 5,
+  "controllerSha256": "44993d259dc115b5aad341a31a0bcbda85287ec138b62b276a0f8a84e1a4568d",
+  "permissions": [
+    "android.permission.INTERNET",
+    "android.permission.POST_NOTIFICATIONS",
+    "android.permission.RECEIVE_BOOT_COMPLETED",
+    "android.permission.RECORD_AUDIO",
+    "com.dishnest.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+  ],
+  "exported": [
+    {
+      "kind": "activity",
+      "name": "com.dishnest.app.MainActivity",
+      "permission": null
+    },
+    {
+      "kind": "receiver",
+      "name": "com.dishnest.app.platform.BootReceiver",
+      "permission": null
+    },
+    {
+      "kind": "receiver",
+      "name": "com.amazon.device.iap.ResponseReceiver",
+      "permission": "com.amazon.inapp.purchasing.Permission.NOTIFY"
+    },
+    {
+      "kind": "receiver",
+      "name": "com.amazon.device.drm.ResponseReceiver",
+      "permission": "com.amazon.drm.Permission.NOTIFY"
+    },
+    {
+      "kind": "receiver",
+      "name": "androidx.profileinstaller.ProfileInstallReceiver",
+      "permission": "android.permission.DUMP"
+    }
+  ],
+  "backupExcludedDomains": [
+    "database",
+    "external",
+    "file",
+    "root",
+    "sharedpref"
+  ],
+  "cloudAndTransferExclusionsVerified": true,
+  "backupEnabled": false,
+  "cleartextEnabled": false,
+  "debugEnabled": false,
+  "passed": true,
+  "vendorRetentionVerified": false,
+  "legalApproval": false,
+  "runtimeTrafficInspected": false
+}

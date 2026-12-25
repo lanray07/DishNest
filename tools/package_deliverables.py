@@ -4,6 +4,7 @@ import hashlib,json,shutil,zipfile,xml.etree.ElementTree as ET
 from build_evidence import verify as verify_build, build_log_text
 from website_evidence import verify as verify_website
 from publisher_evidence import verify as verify_publisher
+from production_privacy import verify as verify_production_privacy
 from production_candidate_evidence import verify as verify_production_candidate
 from product_scope_evidence import verify as verify_core_product
 from purchase_evidence import verify as verify_purchase
@@ -35,7 +36,7 @@ if publisher:
 production_path = ROOT/'artifacts/production-candidate.json'
 if production_path.is_file():
     # Refuse stale production evidence rather than shipping a previous enabled APK.
-    if not verify_production_candidate():raise SystemExit('Production candidate evidence is stale; rebuild/revalidate before packaging.')
+    if not verify_production_candidate() or not verify_production_privacy():raise SystemExit('Production candidate evidence is stale; rebuild/revalidate before packaging.')
     production = json.loads(production_path.read_text(encoding='utf-8'))
     if production.get('signed') is True:
         target=OUT/'DishNest-0.1.0-production.apk'
@@ -116,7 +117,7 @@ def archive_source():
     evidence.update({'production-billing-contract.json', 'production-billing-lifecycle-contract.json', 'production-billing-live-contract.json'})
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
-    evidence.update({'publisher-recovery.json', 'fire-repeat-idle.json', 'recovered-signing-test.json'})
+    evidence.update({'production-privacy.json', 'publisher-recovery.json', 'fire-repeat-idle.json', 'recovered-signing-test.json'})
     evidence.update({'fire-navigation-locales.json', 'amazon-case-check-20261225.json',
                      'fire-supplement-20261224.json', 'fire-demo-fix-20261224.json', 'amazon-case-check-20261224.json', 'fire-v5-batch-20261225.json',
                      'fire-v5-ui-20261224.json', 'fire-v5-retry-20261224.json',

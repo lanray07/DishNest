@@ -11,6 +11,7 @@ from fire_offline_evidence import verify as verify_offline
 from fire_layout_evidence import verify as verify_layout
 from fire_document_evidence import verify as verify_documents
 from fire_settings_evidence import verify as verify_fire_settings
+from production_privacy import verify as verify_production_privacy
 from production_candidate_evidence import verify as verify_production_candidate
 from product_scope_evidence import verify as verify_core_product
 ROOT=Path(__file__).resolve().parents[1]
@@ -145,6 +146,7 @@ The seven additional priority bundles are implemented: Japanese, Korean, Simplif
 | Physical Fire smoke tests | {fire_result} | `artifacts/fire-device-qa.json`, `artifacts/device-instrumentation.txt` |
 | Physical Fire native checks | {str(native_fire.get('passedTests',0)) + ' passed on current APK; ordinary data hashes unchanged; UI not exercised' if native_current else 'Pending on current APK'} | `artifacts/fire-native-qa.json`, `artifacts/fire-native-instrumentation.txt` |
 | Fire language picker and consent UI | {'PASS: French/Arabic process-restart persistence, unchanged QA kitchen, translated switch names in English/French/Arabic, device-language fallback and real QA deletion/opt-out; cleanup and ordinary data verified' if fire_settings_current else 'Pending on current APK; host evidence remains separate'} | `artifacts/fire-settings-qa.json` |
+| Signed APK privacy checks | {'Permissions, exported components and compiled backup exclusions verified' if production_current and verify_production_privacy() else 'Pending APK inspection'} | `artifacts/production-privacy.json` and [review notes](PRIVACY_REVIEW.md) |
 | Signing recovery | {'Java and Windows verified the encrypted copy on a separate disk with the production certificate. Independent password and other-machine recovery remain pending.' if backup_current else 'Pending local recovery verification'} | `artifacts/publisher-recovery.json` |
 | Repeated idle windows | {'Two consecutive forced idle checks passed. Natural idle and sustained quotas remain open.' if repeat_current else 'Pending two current forced idle observations'} | `artifacts/fire-repeat-idle.json` |
 | Forced-doze timer | {'Passed on the exact current QA app and runner; timer handled before verifier restart while still IDLE; original data unchanged; broader device matrix pending' if doze_current else 'Pending: current exact-build forced-idle evidence unavailable'} | `artifacts/fire-doze-qa.json` |

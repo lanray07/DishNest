@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T17:27:55.532078+00:00",
+  "generatedAt": "2026-12-25T17:36:00.796205+00:00",
   "submission_ready": false,
   "publishing_permitted": false,
   "git_push_permitted": true,
@@ -146,7 +146,7 @@
     {
       "check": "Production billing APK preparation",
       "status": "passed",
-      "evidence": "artifacts/production-candidate.json",
+      "evidence": "artifacts/production-candidate.json; artifacts/production-privacy.json",
       "remaining": ""
     },
     {
@@ -224,7 +224,7 @@
     {
       "check": "Licensing/privacy approval",
       "status": "pending",
-      "evidence": "THIRD_PARTY_NOTICES.md",
+      "evidence": "THIRD_PARTY_NOTICES.md; docs/PRIVACY_REVIEW.md",
       "remaining": "Publisher O. Bankole confirmed; approval of distribution obligations, production service-operation details and privacy disclosures remains pending"
     },
     {

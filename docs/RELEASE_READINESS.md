@@ -58,6 +58,7 @@ Amazon support received the redacted Test 3 launch and restore log on 12 Novembe
 | Physical Fire smoke tests | 15 tests passed on KFTRWI / API 28 | `artifacts/fire-device-qa.json`, `artifacts/device-instrumentation.txt` |
 | Physical Fire native checks | 6 passed on current APK; ordinary data hashes unchanged; UI not exercised | `artifacts/fire-native-qa.json`, `artifacts/fire-native-instrumentation.txt` |
 | Fire language picker and consent UI | PASS: French/Arabic process-restart persistence, unchanged QA kitchen, translated switch names in English/French/Arabic, device-language fallback and real QA deletion/opt-out; cleanup and ordinary data verified | `artifacts/fire-settings-qa.json` |
+| Signed APK privacy checks | Permissions, exported components and compiled backup exclusions verified | `artifacts/production-privacy.json` and [review notes](PRIVACY_REVIEW.md) |
 | Signing recovery | Java and Windows verified the encrypted copy on a separate disk with the production certificate. Independent password and other-machine recovery remain pending. | `artifacts/publisher-recovery.json` |
 | Repeated idle windows | Two consecutive forced idle checks passed. Natural idle and sustained quotas remain open. | `artifacts/fire-repeat-idle.json` |
 | Forced-doze timer | Passed on the exact current QA app and runner; timer handled before verifier restart while still IDLE; original data unchanged; broader device matrix pending | `artifacts/fire-doze-qa.json` |
