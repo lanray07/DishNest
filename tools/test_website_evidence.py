@@ -14,7 +14,7 @@ class WebsiteEvidenceTest(unittest.TestCase):
             resource = root / 'app/src/main/res/values-es/strings.xml'
             resource.parent.mkdir(parents=True)
             resource.write_text('fixture')
-            for name in ['website/index.html', 'website/privacy.html', 'website/fr/index.html', 'PRIVACY.txt', 'localisation/website-fr.json', 'tools/build_website.py', 'tools/verify_website.cjs', 'tools/website_evidence.py']:
+            for name in ['website/index.html', 'website/privacy.html', 'website/fr/index.html', 'PRIVACY.txt', 'localisation/website-fr.json', 'localisation/website-guides.json', 'tools/build_website.py', 'tools/verify_website.cjs', 'tools/website_evidence.py']:
                 file = root / name
                 file.parent.mkdir(parents=True, exist_ok=True)
                 file.write_text('fixture', encoding='utf-8')
@@ -44,6 +44,11 @@ class WebsiteEvidenceTest(unittest.TestCase):
                 if mutation == 'failed': changed['passed'] = False
                 if mutation == 'missing_check': del changed['results'][0]['checkedPages'][0]['overflow']
                 self.assertFalse(verify(changed, root), mutation)
+            guide = root / 'localisation/website-guides.json'
+            guide.write_text('different translation', encoding='utf-8')
+            self.assertFalse(verify(report, root))
+            guide.write_text('fixture', encoding='utf-8')
+            self.assertTrue(verify(report, root))
             (root / 'website/privacy.html').write_text('changed', encoding='utf-8')
             self.assertFalse(verify(report, root))
 

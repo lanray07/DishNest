@@ -1,0 +1,274 @@
+{
+  "en-US": {
+    "weekly-meal-planning": {
+      "title": "Plan a week of meals",
+      "paragraphs": [
+        "Choose the week and open your active plan. Add a saved recipe to breakfast, lunch, dinner or a snack. Set the servings for each meal before creating your grocery list.",
+        "Copy last week to reuse a menu. Offline suggestions use your saved recipes. Check ingredients against your dietary needs. Extra named plans and reusable templates require Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Build your grocery list",
+      "paragraphs": [
+        "Select a week and generate the list. DishNest scales quantities to your servings, combines compatible amounts and subtracts matching pantry stock.",
+        "Cup sizes vary, so cups stay in their original units. Check weights and volumes separately. Edit amounts, add extra items, check off purchases and share the list as text."
+      ]
+    }
+  },
+  "es-ES": {
+    "weekly-meal-planning": {
+      "title": "Planifica las comidas de la semana",
+      "paragraphs": [
+        "Elige la semana y abre el plan activo. Añade una receta guardada al desayuno, la comida, la cena o la merienda. Ajusta las raciones antes de crear la lista de la compra.",
+        "Puedes copiar la semana anterior. Las sugerencias sin conexión se basan en tus recetas. Comprueba si los ingredientes se ajustan a tu dieta. Los planes adicionales con nombre y las plantillas reutilizables requieren Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Crea la lista de la compra",
+      "paragraphs": [
+        "Selecciona una semana y genera la lista. DishNest ajusta las cantidades a las raciones, suma las cantidades compatibles y descuenta lo que ya tienes en la despensa en unidades compatibles.",
+        "Las tazas varían de tamaño y no se convierten. Revisa por separado los pesos y volúmenes. Edita cantidades, añade productos, marca lo que hayas comprado y comparte la lista como texto."
+      ]
+    }
+  },
+  "de-DE": {
+    "weekly-meal-planning": {
+      "title": "Mahlzeiten für die Woche planen",
+      "paragraphs": [
+        "Wähle die Woche und öffne den aktiven Plan. Füge ein gespeichertes Rezept als Frühstück, Mittagessen, Abendessen oder Snack hinzu. Passe vor dem Erstellen der Einkaufsliste die Portionen an.",
+        "Du kannst die Vorwoche kopieren. Offline-Vorschläge basieren auf deinen Rezepten. Prüfe, ob die Zutaten zu deiner Ernährung passen. Weitere benannte Pläne und wiederverwendbare Vorlagen erfordern Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Einkaufsliste erstellen",
+      "paragraphs": [
+        "Wähle die Woche und erstelle die Liste. DishNest passt die Mengen an die Portionen an, addiert Mengen mit kompatiblen Einheiten und zieht passende Vorräte ab.",
+        "Tassen sind unterschiedlich groß und werden nicht umgerechnet. Prüfe Gewicht und Volumen getrennt. Ändere Mengen, ergänze Artikel, hake Einkäufe ab und teile die Liste als Text."
+      ]
+    }
+  },
+  "it-IT": {
+    "weekly-meal-planning": {
+      "title": "Pianifica i pasti della settimana",
+      "paragraphs": [
+        "Scegli la settimana e apri il piano attivo. Aggiungi una ricetta salvata a colazione, pranzo, cena o merenda. Regola le porzioni prima di creare la lista della spesa.",
+        "Puoi copiare la settimana precedente. I suggerimenti offline si basano sulle tue ricette. Controlla che gli ingredienti siano adatti alla tua dieta. I piani aggiuntivi con nome e i modelli riutilizzabili richiedono Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Crea la lista della spesa",
+      "paragraphs": [
+        "Scegli una settimana e genera la lista. DishNest adatta le quantità alle porzioni, somma le quantità con unità compatibili e sottrae le scorte corrispondenti in dispensa.",
+        "Le tazze hanno dimensioni diverse e non vengono convertite. Verifica peso e volume separatamente. Modifica le quantità, aggiungi prodotti, spunta gli acquisti e condividi la lista come testo."
+      ]
+    }
+  },
+  "pt-BR": {
+    "weekly-meal-planning": {
+      "title": "Planeje as refeições da semana",
+      "paragraphs": [
+        "Escolha a semana e abra o plano ativo. Adicione uma receita salva ao café da manhã, almoço, jantar ou lanche. Ajuste as porções antes de criar a lista de compras.",
+        "Você pode copiar a semana anterior. As sugestões offline usam suas receitas. Verifique se os ingredientes são adequados à sua alimentação. Planos adicionais com nome e modelos reutilizáveis exigem Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Monte a lista de compras",
+      "paragraphs": [
+        "Escolha a semana e gere a lista. O DishNest ajusta as quantidades às porções, soma medidas compatíveis e desconta as quantidades correspondentes da despensa.",
+        "O tamanho das xícaras varia, por isso essa medida não é convertida. Confira o peso e o volume separadamente. Edite quantidades, adicione itens, marque o que comprou e compartilhe a lista como texto."
+      ]
+    }
+  },
+  "pt-PT": {
+    "weekly-meal-planning": {
+      "title": "Planeie as refeições da semana",
+      "paragraphs": [
+        "Escolha a semana e abra o plano ativo. Adicione uma receita guardada ao pequeno-almoço, almoço, jantar ou lanche. Ajuste as doses antes de criar a lista de compras.",
+        "Pode copiar a semana anterior. As sugestões sem ligação à Internet usam as suas receitas. Confirme se os ingredientes são adequados à sua alimentação. Os planos adicionais com nome e os modelos reutilizáveis exigem Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Prepare a lista de compras",
+      "paragraphs": [
+        "Escolha a semana e gere a lista. O DishNest ajusta as quantidades às doses, soma medidas compatíveis e desconta as quantidades correspondentes da despensa.",
+        "As chávenas variam de tamanho, pelo que esta medida não é convertida. Verifique o peso e o volume em separado. Altere quantidades, acrescente artigos, assinale as compras e partilhe a lista como texto."
+      ]
+    }
+  },
+  "nl-NL": {
+    "weekly-meal-planning": {
+      "title": "Plan de maaltijden voor de week",
+      "paragraphs": [
+        "Kies de week en open het actieve plan. Voeg een bewaard recept toe als ontbijt, lunch, avondeten of tussendoortje. Pas de porties aan voordat je de boodschappenlijst maakt.",
+        "Je kunt de vorige week kopiëren. Offline suggesties gebruiken je eigen recepten. Controleer of de ingrediënten bij je dieet passen. Voor extra plannen met een naam en herbruikbare sjablonen heb je Premium nodig."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Maak een boodschappenlijst",
+      "paragraphs": [
+        "Kies de week en maak de lijst. DishNest past de hoeveelheden aan het aantal porties aan, telt hoeveelheden met passende eenheden op en trekt de bijbehorende voorraad af.",
+        "Kopjes verschillen in grootte en worden niet omgerekend. Controleer gewicht en volume apart. Pas hoeveelheden aan, voeg artikelen toe, vink aankopen af en deel de lijst als tekst."
+      ]
+    }
+  },
+  "pl-PL": {
+    "weekly-meal-planning": {
+      "title": "Zaplanuj posiłki na tydzień",
+      "paragraphs": [
+        "Wybierz tydzień i otwórz aktywny plan. Dodaj zapisany przepis na śniadanie, obiad, kolację lub przekąskę. Ustaw liczbę porcji przed utworzeniem listy zakupów.",
+        "Możesz skopiować poprzedni tydzień. Sugestie offline korzystają z Twoich przepisów. Sprawdź, czy składniki pasują do Twojej diety. Dodatkowe plany z nazwami i szablony wielokrotnego użytku wymagają Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Utwórz listę zakupów",
+      "paragraphs": [
+        "Wybierz tydzień i wygeneruj listę. DishNest dopasuje ilości do liczby porcji, zsumuje ilości w zgodnych jednostkach i odejmie pasujące zapasy ze spiżarni.",
+        "Szklanki mają różną pojemność, więc ta miara nie jest przeliczana. Sprawdź masę i objętość osobno. Zmień ilości, dodaj produkty, zaznacz zakupy i udostępnij listę jako tekst."
+      ]
+    }
+  },
+  "ar": {
+    "weekly-meal-planning": {
+      "title": "خطّط لوجبات الأسبوع",
+      "paragraphs": [
+        "اختر الأسبوع وافتح الخطة النشطة. أضف وصفة محفوظة للفطور أو الغداء أو العشاء أو لوجبة خفيفة. اضبط عدد الحصص قبل إنشاء قائمة التسوق.",
+        "يمكنك نسخ خطة الأسبوع الماضي. تعتمد الاقتراحات دون اتصال على وصفاتك المحفوظة. تحقّق من ملاءمة المكونات لنظامك الغذائي. تتطلب الخطط الإضافية ذات الأسماء والقوالب القابلة لإعادة الاستخدام اشتراكًا أو شراءً لمرة واحدة في Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "أنشئ قائمة التسوق",
+      "paragraphs": [
+        "اختر الأسبوع وأنشئ القائمة. يضبط DishNest الكميات حسب عدد الحصص ويجمع الكميات ذات الوحدات المتوافقة ويطرح الكميات المطابقة من مخزون المطبخ.",
+        "تختلف أحجام الأكواب لذلك لا تُحوَّل هذه الوحدة. راجع الوزن والحجم كلًا على حدة. عدّل الكميات وأضف أصنافًا وضع علامة على ما اشتريته وشارك القائمة كنص."
+      ]
+    }
+  },
+  "hi-IN": {
+    "weekly-meal-planning": {
+      "title": "हफ़्ते के भोजन की योजना बनाएँ",
+      "paragraphs": [
+        "हफ़्ता चुनें और सक्रिय योजना खोलें। सुबह के नाश्ते, दोपहर या रात के खाने या हल्के नाश्ते के लिए सहेजी गई रेसिपी जोड़ें। खरीदारी की सूची बनाने से पहले हर भोजन के लिए सर्विंग की संख्या तय करें।",
+        "आप पिछले हफ़्ते की योजना कॉपी कर सकते हैं। ऑफ़लाइन सुझाव आपकी रेसिपी पर आधारित हैं। जाँच लें कि सामग्री आपके आहार के अनुकूल है। नाम वाली अतिरिक्त योजनाओं और दोबारा इस्तेमाल होने वाले टेम्प्लेट के लिए Premium चाहिए।"
+      ]
+    },
+    "shopping-lists": {
+      "title": "खरीदारी की सूची बनाएँ",
+      "paragraphs": [
+        "हफ़्ता चुनकर सूची बनाएँ। DishNest सर्विंग के अनुसार मात्रा बदलता है, संगत इकाइयों की मात्राएँ जोड़ता है और रसोई में मौजूद उसी सामग्री की संगत मात्रा घटाता है।",
+        "कप का आकार अलग-अलग होता है, इसलिए कप को दूसरी इकाई में नहीं बदला जाता। वज़न और आयतन अलग-अलग जाँचें। मात्रा बदलें, सामान जोड़ें, खरीदी गई चीज़ों पर निशान लगाएँ और सूची को टेक्स्ट के रूप में साझा करें।"
+      ]
+    }
+  },
+  "ja-JP": {
+    "weekly-meal-planning": {
+      "title": "1週間の献立を立てる",
+      "paragraphs": [
+        "週を選び、使用中の献立を開きます。朝食、昼食、夕食、おやつに保存済みのレシピを追加し、買い物リストを作る前に食事ごとの人数を調整します。",
+        "前週の献立をコピーできます。オフラインの提案には保存済みのレシピを使います。食材が食事制限に合うかご自身でご確認ください。名前を付けた献立の追加とテンプレートの再利用にはPremiumが必要です。"
+      ]
+    },
+    "shopping-lists": {
+      "title": "買い物リストを作る",
+      "paragraphs": [
+        "週を選んでリストを作成します。DishNestは人数に応じて分量を調整し、換算できる単位の分量を合計して、対応する食材の在庫を差し引きます。",
+        "カップは大きさが異なるため換算しません。重さと体積は別々に確認してください。分量の編集、品目の追加、購入済みのチェックができ、リストをテキストで共有できます。"
+      ]
+    }
+  },
+  "ko-KR": {
+    "weekly-meal-planning": {
+      "title": "일주일 식단 짜기",
+      "paragraphs": [
+        "주를 선택하고 사용 중인 식단을 여세요. 아침, 점심, 저녁 또는 간식에 저장한 레시피를 추가하세요. 장보기 목록을 만들기 전에 끼니별 인분을 조정하세요.",
+        "지난주 식단을 복사할 수 있습니다. 오프라인 추천은 저장된 레시피를 사용합니다. 재료가 본인의 식단에 맞는지 확인하세요. 이름을 붙인 추가 식단과 재사용 가능한 템플릿에는 Premium이 필요합니다."
+      ]
+    },
+    "shopping-lists": {
+      "title": "장보기 목록 만들기",
+      "paragraphs": [
+        "주를 선택하고 목록을 만드세요. DishNest는 인분에 맞춰 분량을 조절하고 호환되는 단위의 양을 합산한 뒤 보유 중인 해당 재료의 양을 뺍니다.",
+        "컵은 크기가 달라 다른 단위로 환산하지 않습니다. 무게와 부피를 따로 확인하세요. 수량을 수정하고 품목을 추가하고 구매한 항목을 표시한 다음 목록을 텍스트로 공유할 수 있습니다."
+      ]
+    }
+  },
+  "zh-CN": {
+    "weekly-meal-planning": {
+      "title": "安排一周膳食",
+      "paragraphs": [
+        "选择周次并打开当前计划。将已保存的食谱添加到早餐、午餐、晚餐或加餐中。创建购物清单前，先调整每餐的份数。",
+        "可以复制上周的计划。离线推荐来自已保存的食谱。请自行检查食材是否符合饮食需求。添加带名称的额外计划和使用可重复利用的模板需要 Premium。"
+      ]
+    },
+    "shopping-lists": {
+      "title": "创建购物清单",
+      "paragraphs": [
+        "选择周次并生成清单。DishNest 会按份数调整用量，合并单位兼容的数量，再扣除库存中对应的食材用量。",
+        "杯子的容量各不相同，因此不会换算以杯为单位的用量。请分别核对重量和体积。可以修改数量、添加商品、勾选已购物品，并以文本形式分享清单。"
+      ]
+    }
+  },
+  "zh-TW": {
+    "weekly-meal-planning": {
+      "title": "安排一週餐點",
+      "paragraphs": [
+        "選擇週次並開啟目前的計畫。將已儲存的食譜加入早餐、午餐、晚餐或點心。建立購物清單前，先調整每餐的份數。",
+        "可以複製上週的計畫。離線建議來自已儲存的食譜。請自行確認食材符合飲食需求。新增有名稱的額外計畫及使用可重複套用的範本需要 Premium。"
+      ]
+    },
+    "shopping-lists": {
+      "title": "建立購物清單",
+      "paragraphs": [
+        "選擇週次並產生清單。DishNest 會依份數調整用量，合併單位相容的數量，再扣除庫存中對應的食材用量。",
+        "杯子的容量不一，因此不會換算以杯為單位的用量。請分別核對重量和體積。您可以修改數量、新增商品、勾選已購買的品項，並以文字分享清單。"
+      ]
+    }
+  },
+  "tr-TR": {
+    "weekly-meal-planning": {
+      "title": "Haftalık yemek planı hazırlayın",
+      "paragraphs": [
+        "Haftayı seçip etkin planı açın. Kahvaltı, öğle yemeği, akşam yemeği veya ara öğün için kayıtlı bir tarif ekleyin. Alışveriş listesi oluşturmadan önce porsiyonları ayarlayın.",
+        "Önceki haftayı kopyalayabilirsiniz. Çevrimdışı öneriler kayıtlı tariflerinizi kullanır. Malzemelerin beslenmenize uygunluğunu kontrol edin. Ek adlandırılmış planlar ve yeniden kullanılabilir şablonlar için Premium gerekir."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Alışveriş listesi oluşturun",
+      "paragraphs": [
+        "Haftayı seçip listeyi oluşturun. DishNest miktarları porsiyonlara göre ayarlar, uyumlu ölçü birimlerindeki miktarları toplar ve kilerdeki uygun miktarları düşer.",
+        "Fincan boyutları değiştiği için bu ölçü dönüştürülmez. Ağırlık ve hacmi ayrı ayrı kontrol edin. Miktarları düzenleyin, ürün ekleyin, aldıklarınızı işaretleyin ve listeyi metin olarak paylaşın."
+      ]
+    }
+  },
+  "id-ID": {
+    "weekly-meal-planning": {
+      "title": "Rencanakan menu mingguan",
+      "paragraphs": [
+        "Pilih minggu dan buka rencana aktif. Tambahkan resep tersimpan untuk sarapan, makan siang, makan malam, atau camilan. Atur porsi sebelum membuat daftar belanja.",
+        "Anda dapat menyalin rencana minggu lalu. Saran luring menggunakan resep tersimpan. Periksa kesesuaian bahan dengan pola makan Anda. Rencana tambahan dengan nama dan templat yang dapat digunakan kembali memerlukan Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Buat daftar belanja",
+      "paragraphs": [
+        "Pilih minggu dan buat daftar. DishNest menyesuaikan jumlah dengan porsi, menjumlahkan bahan dengan satuan yang sesuai, lalu mengurangi jumlahnya berdasarkan persediaan yang cocok.",
+        "Ukuran cangkir berbeda-beda sehingga satuan ini tidak dikonversi. Periksa berat dan volume secara terpisah. Ubah jumlah, tambahkan barang, tandai yang sudah dibeli, dan bagikan daftar sebagai teks."
+      ]
+    }
+  },
+  "sv-SE": {
+    "weekly-meal-planning": {
+      "title": "Planera veckans måltider",
+      "paragraphs": [
+        "Välj vecka och öppna den aktiva planen. Lägg till ett sparat recept till frukost, lunch, middag eller mellanmål. Justera portionerna innan du skapar inköpslistan.",
+        "Du kan kopiera föregående vecka. Förslag utan internet bygger på dina sparade recept. Kontrollera att ingredienserna passar din kost. Extra namngivna planer och återanvändbara mallar kräver Premium."
+      ]
+    },
+    "shopping-lists": {
+      "title": "Skapa en inköpslista",
+      "paragraphs": [
+        "Välj vecka och skapa listan. DishNest anpassar mängderna efter antalet portioner, summerar mängder med kompatibla enheter och drar av motsvarande mängder i skafferiet.",
+        "Koppar varierar i storlek och räknas därför inte om. Kontrollera vikt och volym var för sig. Ändra mängder, lägg till varor, bocka av inköp och dela listan som text."
+      ]
+    }
+  }
+}

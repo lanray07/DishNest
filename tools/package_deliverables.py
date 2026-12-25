@@ -118,7 +118,7 @@ def archive_source():
     evidence.add('fire-amazon-lat-qa.json')
     evidence.add('fire-test3-qa.json')
     evidence.update({'production-privacy.json', 'publisher-recovery.json', 'fire-repeat-idle.json', 'recovered-signing-test.json'})
-    evidence.update({'fire-navigation-locales.json', 'amazon-case-check-20261225.json',
+    evidence.update({'fire-capabilities-20261225.json', 'fire-navigation-locales.json', 'amazon-case-check-20261225.json',
                      'fire-supplement-20261224.json', 'fire-demo-fix-20261224.json', 'amazon-case-check-20261224.json', 'fire-v5-batch-20261225.json',
                      'fire-v5-ui-20261224.json', 'fire-v5-retry-20261224.json',
                      'fire-v5-resume-20261225.json', 'fire-v5-recovery-20261225.json',

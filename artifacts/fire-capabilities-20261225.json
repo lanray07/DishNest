@@ -1,0 +1,23 @@
+{
+  "observedOn": "2026-12-25",
+  "model": "KFTRWI",
+  "profile": "owner",
+  "method": "Read-only Android package manager queries via ADB. No microphone, camera or accessibility service activated.",
+  "features": [
+    "android.hardware.camera.any",
+    "android.hardware.microphone"
+  ],
+  "services": {
+    "android.speech.RecognitionService": 0,
+    "android.intent.action.TTS_SERVICE": 2,
+    "android.accessibilityservice.AccessibilityService": 3
+  },
+  "activities": {
+    "android.speech.action.RECOGNIZE_SPEECH": 0,
+    "android.media.action.IMAGE_CAPTURE": 1
+  },
+  "ownerApkUnchanged": true,
+  "ownerFilesMatchingEncryptedBackup": 5,
+  "limitations": "Provider counts do not establish voice language coverage, speech playback, screen reader compatibility or photo OCR. Test speech input on hardware with an available recognition service.",
+  "deviceApproval": false
+}

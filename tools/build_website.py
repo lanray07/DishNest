@@ -75,13 +75,16 @@ def page_path(slug, locale):
     return prefix + ('' if slug == 'index' else f'{slug}.html')
 
 
+GUIDES = ('weekly-meal-planning', 'shopping-lists')
+
+
 def page_metadata(slug, locale):
     if not origin:
         return '<meta name="robots" content="noindex,follow">'
     url = escape(origin + page_path(slug, locale), quote=True)
     alternates = ''.join(
         f'<link rel="alternate" hreflang="{tag}" href="{escape(origin + page_path(slug, target), quote=True)}">'
-        for tag, target in [(t, t) for t in (LANGUAGES if slug in ('index', 'support') else ('en-GB', 'fr'))] + [('x-default', 'en-GB')]
+        for tag, target in [(t, t) for t in (LANGUAGES if slug in ('index', 'support', *GUIDES) else ('en-GB', 'fr'))] + [('x-default', 'en-GB')]
     )
     return f'<link rel="canonical" href="{url}">{alternates}'
 
@@ -196,6 +199,39 @@ def help_page(tag, copy, direction):
 help_copy = json.loads((ROOT / 'localisation/website-help.json').read_text(encoding='utf-8'))
 if set(help_copy) != set(LANGUAGES) - {'en-GB', 'fr'}:
     raise ValueError('Missing or unexpected support locale')
+guides = json.loads((ROOT / 'localisation/website-guides.json').read_text(encoding='utf-8'))
+if set(guides) != set(help_copy):
+    raise ValueError('Guide and help locales differ')
+
+
+def write_guides(folder, tag, direction, copy):
+    if set(guides[tag]) != set(GUIDES):
+        raise ValueError(f'Incomplete guides for {tag}')
+    _, preview, skip = LANGUAGES[tag]
+    links = {slug: f'<a href="{slug}.html">{escape(item["title"])}</a>'
+             for slug, item in guides[tag].items()}
+    for slug, item in guides[tag].items():
+        title = escape(item['title'])
+        parts = item['paragraphs']
+        if len(parts) != 2 or not all(p.strip() for p in [title, *parts]):
+            raise ValueError(f'Incomplete guide for {tag}/{slug}')
+        body = ''.join(f'<p>{escape(p)}</p>' for p in parts)
+        related = ''.join(link for name, link in links.items() if name != slug)
+        document = f"""<!doctype html>
+<html lang="{tag}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title} — DishNest</title><meta name="description" content="{escape(parts[0])}">{page_metadata(slug,tag)}
+<link rel="stylesheet" href="../{style_href}"><link rel="icon" href="../assets/icon.svg"></head>
+<body class="preview"><a class="skip" href="#main">{skip}</a>
+<header><a class="brand" href="index.html"><img src="../assets/icon.svg" alt="">DishNest</a>
+<nav><a href="../{slug}.html" lang="en-GB" hreflang="en-GB">English</a><a href="../fr/{slug}.html" lang="fr" hreflang="fr">Français</a></nav></header>
+<main class="prose" id="main"><span class="eyebrow">{preview}</span><h1>{title}</h1>{body}
+<p>{related}</p></main><footer><a href="index.html">DishNest</a><a href="support.html">{escape(copy['title'])}</a></footer></body></html>
+"""
+        (folder / f'{slug}.html').write_text(document, encoding='utf-8')
+        urls.append(page_path(slug, tag))
+    return '<ul class="highlights">' + ''.join(f'<li>{link}</li>' for link in links.values()) + '</ul>'
+
+
 for tag, copy in help_copy.items():
     listing = json.loads((ROOT / f'marketing/listing-{tag}.json').read_text(encoding='utf-8'))
     if listing['locale'] != tag or len(listing['feature_bullets']) != 5:
@@ -208,6 +244,9 @@ for tag, copy in help_copy.items():
                          for part in listing['full_description'].split(chr(10)*2))
     direction = 'rtl' if tag == 'ar' else 'ltr'
     privacy_title, localized_help = help_page(tag, copy, direction)
+    folder = SITE / tag
+    folder.mkdir(exist_ok=True)
+    guide_links = write_guides(folder, tag, direction, copy)
     html = f"""<!doctype html>
 <html lang="{tag}" dir="{direction}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="description" content="{intro}">{page_metadata('index',tag)}
@@ -217,11 +256,9 @@ for tag, copy in help_copy.items():
 <nav><a href="../index.html" lang="en-GB" hreflang="en-GB">English</a><a href="../fr/index.html" lang="fr" hreflang="fr">Français</a></nav></header>
 <main id="main"><section class="hero"><div><span class="eyebrow">{preview}</span><h1>{title}</h1><p class="intro">{intro}</p></div>
 <div class="hero-art"><img src="../assets/lemon-chicken.jpg" alt="" width="720" height="780"></div></section>
-<section class="prose"><ul class="highlights">{bullets}</ul>{paragraphs}</section>{language_menu(tag)}</main>
+<section class="prose"><ul class="highlights">{bullets}</ul>{guide_links}{paragraphs}</section>{language_menu(tag)}</main>
 <footer><a href="support.html">{escape(copy['title'])}</a><a href="support.html#privacy">{privacy_title}</a></footer></body></html>
 """
-    folder = SITE / tag
-    folder.mkdir(exist_ok=True)
     (folder / 'index.html').write_text(html, encoding='utf-8')
     (folder / 'support.html').write_text(localized_help, encoding='utf-8')
     urls.append(page_path('support', tag))
@@ -233,8 +270,9 @@ for tag, copy in help_copy.items():
     'generated_locales':['en-GB','fr'],
     'landing_only_locales':[],
     'help_locales':list(help_copy),
+    'guide_pages':list(GUIDES),
     'planned_locales':list(help_copy),
-    'translation_status':'Home and help in 19 locales. Full supporting pages in English and French. Native review pending.',
+    'translation_status':'Home, help, weekly planning and shopping lists in 19 locales. Full supporting pages in English and French. Native review pending.',
     'canonical_origin':origin or None,
     'deployed':False
 },indent=2)+'\n',encoding='utf-8')

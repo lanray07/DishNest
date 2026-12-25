@@ -12,9 +12,17 @@ fs.mkdirSync(evidenceDir, { recursive: true });
   const snapshot = () => JSON.parse(execFileSync('python', ['tools/website_evidence.py', '--inputs'], { cwd: root, encoding: 'utf8' }));
   const inputs = snapshot();
   const help = JSON.parse(fs.readFileSync(path.join(root, 'localisation/website-help.json')));
+  const guides = JSON.parse(fs.readFileSync(path.join(root, 'localisation/website-guides.json')));
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'website/locale-manifest.json')));
   if (Object.keys(help).length !== 17 || JSON.stringify(Object.keys(help)) !== JSON.stringify(manifest.help_locales))
     throw new Error('Incomplete help locales');
+  const slugs = ['weekly-meal-planning', 'shopping-lists'];
+  for (const tag of Object.keys(help)) {
+    for (const slug of slugs) {
+      if (!guides[tag]?.[slug] || !fs.existsSync(path.join(root, 'website', tag, slug + '.html')))
+        throw new Error('Missing localized guide ' + tag + '/' + slug);
+    }
+  }
   let passed = false;
   try {
     for (const [device, width, height] of [['desktop', 1440, 1000], ['phone', 390, 844]]) {
@@ -83,6 +91,22 @@ fs.mkdirSync(evidenceDir, { recursive: true });
         const expected = slug === 'privacy'
           ? (french ? ['identifiants Amazon', '64 Mo', 'compteurs d’utilisation'] : ['receipt identifiers', '64 MB total limit', 'optional usage counts']).every(term => text.includes(term))
           : slug === 'pricing' ? text.includes(french ? 'achats sont désactivés' : 'Purchases remain disabled') : true;
+        if (help[locale] && (slug === 'index' || slugs.includes(slug))) {
+          for (const target of slugs.filter(name => name !== slug)) {
+            const link = page.locator('main a[href="' + target + '.html"]');
+            if (await link.count() !== 1 || !(await link.isVisible()) ||
+                await link.innerText() !== guides[locale][target].title)
+              throw new Error('Missing local guide link on ' + file);
+          }
+          if (slug !== 'index') {
+            const guide = guides[locale][slug];
+            if (await page.locator('h1').innerText() !== guide.title ||
+                !guide.paragraphs.every(part => text.includes(part)) ||
+                await page.locator('html').getAttribute('dir') !== (locale === 'ar' ? 'rtl' : 'ltr') ||
+                await page.locator('footer a[href="support.html"]').innerText() !== help[locale].title)
+              throw new Error('Wrong guide content on ' + file);
+          }
+        }
         if (slug === 'support' && help[locale]) {
           const {qualifier, ...copy} = help[locale];
           if (!Object.values(copy).every(value => text.includes(value)) ||
